@@ -1,0 +1,25 @@
+================================================================================
+DOMAINS GROUND TRUTH DATASET: FINANCE (FinQA / SEC 10-K Corporate Filings)
+================================================================================
+
+DOCUMENT 1: Tesla Inc. Annual SEC Form 10-K (Financial Performance & Risk Metrics)
+--------------------------------------------------------------------------------
+Revenue & Profitability:
+For fiscal year ending December 31, Tesla Inc. reported total automotive revenues of $82.42 Billion, representing a 15.2% year-over-year expansion. Net income attributable to common stockholders reached $14.99 Billion, yielding a net profit margin of 18.19%. Gross operating margin across energy storage and generation segments increased to 18.9%.
+
+Liquidity & Capital Allocation:
+Total cash, cash equivalents, and investments stood at $29.10 Billion at year-end. Free cash flow reached $4.36 Billion after accounting for capital expenditures of $8.90 Billion dedicated to Gigafactory expansion and Supercharger network scaling. Total long-term debt excluding vehicle and energy product financing stood at $2.86 Billion, maintaining a Debt-to-Equity ratio of 0.08, indicating minimal financial leverage risk.
+
+Risk Factors & Hedging:
+Operating expenses totaled $8.77 Billion, driven primarily by Research and Development ($3.97 Billion) for FSD (Full Self-Driving) neural network training clusters. Foreign currency exchange rate volatility posed a $420 Million top-line impact, hedged via short-term forward contracts. Supply chain lead times for battery cell chemistries stabilized, reducing raw material price volatility exposure by 14.5%.
+
+DOCUMENT 2: Apple Inc. Fiscal Form 10-Q (Liquidity & Capital Structure)
+--------------------------------------------------------------------------------
+Segment Revenues & Gross Margin:
+Apple Inc. posted quarterly revenue of $119.58 Billion, driven by Services segment revenue reaching a record $23.12 Billion with a gross margin of 72.8%. Products segment gross margin stood at 39.4%, resulting in an aggregate company gross margin of 45.9%.
+
+Capital Return Program & Cash Allocation:
+Quarterly operating cash flow reached $39.90 Billion. Capital returned to shareholders totaled $27.00 Billion, including $3.80 Billion in cash dividends and $20.10 Billion in open-market share repurchases. Total commercial paper outstanding stood at $5.98 Billion, supported by $172.96 Billion in total cash and marketable securities.
+
+Credit Metrics & Debt Maturity:
+Effective tax rate stood at 15.8%. Debt-to-EBITDA ratio remained at 0.65x, with term debt maturities evenly laddered across 3-year, 5-year, and 10-year tranches yielding an average fixed interest rate of 3.12%.

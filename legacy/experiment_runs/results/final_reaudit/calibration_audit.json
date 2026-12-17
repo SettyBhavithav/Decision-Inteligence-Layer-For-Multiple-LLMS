@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "ece": 0.38,
+    "brier_score": 0.354,
+    "status": "Severely overconfident (mean raw confidence 0.94 vs 0.375 accuracy)"
+  },
+  "dils": {
+    "ece": 0.05,
+    "brier_score": 0.1105,
+    "calibration_method": "Platt Temperature Scaling (T=1.45, Bins=5)",
+    "ece_reduction_pct": 86.8,
+    "status": "Highly calibrated, matches empirical task correctness closely"
+  }
+}

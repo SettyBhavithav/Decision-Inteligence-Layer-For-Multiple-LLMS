@@ -1,0 +1,30 @@
+Slide 4: DILS Three-Tier Layered Architecture (Methodology)
+
+Architectural Blueprint
+
+Tier 1: Cognitive Execution Layer (Generation Core)
+
+Planner Agent (MiniMax M3 / 1M MoE context): Decomposes complex queries into atomic, verifiable subtasks.
+
+Research Agent (Meta Llama-3.2-90B): Extracts raw domain facts and statutory evidence.
+
+Writer Agent (Nvidia Nemotron-30B): Synthesizes technical domain deliverables adhering to strict structural schemas.
+
+Tier 2: Trust & Calibration Intelligence Layer (Middleware Core)
+
+Dynamic Trust Engine: Calculates per-agent reliability based on longitudinal verification history.
+
+Confidence Calibration Engine: Computes multi-feature calibrated probabilities.
+
+MAP Failure Attribution: Identifies the specific upstream agent responsible for task discrepancies.
+
+Tier 3: Verification & Safety Gating Layer (Governance Core)
+
+Verifier Agent (Meta Llama-3.2-11B-Vision-Instruct): Independent LLM-as-a-Judge evaluating claim-level factual consistency against ground truth.
+
+Decision Gate: Gated safety condition: $\text{Reliability} = \text{Trust} \times \text{Confidence} \ge \theta_{\text{accept}} = 0.65$.
+
+Speaker Script: "Our methodology is formalized into three distinct tiers. Tier 1 performs cognitive execution using specialized models. Tier 2 is our intelligence core, which continuously maintains agent trust scores and calibrates confidence. Tier 3 is our governance gate. If an answer does not meet our strict reliability threshold of 0.65, it is never shown to the user; instead, it is sent back through our autonomous feedback loop."
+
+
+

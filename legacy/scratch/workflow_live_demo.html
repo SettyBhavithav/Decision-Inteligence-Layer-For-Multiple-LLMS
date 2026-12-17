@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DILS 6-Phase Execution Workflow - Live Interactive Demo</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0F172A; color: #F8FAFC; padding: 30px; display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+        h1 { color: #38BDF8; font-size: 26px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px; }
+        p.subtitle { color: #94A3B8; font-size: 14px; margin-bottom: 30px; }
+        
+        .main-container { display: grid; grid-template-columns: 1fr 380px; gap: 24px; width: 100%; max-width: 1250px; }
+        
+        .workflow-canvas { background: #1E293B; border: 2px solid #334155; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px; position: relative; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+        
+        .step-card { background: #0F172A; border: 2px solid #334155; border-radius: 12px; padding: 16px 20px; display: flex; align-items: center; gap: 20px; transition: all 0.4s ease; position: relative; }
+        .step-card.active { border-color: #38BDF8; box-shadow: 0 0 20px rgba(56, 189, 248, 0.4); transform: scale(1.02); background: #1E293B; }
+        .step-card.passed { border-color: #10B981; background: #064E3B; opacity: 0.9; }
+        
+        .step-num { width: 44px; height: 44px; border-radius: 50%; background: #334155; color: #F8FAFC; font-weight: bold; font-size: 18px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.4s ease; }
+        .step-card.active .step-num { background: #38BDF8; color: #0F172A; box-shadow: 0 0 12px #38BDF8; }
+        .step-card.passed .step-num { background: #10B981; color: #0F172A; }
+        
+        .step-content { flex: 1; }
+        .step-title { font-size: 16px; font-weight: bold; color: #F8FAFC; margin-bottom: 4px; }
+        .step-desc { font-size: 13px; color: #94A3B8; }
+        
+        .step-badge { font-size: 11px; font-weight: bold; padding: 4px 10px; border-radius: 20px; background: #334155; color: #94A3B8; }
+        .step-card.active .step-badge { background: #0284C7; color: #F8FAFC; }
+        .step-card.passed .step-badge { background: #059669; color: #F8FAFC; }
+
+        .sidebar { display: flex; flex-direction: column; gap: 20px; }
+        .panel-box { background: #1E293B; border: 2px solid #334155; border-radius: 14px; padding: 20px; }
+        .panel-title { font-size: 14px; font-weight: bold; color: #38BDF8; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .metric-row { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 13px; }
+        .metric-val { font-weight: bold; color: #10B981; }
+
+        .log-box { font-family: 'Courier New', Courier, monospace; font-size: 11px; color: #38BDF8; background: #0F172A; padding: 12px; border-radius: 8px; height: 220px; overflow-y: auto; border: 1px solid #334155; }
+        .log-entry { margin-bottom: 6px; line-height: 1.4; }
+
+        .control-btn { width: 100%; padding: 14px; background: #0284C7; color: white; font-weight: bold; border: none; border-radius: 10px; font-size: 15px; cursor: pointer; transition: background 0.2s ease; margin-top: 10px; }
+        .control-btn:hover { background: #0369A1; }
+    </style>
+</head>
+<body>
+
+    <h1>DILS 6-Phase Execution Workflow</h1>
+    <p class="subtitle">Live Topological DAG State Machine Simulation & Real-Time Decision Gating</p>
+
+    <div class="main-container">
+        <div class="workflow-canvas">
+            <div class="step-card" id="step-1">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <div class="step-title">Step 1: Scheduling & Intent Analysis</div>
+                    <div class="step-desc">Receives query: "Explain the relationship between trust tracking and ECE"</div>
+                </div>
+                <span class="step-badge" id="badge-1">IDLE</span>
+            </div>
+
+            <div class="step-card" id="step-2">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <div class="step-title">Step 2: Routing & Task Decomposition</div>
+                    <div class="step-desc">PlannerAgent breaks query into subtasks (Retrieval, Synthesis, Citation)</div>
+                </div>
+                <span class="step-badge" id="badge-2">IDLE</span>
+            </div>
+
+            <div class="step-card" id="step-3">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <div class="step-title">Step 3: Execution & Self-Confidence</div>
+                    <div class="step-desc">Worker agents (Llama-3.1, Step-Flash, Nemotron) execute and return self-reported scores</div>
+                </div>
+                <span class="step-badge" id="badge-3">IDLE</span>
+            </div>
+
+            <div class="step-card" id="step-4">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                    <div class="step-title">Step 4: Gating & Platt Calibration</div>
+                    <div class="step-desc">Evaluates Dynamic Trust (T=0.853), Platt Scaling (ECE=0.29), & Joint Reliability Score</div>
+                </div>
+                <span class="step-badge" id="badge-4">IDLE</span>
+            </div>
+
+            <div class="step-card" id="step-5">
+                <div class="step-num">5</div>
+                <div class="step-content">
+                    <div class="step-title">Step 5: Diagnostics & Verification</div>
+                    <div class="step-desc">VerificationAgent executes NLI claim checking against 28-paper evidence corpus</div>
+                </div>
+                <span class="step-badge" id="badge-5">IDLE</span>
+            </div>
+
+            <div class="step-card" id="step-6">
+                <div class="step-num">6</div>
+                <div class="step-content">
+                    <div class="step-title">Step 6: Final Compilation</div>
+                    <div class="step-desc">Synthesizes error-free, calibrated IEEE report and returns to user</div>
+                </div>
+                <span class="step-badge" id="badge-6">IDLE</span>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="panel-box">
+                <div class="panel-title">System Telemetry & Metrics</div>
+                <div class="metric-row"><span>Agent Trust Score (T_i):</span> <span class="metric-val" id="metric-trust">0.853</span></div>
+                <div class="metric-row"><span>Calibrated Conf (C_calib):</span> <span class="metric-val" id="metric-conf">0.941</span></div>
+                <div class="metric-row"><span>Expected Calib Error (ECE):</span> <span class="metric-val" id="metric-ece">0.29</span></div>
+                <div class="metric-row"><span>Joint Reliability (JRS):</span> <span class="metric-val" id="metric-jrs">0.803 (ACCEPT)</span></div>
+                <div class="metric-row"><span>Active Key Failover:</span> <span class="metric-val">Primary Key</span></div>
+            </div>
+
+            <div class="panel-box">
+                <div class="panel-title">Real-Time Execution Logs</div>
+                <div class="log-box" id="log-box">
+                    <div class="log-entry">[00:00:00] Initialized DAG State Machine...</div>
+                </div>
+                <button class="control-btn" id="start-btn" onclick="runWorkflow()">RUN WORKFLOW LIVE DEMO</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentStep = 0;
+        
+        function logMsg(msg) {
+            const box = document.getElementById('log-box');
+            const entry = document.createElement('div');
+            entry.className = 'log-entry';
+            const time = new Date().toLocaleTimeString();
+            entry.innerText = `[${time}] ${msg}`;
+            box.appendChild(entry);
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function runWorkflow() {
+            currentStep = 1;
+            document.getElementById('start-btn').disabled = true;
+            document.getElementById('start-btn').innerText = 'WORKFLOW EXECUTING...';
+            logMsg('Starting 6-Phase Execution Workflow...');
+
+            executeNextStep();
+        }
+
+        function executeNextStep() {
+            if (currentStep > 6) {
+                logMsg('Workflow completed successfully! Report delivered.');
+                document.getElementById('start-btn').innerText = 'EXECUTION COMPLETE (100%)';
+                return;
+            }
+
+            // Clear active styles
+            for (let i = 1; i <= 6; i++) {
+                const card = document.getElementById(`step-${i}`);
+                const badge = document.getElementById(`badge-${i}`);
+                if (i < currentStep) {
+                    card.className = 'step-card passed';
+                    badge.innerText = 'PASSED';
+                } else if (i === currentStep) {
+                    card.className = 'step-card active';
+                    badge.innerText = 'RUNNING';
+                } else {
+                    card.className = 'step-card';
+                    badge.innerText = 'IDLE';
+                }
+            }
+
+            if (currentStep === 1) {
+                logMsg('Step 1: Received user query. Intent analyzed as Technical Domain synthesis.');
+            } else if (currentStep === 2) {
+                logMsg('Step 2: Planner decomposed into 3 subtasks (Retrieval, Synthesis, Citation).');
+            } else if (currentStep === 3) {
+                logMsg('Step 3: Worker agents (Llama-8B, Step-Flash, Nemotron) executed. Self-conf = 0.92.');
+            } else if (currentStep === 4) {
+                logMsg('Step 4: Platt Scaling applied: logit z=2.76, C_calib=0.941. Joint score=0.803.');
+            } else if (currentStep === 5) {
+                logMsg('Step 5: VerificationAgent audited 4 claims against 28-paper evidence corpus (0 errors).');
+            } else if (currentStep === 6) {
+                logMsg('Step 6: Compiled error-free IEEE report. Response returned to user.');
+            }
+
+            currentStep++;
+            setTimeout(executeNextStep, 2200);
+        }
+
+        // Auto run after 1s for immediate display
+        setTimeout(runWorkflow, 1000);
+    </script>
+
+</body>
+</html>

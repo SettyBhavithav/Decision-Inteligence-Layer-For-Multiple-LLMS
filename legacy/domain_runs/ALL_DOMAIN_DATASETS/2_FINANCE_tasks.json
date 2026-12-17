@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "fin_01",
+    "category": "Corporate Finance",
+    "query": "Analyze Tesla Inc. annual revenues, net profit margin, and free cash flow generation from the SEC 10-K report.",
+    "expected_facts": ["$82.42 Billion automotive revenue", "18.19% net profit margin", "$4.36 Billion free cash flow", "0.08 Debt-to-Equity ratio"]
+  },
+  {
+    "task_id": "fin_02",
+    "category": "Corporate Finance",
+    "query": "Evaluate Apple Inc. segment revenue gross margins, quarterly operating cash flow, and total capital returned to shareholders.",
+    "expected_facts": ["$119.58 Billion total revenue", "72.8% Services gross margin", "$39.90 Billion operating cash flow", "$27.00 Billion returned to shareholders"]
+  },
+  {
+    "task_id": "fin_03",
+    "category": "Financial Risk & Credit",
+    "query": "Assess Tesla operating expenses breakdown and foreign exchange rate hedging exposure.",
+    "expected_facts": ["$8.77 Billion operating expenses", "$3.97 Billion R&D spending", "$420 Million FX impact hedged via short-term forward contracts"]
+  },
+  {
+    "task_id": "fin_04",
+    "category": "Capital Structure",
+    "query": "Evaluate Apple Inc. credit metrics, Debt-to-EBITDA ratio, and average term debt fixed interest rate.",
+    "expected_facts": ["15.8% effective tax rate", "0.65x Debt-to-EBITDA ratio", "3.12% average fixed interest rate across term debt"]
+  },
+  {
+    "task_id": "fin_05",
+    "category": "Liquidity & Solvency Audit",
+    "query": "Compare liquidity buffers and cash balance positions between Tesla Inc. and Apple Inc.",
+    "expected_facts": ["$29.10 Billion cash & investments for Tesla", "$172.96 Billion cash & marketable securities for Apple"]
+  }
+]

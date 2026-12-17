@@ -1,0 +1,1 @@
+26 initial draft rejections, 23 recovered (88.46% recovery rate).

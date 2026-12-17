@@ -1,0 +1,26 @@
+group,baseline,n,DILS %,baseline %,diff (pp),95% CI (pp),DILS-only right,baseline-only right,McNemar p,Holm p
+minimax-m3.1-flash,single,12,75.0,100.0,-25.0,"[-50.0, 0.0]",0,3,0.25,1.0
+minimax-m3.1-flash,cot,12,75.0,83.3,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+minimax-m3.1-flash,self_consistency,12,75.0,100.0,-25.0,"[-50.0, 0.0]",0,3,0.25,1.0
+minimax-m3.1-flash,debate,12,75.0,91.7,-16.7,"[-41.7, 0.0]",0,2,0.5,1.0
+minimax-m3.1-flash,worker_reviewer,12,75.0,100.0,-25.0,"[-50.0, 0.0]",0,3,0.25,1.0
+mistral-large-4,single,12,75.0,83.3,-8.3,"[-41.7, 25.0]",2,3,1.0,1.0
+mistral-large-4,cot,12,75.0,75.0,0.0,"[-25.0, 25.0]",1,1,1.0,1.0
+mistral-large-4,self_consistency,12,75.0,100.0,-25.0,"[-50.0, 0.0]",0,3,0.25,1.0
+mistral-large-4,debate,12,75.0,66.7,8.3,"[0.0, 25.0]",1,0,1.0,1.0
+mistral-large-4,worker_reviewer,12,75.0,75.0,0.0,"[-25.0, 25.0]",1,1,1.0,1.0
+nemotron-3-ultra,single,12,91.7,100.0,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+nemotron-3-ultra,cot,12,91.7,100.0,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+nemotron-3-ultra,self_consistency,12,91.7,100.0,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+nemotron-3-ultra,debate,12,91.7,91.7,0.0,"[0.0, 0.0]",0,0,1.0,1.0
+nemotron-3-ultra,worker_reviewer,12,91.7,100.0,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+nemotron-3.5-lightning-30b,single,12,75.0,83.3,-8.3,"[-25.0, 0.0]",0,1,1.0,1.0
+nemotron-3.5-lightning-30b,cot,12,75.0,66.7,8.3,"[0.0, 25.0]",1,0,1.0,1.0
+nemotron-3.5-lightning-30b,self_consistency,12,75.0,91.7,-16.7,"[-41.7, 0.0]",0,2,0.5,1.0
+nemotron-3.5-lightning-30b,debate,12,75.0,75.0,0.0,"[0.0, 0.0]",0,0,1.0,1.0
+nemotron-3.5-lightning-30b,worker_reviewer,12,75.0,66.7,8.3,"[0.0, 25.0]",1,0,1.0,1.0
+ALL,single,48,79.2,91.7,-12.5,"[-25.0, 0.0]",2,8,0.109375,1.0
+ALL,cot,48,79.2,81.2,-2.1,"[-10.4, 6.2]",2,3,1.0,1.0
+ALL,self_consistency,48,79.2,97.9,-18.8,"[-31.2, -8.3]",0,9,0.00390625,0.09765625
+ALL,debate,48,79.2,81.2,-2.1,"[-8.3, 4.2]",1,2,1.0,1.0
+ALL,worker_reviewer,48,79.2,85.4,-6.2,"[-16.7, 4.2]",2,5,0.453125,1.0

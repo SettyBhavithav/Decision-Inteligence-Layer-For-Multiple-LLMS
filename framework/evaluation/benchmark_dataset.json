@@ -1,0 +1,152 @@
+[
+  {
+    "id": "task_research_1",
+    "category": "research_question",
+    "query": "What is the relationship between dynamic trust tracking and Expected Calibration Error in multi-agent systems?",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_research_2",
+    "category": "research_question",
+    "query": "Trace the mathematical properties of Platt-calibrated confidence estimators under high-variance noise models.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_research_3",
+    "category": "research_question",
+    "query": "Analyze how exponential moving average trust updates mitigate error propagation in sequential reasoning chains.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_research_4",
+    "category": "research_question",
+    "query": "Evaluate the trade-offs between black-box metadata signal calibration and white-box token logprob access.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_research_5",
+    "category": "research_question",
+    "query": "Synthesize the consensus bias failure modes reported in multi-agent debate protocols.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_writing_1",
+    "category": "technical_writing",
+    "query": "Write a 3-paragraph summary of claim-verification routing protocols using Lyapunov stability proofs.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_writing_2",
+    "category": "technical_writing",
+    "query": "Draft a section detailing the performance trade-offs of adaptive communication bypasses.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_writing_3",
+    "category": "technical_writing",
+    "query": "Draft an architectural summary comparing Directed Acyclic Graph orchestrators to open-ended group chat loops.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_writing_4",
+    "category": "technical_writing",
+    "query": "Write a formal technical section explaining Platt scaling logistic regression over trajectory metadata features.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_writing_5",
+    "category": "technical_writing",
+    "query": "Construct a comparative section detailing the Time-to-First-Token savings of dynamic message filtering.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_citation_1",
+    "category": "citation",
+    "query": "Verify the citation mappings and inline references for the DILS framework outline.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_citation_2",
+    "category": "citation",
+    "query": "Check if claim 'calibration reduces ECE to 0.29' is correctly supported by citation [source_2].",
+    "complexity": "high"
+  },
+  {
+    "id": "task_citation_3",
+    "category": "citation",
+    "query": "Audit inline references for claims regarding Chain-of-Thought prompting parameter limits under 100B models.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_citation_4",
+    "category": "citation",
+    "query": "Verify provenance mappings linking self-consistency sampling overheads to token cost scaling.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_citation_5",
+    "category": "citation",
+    "query": "Check factual alignment of citations supporting black-box failure attribution in closed-source APIs.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_reasoning_1",
+    "category": "reasoning",
+    "query": "Deduce the root cause when Research Agent has 92% trust but calibrated confidence falls to 18%.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_reasoning_2",
+    "category": "reasoning",
+    "query": "Calculate the joint reliability score when agent trust is 0.75 and Platt calibrated confidence is 0.82.",
+    "complexity": "low"
+  },
+  {
+    "id": "task_reasoning_3",
+    "category": "reasoning",
+    "query": "Analyze a 4-step execution trace where the Writer introduces a factual error that propagates to the Reviewer.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_reasoning_4",
+    "category": "reasoning",
+    "query": "Determine the optimal retry strategy when an API endpoint experiences persistent 503 service outages.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_reasoning_5",
+    "category": "reasoning",
+    "query": "Derive the Maximum A Posteriori (MAP) probability step index given a vector of trust and confidence scores.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_domain_qa_1",
+    "category": "domain_specific_qa",
+    "query": "Compare temperature scaling post-processing with Platt scaling for neural network calibration.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_domain_qa_2",
+    "category": "domain_specific_qa",
+    "query": "Explain how heterogeneous model ensembles break consensus bias in multi-agent decision making.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_domain_qa_3",
+    "category": "domain_specific_qa",
+    "query": "Detail the mechanism of quadratic penalty scaling for hallucination risk in dynamic trust updates.",
+    "complexity": "high"
+  },
+  {
+    "id": "task_domain_qa_4",
+    "category": "domain_specific_qa",
+    "query": "Analyze the impact of zero-shot CoT prompt sensitivity on multi-agent execution stability.",
+    "complexity": "medium"
+  },
+  {
+    "id": "task_domain_qa_5",
+    "category": "domain_specific_qa",
+    "query": "Evaluate how black-box metadata features compensate for missing logprob access in closed API models.",
+    "complexity": "high"
+  }
+]

@@ -1,0 +1,187 @@
+{
+ "n_test_items": 48,
+ "models": [
+  "minimax-m3.1-flash",
+  "mistral-large-4",
+  "nemotron-3-ultra",
+  "nemotron-3.5-lightning-30b"
+ ],
+ "cells": {
+  "minimax-m3.1-flash|gsm8k": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "minimax-m3.1-flash|hotpotqa": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "minimax-m3.1-flash|mmlu": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 33.3,
+   "self_consistency": 100.0,
+   "debate": 66.7,
+   "worker_reviewer": 100.0,
+   "dils": 33.3
+  },
+  "minimax-m3.1-flash|humaneval": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 66.7
+  },
+  "mistral-large-4|gsm8k": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 66.7,
+   "self_consistency": 100.0,
+   "debate": 33.3,
+   "worker_reviewer": 66.7,
+   "dils": 66.7
+  },
+  "mistral-large-4|hotpotqa": {
+   "n": 3,
+   "single": 66.7,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "mistral-large-4|mmlu": {
+   "n": 3,
+   "single": 66.7,
+   "cot": 66.7,
+   "self_consistency": 100.0,
+   "debate": 66.7,
+   "worker_reviewer": 66.7,
+   "dils": 66.7
+  },
+  "mistral-large-4|humaneval": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 66.7,
+   "self_consistency": 100.0,
+   "debate": 66.7,
+   "worker_reviewer": 66.7,
+   "dils": 66.7
+  },
+  "nemotron-3-ultra|gsm8k": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 66.7,
+   "worker_reviewer": 100.0,
+   "dils": 66.7
+  },
+  "nemotron-3-ultra|hotpotqa": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "nemotron-3-ultra|mmlu": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "nemotron-3-ultra|humaneval": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "nemotron-3.5-lightning-30b|gsm8k": {
+   "n": 3,
+   "single": 66.7,
+   "cot": 66.7,
+   "self_consistency": 100.0,
+   "debate": 66.7,
+   "worker_reviewer": 66.7,
+   "dils": 66.7
+  },
+  "nemotron-3.5-lightning-30b|hotpotqa": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 100.0,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 100.0,
+   "dils": 100.0
+  },
+  "nemotron-3.5-lightning-30b|mmlu": {
+   "n": 3,
+   "single": 100.0,
+   "cot": 66.7,
+   "self_consistency": 100.0,
+   "debate": 100.0,
+   "worker_reviewer": 66.7,
+   "dils": 100.0
+  },
+  "nemotron-3.5-lightning-30b|humaneval": {
+   "n": 3,
+   "single": 66.7,
+   "cot": 33.3,
+   "self_consistency": 66.7,
+   "debate": 33.3,
+   "worker_reviewer": 33.3,
+   "dils": 33.3
+  }
+ },
+ "failed_calls": {
+  "minimax-m3.1-flash": [
+   1,
+   132
+  ],
+  "mistral-large-4": [
+   0,
+   132
+  ],
+  "nemotron-3-ultra": [
+   0,
+   132
+  ],
+  "nemotron-3.5-lightning-30b": [
+   0,
+   132
+  ]
+ },
+ "providers": {
+  "minimax-m3.1-flash": [
+   "nvidia"
+  ],
+  "mistral-large-4": [
+   "nvidia"
+  ],
+  "nemotron-3-ultra": [
+   "nvidia"
+  ],
+  "nemotron-3.5-lightning-30b": [
+   "nvidia"
+  ]
+ }
+}

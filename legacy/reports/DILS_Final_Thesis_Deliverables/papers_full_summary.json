@@ -1,0 +1,254 @@
+[
+  {
+    "file": "Chain-of-Thought Prompting Elicits Reasoning.pdf",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning",
+    "authors": "in Large Language Models",
+    "year": "2022",
+    "abstract": "We explore how generating a chain of thought\u2014a series of intermediate reasoning steps\u2014signi\ufb01cantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in suf\ufb01ciently large language models via a simple method called chain-of- thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain-of-thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empir...",
+    "results": "nstance, prompting a PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art accuracy on the GSM8K benchmark of math word problems, surpassing even \ufb01netuned GPT-3 with a veri\ufb01er | of prompt- ing approaches\u2014for instance, varying the permutation of few-shot exemplars can cause the accuracy of GPT-3 on SST-2 to range from near chance (54 | ation) even the order of prompts matter\u2014varying the permutation of few-shot exemplars can cause the accuracy of GPT-3 on SST-2 to range fr",
+    "scope": "(Rashkin et al., 2021; Ye and Durrett, 2022; Wiegreffe et al., 2022,inter alia). Finally, the emergence of chain-of-thought reasoning only at large model scales makes it costly to serve in real-world applications; further research could explore how to induce reasoning in smaller models. 7 Related Work This work is inspired by many research areas, which we detail in an extended related work sectio..."
+  },
+  {
+    "file": "Language Models (Mostly) Know What They Know.pdf",
+    "title": "Language Models (Mostly) Know What They Know",
+    "authors": "Saurav Kadavath\u2217, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez,",
+    "year": "2022",
+    "abstract": "We study whether language models can evaluate the validity of their own claims and predict which questions they will be able to answer correctly. We \ufb01rst show that larger models are well-calibrated on diverse multiple choice and true/false questions when they are provided in the right format. Thus we can approach self-evaluation on open-ended sampling tasks by asking models to \ufb01rst propose answers, and then to evaluate the probability \"P(True)\" that their answers are correct. We \ufb01nd encouraging performance, calibration, and scaling for P(True) on a diverse array of tasks. Performance at self-e...",
+    "results": "8Accuracy Accuracy Improvement Conditioning on P(True) > 0 | \u2022 Replacing an option with \u2018none of the above\u2019 reduces accuracy and calibration signi\ufb01cantly with our models (see Figure 7) | However, our models are also well calibrated on True/False distinctions (see Figure 8), with accuracy and calibration also increasing with model capability",
+    "scope": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 6.2 Broader Impacts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 7 Contribution Statement 23 A Metrics, Formatting Details, and P(IK) Training 24 B Discriminating What Models Know with Entropy or Loss 28 C More P(True) Evaluation Results and Details 30 D Mixed-Arithmetic and Function Syn..."
+  },
+  {
+    "file": "Large Language Models are Zero-Shot Reasoners.pdf",
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "authors": "Takeshi Kojima, The University of Tokyo",
+    "year": "2022",
+    "abstract": "Pretrained large language models (LLMs) are widely used in many sub-\ufb01elds of natural language processing (NLP) and generally known as excellent few-shot learners with task-speci\ufb01c exemplars. Notably, chain of thought (CoT) prompting, a recent technique for eliciting complex multi-step reasoning through step-by- step answer examples, achieved the state-of-the-art performances in arithmetics and symbolic reasoning, dif\ufb01cult system-2 tasks that do not follow the standard scaling laws for LLMs. While these successes are often attributed to LLMs\u2019 ability for few-shot learning, we show that LLMs are...",
+    "results": "increasing the accuracy on MultiArith from 17 | Zero-shot Table 1 summarize accuracy of our method (Zero-shot-CoT) and standard zero-shot prompting (Zero-shot) for each dataset | 5 Table 1: Accuracy comparison of Zero-shot-CoT with Zero-shot on each tasks",
+    "scope": "of your work? [Yes] (c) Did you discuss any potential negative societal impacts of your work? [Yes] (d) Have you read the ethics review guidelines and ensured that your paper conforms to them? [Yes] 2. If you are including theoretical results... (a) Did you state the full set of assumptions of all theoretical results? [N/A] (b) Did you include complete proofs of all theoretical results? [N/A] 3...."
+  },
+  {
+    "file": "Program of Thoughts Prompting Disentangling Computation from Reasoning for Numerical Reasoning Tasks.pdf",
+    "title": "Program of Thoughts Prompting: Disentangling Computa-",
+    "authors": "Program of Thoughts Prompting: Disentangling Computa-, tion from Reasoning for Numerical Reasoning Tasks, \u00a7,\u00b6W enhu Chen\u2217,\u00a7Xueguang Ma\u2217,\u2020Xinyi W ang,\u25e6William W. Cohen",
+    "year": "2022",
+    "abstract": "Recently, there has been significant progress in teaching language models to perform step-by- step reasoning to solve complex numerical reasoning tasks. Chain-of-thoughts prompting (CoT) is the state-of-art method for many of these tasks. CoT uses language models to produce text describing reasoning, and computation, and finally the answer to a question. Here we propose \u2018Program of Thoughts\u2019 (PoT), which uses language models (mainly Codex) to generate text and programming language statements, and finally an answer. In PoT, the computation can be delegated to a program interpreter, which is use...",
+    "results": "In the upper example, for CoT the iteration runs for 50 times, which leads to extremely low accuracy;1 in the lower example, CoT cannot solve the cubic equation with language models and outputs a wron | We show the accuracy for each subcategory in Fig- ure 6 | iter prob 10 50 66 86 50 72 65 38 20 20 56 88 40 62 40 40 PoT CoT Figure 6: PoT and CoT\u2019s breakdown accuracy across different types of questions",
+    "scope": "Our work aims at combining LLM with symbolic execution to solve challenging math problems. PoT would require execution of \u2018generated code\u2019 from LLMs, which could contain certain dangerous or risky code snippets like \u2018import os; os.rmdir()\u2019, etc. We have blocked the LLM from importing any additional modules and restrict it to using the pre-defined modules. Such brutal-force blocking works reasonab..."
+  },
+  {
+    "file": "ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+    "title": "REAC T: S YNERGIZING REASONING AND ACTING IN",
+    "authors": "REAC T: S YNERGIZING REASONING AND ACTING IN",
+    "year": "2022",
+    "abstract": "While large language models (LLMs) have demonstrated impressive performance across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-speci\ufb01c actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to...",
+    "results": ", 2022), a recently proposed online shopping website environment with 1 | Recently, (Madaan & Yazdanbakhsh, 2022) systematically studied the formulation and structure of CoT, and | example trajectory of ReAct, Act, and ReAct-IM on the same ALFWorld game, pick_clean_then_place_in_recep-Knife-None-CounterTop-10/ trial_T20190909_110445_675754",
+    "scope": "using better decoding (e.g. beam search) might help address this issue. 6 Published as a conference paper at ICLR 2023 8b 62b 540b size 0 5 10 15 20 25 30HotpotQA EM learning = prompt 8b 62b 540b size learning = finetune Method Standard CoT Act ReAct Figure 3: Scaling results for prompting and \ufb01netuning on HotPotQA withReAct (ours) and baselines. 4 D ECISION MAKING TASKS We also test ReAct on two..."
+  },
+  {
+    "file": "SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT.pdf",
+    "title": "SELF -C ONSISTENCY IMPROVES CHAIN OF THOUGHT",
+    "authors": "SELF -C ONSISTENCY IMPROVES CHAIN OF THOUGHT, REASONING IN LANGUAGE MODELS, Xuezhi Wang\u2020\u2021 Jason Wei\u2020 Dale Schuurmans\u2020 Quoc Le\u2020 Ed H. Chi\u2020",
+    "year": "2022",
+    "abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It \ufb01rst samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to it...",
+    "results": "9% absolute accuracy gains), SV AMP (Patel et al | 1 Table 1: Accuracy comparison of different answer aggregation strategies on PaLM-540B | In Table 1, we show the test accuracy over a set of reasoning tasks by using different answer aggregation strategies",
+    "scope": ", one could use self-consistency to generate better supervised data to \ufb01ne-tune the model, such that the model can give more accurate predictions in a single inference run after \ufb01ne-tuning. In addition, we observed that language models can sometimes generate incorrect or nonsensical reasoning paths (e.g., the StrategyQA example in Table 4, the two population numbers are not exactly correct), and f..."
+  },
+  {
+    "file": "STaR  Self-Taught Reasoner.pdf",
+    "title": "STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning",
+    "authors": "Bootstrapping Reasoning With Reasoning",
+    "year": "2022",
+    "abstract": "Generating step-by-step \"chain-of-thought\" rationales improves language model performance on complex reasoning tasks like mathematics or commonsense question-answering. However, inducing language model rationale generation cur- rently requires either constructing massive rationale datasets or sacri\ufb01cing accuracy by using only few-shot inference. We propose a technique to iteratively leverage a small number of rationale examples and a large dataset without rationales, to boot- strap the ability to perform successively more complex reasoning. This technique, the \"Self-Taught Reasoner\" (STaR), re...",
+    "results": "5 Iterations Accuracy (%) 0 20 40 60 80 100 0 4 8 12 16 20 24 28 1 2 3 4 5 (a) Without rationalization Iterations 0 20 40 | 60 80 100 0 4 8 12 16 1 2 3 4 5 (b) With rationalization Figure 4: A visualization of the accuracy of n-digit summation with each iteration of STaR with and without rationalization for arithmetic | After running STaR for 16 iterations, the overall accuracy is 89",
+    "scope": "should more closely investigate the link between STaR and the RL objective above. 3.2 Rationalization Q: Where do you put your grapes just before checking out? Answer Choices: (a) mouth (b) grocery cart (CORRECT) (c) super market (d) fruit basket (e) fruit market A: The answer should be the place where grocery items are placed before checking out. Of the above choices, grocery cart makes the most..."
+  },
+  {
+    "file": "Socratic Models Composing Zero-Shot Multimodal Reasoning with Language.pdf",
+    "title": "Socratic Models: Composing Zero-Shot Multimodal Reasoning with Language",
+    "authors": "Multimodal Reasoning with Language",
+    "year": "2022",
+    "abstract": "Large pretrained (e.g., \u201cfoundation\u201d) models exhibit distinct capabilities depending on the domain of data they are trained on. While these domains are generic, they may only barely overlap. For example, visual-language models (VLMs) are trained on Internet-scale image captions, but large language models (LMs) are further trained on Internet-scale text with no images (e.g., spreadsheets, SAT questions, code). As a result, these models store different forms of commonsense knowledge across different domains. In this work, we show that this diversity is symbiotic, and can be leveraged through Soc...",
+    "results": "704 ImageNet Accuracy 65 | , better variants of CLIP) [ 3], as measured by zero-shot image classi\ufb01cation accuracy on ImageNet [ 29] \u2013 with correlation coef\ufb01cients of 0 | ate histories (beyond what is presented in this work) that capture relevant evidence to improve the accuracy of conclusions, and (ii) how to elicit chain of thought prompting [56] to decompose multi-step prob",
+    "scope": ". Zero-shot or few-shot promptingrecently has been shown, notably by Brown et al. [2], to be highly effective for transfer learning. In this approach, a large pretrained language model is zero-shot or few-shot prompted with several examples, without training, to perform a new task. Further methods such as chain-of-thought prompting [56] have shown that even simple prompting modi\ufb01cations can have a..."
+  },
+  {
+    "file": "AUTOGEN ENABLING NEXT-GEN LLM.pdf",
+    "title": "ICLR 2024 Workshop on LLM Agents AU T OGE N: E NABLING NEXT-GEN LLM",
+    "authors": "AU T OGE N: E NABLING NEXT-GEN LLM, APPLICATIONS VIA MULTI-AGENT CONVERSATION, Qingyun Wu\u2217",
+    "year": "2023",
+    "abstract": "We presentAutoGen1, an open-source framework that allows developers to build LLM applications by composing multiple agents to converse with each other to accomplish tasks. AutoGen agents are customizable, conversable, and can oper- ate in various modes that employ combinations of LLMs, human inputs, and tools. It also enables developers to create flexible agent behaviors and conversation pat- terns for different applications using both natural language and code. AutoGen serves as a generic infrastructure and is widely used by AI practitioners and re- searchers to build diverse applications of ...",
+    "results": "Our analysis of the entire dataset reveals that AutoGen achieves an overall accuracy of 69 | 48%, while GPT-4\u2019s accuracy stands at 55 | We evaluated both systems based on 10 randomly selected questions, measuring time and accuracy",
+    "scope": "to explore those safety implications. We provide an expanded discussion in Appendix C, including guidelines for using AutoGen and future work. We welcome contributions from the broader community. ACKNOWLEDGMENTS We extend our heartfelt gratitude to all the contributors and users of AutoGen for their invaluable support and dedication, which have been instrumental in enhancing the quality and funct..."
+  },
+  {
+    "file": "CAMEL Communicative Agents for Mind Exploration of Large Language Model Society.pdf",
+    "title": "CAMEL: Communicative Agents for \u201cMind\u201d Exploration of Large Language Model Society",
+    "authors": "Exploration of Large Language Model Society",
+    "year": "2023",
+    "abstract": "The rapid advancement of chat-based language models has led to remarkable progress in complex task-solving. However, their success heavily relies on human input to guide the conversation, which can be challenging and time-consuming. This paper explores the potential of building scalable techniques to facilitate au- tonomous cooperation among communicative agents, and provides insight into their \u201ccognitive\u201d processes. To address the challenges of achieving autonomous cooperation, we propose a novel communicative agent framework named role- playing . Our approach involves using inception prompti...",
+    "results": "Let F1 and F2 denote two large-scale auto- regressive language models [82] | Table 5: Training Configuration and Hyperparameter Settings Configuration/Hyperparameter Value BF16 Enabled TF32 Enabled Gradient Checkpointing Enabled Epochs 3 Training Batch Size Per GPU 4 Evaluat | rompting methods , such as Chain-of-Thought (CoT) [123], zero-shot-CoT [61], and ReAct [126], have recently been developed to enhance the performance of LLMs on reasoning, arithmetic and decision making",
+    "scope": ", and societal impact of large language models. arXiv preprint arXiv:2102.02503, 2021. [113] Ming Tan. Multi-agent reinforcement learning: Independent versus cooperative agents. In International Conference on Machine Learning, 1997. [114] Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto. Stanford alpaca: An instruction-f..."
+  },
+  {
+    "file": "Generative Agents Interactive Simulacra of Human Behavior.pdf",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": "Joon Sung Park, Stanford University, Stanford, USA",
+    "year": "2023",
+    "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while Permission to make digital or hard copies of part or all of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that ...",
+    "results": "Recent ad- vancements have extended these explorations to deep learning [63] and prompt-based authoring | authoring by letting the agents learn their behavior, and have achieved superhuman performance in recent years in games such as AlphaStar for Starcraft [ 99] and OpenAI Five for Dota 2 [ 11] | To calculate the final retrieval score, we normalize the recency, relevance, and importance scores to the range of[0, 1] using min- max scaling",
+    "scope": "can continue to expand the richness of the agents\u2019 environments. 3.3 Example \u201cDay in the Life\u201d Starting from the single-paragraph description, generative agents begin planning their days. As time passes in the sandbox world, their behaviors evolve as these agents interact with each other and the world, building memories and relationships, and coordinating joint activities. We demonstrate the beha..."
+  },
+  {
+    "file": "METAGPT META PROGRAMMING FOR A.pdf",
+    "title": "METAGPT: M ETA PROGRAMMING FOR A MULTI-AGENT COLLABORATIVE FRAMEWORK",
+    "authors": "METAGPT: M ETA PROGRAMMING FOR A, MULTI-AGENT COLLABORATIVE FRAMEWORK, Sirui Hong1\u2217, Mingchen Zhuge2\u2217, Jiaqi Chen1, Xiawu Zheng3, Yuheng Cheng4,",
+    "year": "2023",
+    "abstract": "Remarkable progress has been made on automated problem solving through so- cieties of agents based on large language models (LLMs). Existing LLM-based multi-agent systems can already solve simple dialogue tasks. Solutions to more complex tasks, however, are complicated through logic inconsistencies due to cascading hallucinations caused by naively chaining LLMs. Here we introduce MetaGPT, an innovative meta-programming framework incorporating efficient human workflows into LLM-based multi-agent collaborations. MetaGPT en- codes Standardized Operating Procedures (SOPs) into prompt sequences for...",
+    "results": ", 2023), to evaluate the functional accuracy of the top-k generated codes: Pass @k = EProblems \u0014 1 \u2212 ( n\u2212c k ) ( n k) \u0015 | 11 (\"Update RGB values in real-time as the color meter moves\", \"P0\"), 12 (\"Test the application for accuracy and performance\", \"P1\") 13 ] 14 \u2018\u2018\u2018 15 16 ## UI Design draft 17 The UI should be minimalistic and i | 7 8 The application will be tested for accuracy and performance using Python\u2019s unittest library",
+    "scope": "except those of computability and physics. More recent, somewhat related work leverages the reasoning ability of Large Language Models (LLMs) and recursively improves prompts of LLMs, to improve performance on certain downstream tasks (Fernando et al., 2023; Zelikman et al., 2023), analogous to the adaptive prompt engineer of 2015 (Schmidhuber, 2015) where one neural network learns to generate se..."
+  },
+  {
+    "file": "Tree of Thoughts Deliberate Problem Solving with Large Language Models.pdf",
+    "title": "Tree of Thoughts: Deliberate Problem Solving",
+    "authors": "with Large Language Models",
+    "year": "2023",
+    "abstract": "Language models are increasingly being deployed for general problem solving across a wide range of tasks, but are still confined to token-level, left-to-right decision-making processes during inference. This means they can fall short in tasks that require exploration, strategic lookahead, or where initial decisions play a pivotal role. To surmount these challenges, we introduce a new framework for language model inference, \u201cTree of Thoughts\u201d (ToT), which generalizes over the popular \u201cChain of Thought\u201d approach to prompting language models, and enables exploration over coherent units of text (\u201c...",
+    "results": "[4] improves LMs code generation accuracy by injecting feedback messages generated by the LM itself based on its code execution results | mulation is thus more versatile and handles challenging tasks on which GPT-4 only achieves very low accuracy with standard prompts | Another recent work very relevant to ours is \u201cself-eval guided decoding\u201d [ 39]",
+    "scope": ": (a) Breadth-first search (BFS) (Algorithm 1) maintains a set of the b most promising states per step. This is used for Game of 24 and Creative Writing where the tree depth is limit (T \u2264 3), and initial thought steps can be evaluated and pruned to a small set (b \u2264 5). (b) Depth-first search (DFS) (Algorithm 2) explores the most promising state first, until the final output is reached ( t > T), or..."
+  },
+  {
+    "file": "Adaptive Data Flywheel Applying MAPE Control Loops to AI Agent.pdf",
+    "title": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics",
+    "authors": "V olume 5: Industry Track, pages 438\u2013454, March 25-27, 2026 \u00a92026 Association for Computational Linguistics, Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent",
+    "year": "2024",
+    "abstract": "Enterprise AI agents must continuously adapt to maintain accuracy, reduce latency, and re- main aligned with user needs. We present a practical implementation of a data fly- wheel in NVInfo AI, NVIDIA\u2019s Mixture-of- Experts (MoE) Knowledge Assistant serving over 30,000 employees. By operationaliz- ing a MAPE-driven data flywheel, we built a closed-loop system that systematically ad- dresses failures in retrieval-augmented genera- tion (RAG) pipelines and enables continuous learning. Over a 3-month post-deployment pe- riod, we monitored feedback and collected 495 negative samples. Analysis revea...",
+    "results": "7% gain in accuracy and a 40% latency reduction | component was migrated to a smaller 8B-parameter model (a 10x reduction) while retaining 96 percent accuracy and reducing latency by 70 percent | ed from analyzing 250/495 samples) Although the expert routing classifier demonstrated high overall accuracy, our analysis revealed that certain low-frequency query classes exhibited poor data representation",
+    "scope": "in- cludes automated error attribution using ML clas- sifiers, continuous learning without catastrophic forgetting, and multi-agent coordination for system- wide intelligence. Organizations adopting data fly- wheels will build adaptive AI systems that continu- ously improve through real-world usage, transform- ing agents into self-enhancing assets. 6 Limitations While our work demonstrates the ef..."
+  },
+  {
+    "file": "AgentVerse Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors.pdf",
+    "title": "AGENT VERSE : F ACILITATING MULTI-AGENT COLLAB -",
+    "authors": "AGENT VERSE : F ACILITATING MULTI-AGENT COLLAB -, ORATION AND EXPLORING EMERGENT BEHAVIORS, Weize Chen1\u2217, Yusheng Su1\u2217, Jingwei Zuo 1, Cheng Yang3B, Chenfei Yuan1,",
+    "year": "2024",
+    "abstract": "Autonomous agents empowered by Large Language Models (LLMs) have under- gone significant improvements, enabling them to generalize across a broad spec- trum of tasks. However, in real-world scenarios, cooperation among individuals is often required to enhance the efficiency and effectiveness of task accomplishment. Hence, inspired by human group dynamics, we propose a multi-agent framework AGENT VERSE that can effectively orchestrate a collaborative group of expert agents as a greater-than-the-sum-of-its-parts system. Our experiments demonstrate that AGENT VERSE can proficiently deploy multi-a...",
+    "results": "cc/paper_files/paper/2022/hash/ 9d5609613524ecf4f15af0f7b31abca4-Abstract-Conference | The recent advance of Large Language Models (LLMs) (OpenAI, 2023a; Anil et al | 6 Preprint Query: Recently, it has become popular to verify the mathematical reasoning abilities of LLMs by observing if t",
+    "scope": "In this work, we introduce AGENT VERSE that facilitates multiple autonomous agents to simulate human groups to accomplish tasks, and discuss the emergent social behaviors of agents during this process. AGENT VERSE is an advanced attempt; thus, there are some techniques withinAGENT VERSE that still have room for improvement and are worthy of exploration. In this section, we delve into these aspect..."
+  },
+  {
+    "file": "ChatEval Towards Better LLM-based Evaluators through Multi-Agent Debate.pdf",
+    "title": "CHATEVAL: T OWARDS BETTER LLM- BASED EVALUA -",
+    "authors": "TORS THROUGH MULTI -AGENT DEBATE, Chi-Min Chan, Weize Chen, Yusheng Su, Jianxuan Yu, Zhiyuan Liu\u2217, Department of Computer Science and Technology",
+    "year": "2024",
+    "abstract": "Text evaluation has historically posed significant challenges, often demanding substantial labor and time cost. With the emergence of large language models (LLMs), researchers have explored LLMs\u2019 potential as alternatives for human evaluation. While these single-agent-based approaches show promise, experi- mental results suggest that further advancements are needed to bridge the gap between their current effectiveness and human-level evaluation quality. Recog- nizing that best practices of human evaluation processes often involve multiple human annotators collaborating in the evaluation, we re...",
+    "results": "Still, the average human annotations accuracy which is 71 | Specifically, the multi-agent-based method improves the accuracy by 6 | 5 Table 1: Accuracy (Acc",
+    "scope": "Not explicitly found..."
+  },
+  {
+    "file": "Mixture-of-Agents Enhances Large Language Model Capabilities.pdf",
+    "title": "Mixture-of-Agents Enhances Large Language Model",
+    "authors": "Capabilities, Junlin Wang, Duke University",
+    "year": "2024",
+    "abstract": "Recent advances in large language models (LLMs) demonstrate substantial capa- bilities in natural language understanding and generation tasks. With the growing number of LLMs, how to harness the collective expertise of multiple LLMs is an exciting open direction. Toward this goal, we propose a new approach that lever- ages the collective strengths of multiple LLMs through a Mixture-of-Agents (MoA) methodology. In our approach, we construct a layered MoA architecture wherein each layer comprises multiple LLM agents. Each agent takes all the outputs from agents in the previous layer as auxiliary...",
+    "results": "The results are presented in Table 8, where we show that our method consistently enhances accuracy by a significant margin | I, 2023) have significantly advanced the field of natural language understanding and generation in recent years | 1 LLM Reasoning In order to improve generation quality of LLMs, recent researches have experienced great progresses in optimizing LLMs to various downstream tasks throu",
+    "scope": ". Limitations. Our proposed method requires iterative aggregation of model responses, which means the model cannot decide the first token until the last MoA layer is reached. This potentially results in a high Time to First Token (TTFT), which can negatively impact user experience. To mitigate this issue, we can limit the number of MoA layers, as the first response aggregation has the most signifi..."
+  },
+  {
+    "file": "Multiagent Finetuning Self Improvement with Diverse Reasoning Chains.pdf",
+    "title": "MULTIAGENT FINETUNING : S ELF IMPROVEMENT WITH",
+    "authors": "MULTIAGENT FINETUNING : S ELF IMPROVEMENT WITH, DIVERSE REASONING CHAINS, Vighnesh Subramaniam\u2217",
+    "year": "2024",
+    "abstract": "Large language models (LLMs) have achieved remarkable performance in recent years but are fundamentally limited by the underlying training data. To improve models beyond the training data, recent works have explored how LLMs can be used to generate synthetic data for autonomous self-improvement. However, successive steps of self-improvement can reach a point of diminishing returns. In this work, we propose a complementary approach towards self-improvement where finetuning is applied to a multiagent society of language models. A group of language models, all starting from the same base model, a...",
+    "results": "025 1 2 3 4 5 Iterations of \ufb01netuning Iterations of \ufb01netuning Iterations of \ufb01netuning 45 50 55 60 65Accuracy Phi-3 Multiagent FT (Ours) Single-agent FT 1 2 3 4 5 16 18 20 22 24 26 28 30 Mistral Multiagent FT | Accuracy is reported based on how 5 Published as a conference paper at ICLR 2025 frequently the model return | For example, the accuracy of Phi-3 increased from 58",
+    "scope": ". This work opens new avenues for future research in language model enhancement and sets a foundation for further advancements in the field. 10 Published as a conference paper at ICLR 2025 ACKNOWLEDGMENTS This work was supported by the Center for Brains, Minds, and Machines, NSF STC award CCF- 1231216, the NSF award 2124052, the MIT CSAIL Machine Learning Applications Initiative, the MIT-IBM Watso..."
+  },
+  {
+    "file": "Benchmark Self-Evolving A Multi-Agent Framework for Dynamic LLM Evaluation.pdf",
+    "title": "Proceedings of the 31st International Conference on Computational Linguistics , pages 3310\u20133328",
+    "authors": "January 19\u201324, 2025. \u00a92025 Association for Computational Linguistics, 3310, Benchmark Self-Evolving:",
+    "year": "2025",
+    "abstract": "This paper presents a benchmark self-evolving framework to dynamically evaluate rapidly ad- vancing Large Language Models (LLMs). We utilize a multi-agent system to reframe new evolving instances with high confidence that ex- tend existing benchmarks. Towards a more scal- able, robust and fine-grained evaluation, we im- plement six reframing operations to construct evolving instances testing LLMs against di- verse queries, shortcut biases and probing their problem-solving sub-abilities. With this frame- work, we extend datasets across general and specific tasks, through various iterations. Ex-...",
+    "results": "For example, while ChatGPT consistently achieves 80\u223c90% accuracy on five tasks, its proficiency diverges under our evolved evaluation, remain- ing stable only on Bo | Acknowledgements This research is supported by National Key R&D Program of China (2023YFF1204800) and National Natural Science Foundation of China (No | 1 1 Introduction Recent advancements in Large Language Mod- els (LLMs) (Touvron et al",
+    "scope": "in these models, and guide the selection of the most applicable LLM for specific applica- tions. Besides, a systematic assessment of LLMs would inspire further potential improvement. * Equal contribution. 1Code and data are available at https://github.com/ NanshineLoong/Self-Evolving-Benchmark.git. Benchmarks ManualEvolving Benchmarks Self-Evolving GSM8K CSQA LogiQA PrOntoQA \u2026 LLMsEvolving MATH C..."
+  },
+  {
+    "file": "Confidence Calibration for Multimodal LLMs An Empirical Study through Medical VQA.pdf",
+    "title": "Confidence Calibration for Multimodal LLMs:",
+    "authors": "An Empirical Study through Medical VQA, Yuetian Du1, Yucheng Wang2, Ming Kong1, Tian Liang1, Qiang Long3, Bingdi, Chen3,4, and Qiang Zhu1 (B)",
+    "year": "2025",
+    "abstract": ". Multimodal Large Language Models (MLLMs) show great potential in medical tasks, but their elicited confidence often misaligns with actual accuracy, potentially leading to misdiagnosis or overlooking correct advice. This study presents the first comprehensive analysis of the relationship between accuracy and confidence in medical MLLMs. It proposes a novel method that combines Multi-Strategy Fusion-Based Interrogation (MS-FBI) with auxiliary expert LLM assessment, aiming to improve confidence calibration in Medical Visual Question Answering (VQA). Experiments demonstrate that our method reduc...",
+    "results": "ected Cal- ibration Error(ECE) [6] quantifies the deviation between model confidence and predictive accuracy by partitioning confidence scores intoM equally spaced bins Bm (m = 1, | Experiments demonstrate that our method reduces the Expected Calibration Error (ECE) by an average of 40% across three Medical VQA datasets, significantly enhancing MLLMs\u2019 reliability | r, as such white-box methods are not applicable to closed-source commercial mod- els like ChatGPT, recent research has gradually shi",
+    "scope": "Not explicitly found..."
+  },
+  {
+    "file": "When Debate Fails Bias Reinforcement in Large Language Models.pdf",
+    "title": "WHEN DEBATE FAILS : BIAS REINFORCEMENT IN LARGE LANGUAGE MODELS",
+    "authors": "WHEN DEBATE FAILS :",
+    "year": "2025",
+    "abstract": "Large Language Models (LLMs) solve complex problems using training-free meth- ods like prompt engineering and in-context learning, yet ensuring reasoning correct- ness remains challenging. While self-correction methods such as self-consistency and self-refinement aim to improve reliability, they often reinforce biases due to the lack of effective feedback mechanisms. Multi-Agent Debate (MAD) has emerged as an alternative, but we identify two key limitations: bias reinforcement, where debate amplifies model biases instead of correcting them, and lack of perspective diversity, as all agents shar...",
+    "results": "0% accuracy gain over standard prompting on MetaNIM Arena dataset and a +20 | shown in Figure 7, higher temperature (further diversity) correlates with increased optimal action accuracy, indicating that greater diversity in generated prompts contributes to improved reasoning performan | l results (detailed in \u00a73) confirm that CoT prompting leads to a measurable improvement in decision accuracy, particularly in complex scenarios where retrieving and applying prior knowledge is essential",
+    "scope": "will explore how these techniques enhance decision-making beyond structured games. 10 Preprint. ACKNOWLEDGMENTS This work was supported by Center for Applied Research in Artificial Intelligence (CARAI) grant funded by DefenseAcquisition Program Administration (DAPA) and Agency for Defense Develop- ment (ADD) (UD230017TD). REFERENCES The claude 3 model family: Opus, sonnet, haiku. Josh Achiam, Ste..."
+  },
+  {
+    "file": "Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf",
+    "title": "Which Agent Causes Task Failures and When?",
+    "authors": "On Automated Failure Attribution of LLM Multi-Agent Systems, Shaokun Zhang * \u2020 1 Ming Yin * 2 Jieyu Zhang 3 Jiale Liu 1 Zhiguang Han 4 Jingyang Zhang 2 Beibin Li 5, Chi Wang 6 Huazheng Wang 7 8 Yiran Chen 2 Qingyun Wu 1 8",
+    "year": "2025",
+    "abstract": "Failure attribution in LLM multi-agent sys- tems\u2014identifying the agent and step responsible for task failures\u2014provides crucial clues for sys- tems debugging but remains underexplored and labor-intensive. In this paper, we propose and for- mulate a new research area: automated failure attribution for LLM multi-agent systems. To sup- port this initiative, we introduce the Who&When dataset, comprising extensive failure logs from 127 LLM multi-agent systems with fine-grained annotations linking failures to specific agents and decisive error steps. Using the Who&When, we develop and evaluate three ...",
+    "results": "5% accuracy in identifying failure-responsible agents but only 14 | 77% accuracy in identifying decisive error steps within the hand-crafted agentic system | three metrics to evaluate the performance of vari- ous failure attribution methods: (1) Agent-Level Accuracy: This metric measures the percentage of correctly predicted failure-responsible agents by failure a",
+    "scope": "of each method, as well as their performance across different conditions, in- cluding model variations, historical context lengths, and the presence or absence of query labels. The results underscore the complexity of using LLMs for failure analysis in multi- agent systems. For example, the best-performing method achieved only 8.77% accuracy in identifying decisive error steps within the hand-cra..."
+  },
+  {
+    "file": "AGENTIC CONFIDENCE CALIBRATION.pdf",
+    "title": "AGENTICCONFIDENCECALIBRATION Anonymous authors",
+    "authors": "001",
+    "year": "2026",
+    "abstract": "AI agents are rapidly advancing from passive language models to autonomous systems executing complex, multi-step tasks. Yet their overconfidence in failure remains a fundamental barrier to deployment in high-stakes settings. Existing calibration methods, built for static single-turn outputs, cannot address the unique challenges of agentic systems, such as compounding errors along trajectories, uncer- tainty from external tools, and opaque failure modes. To address these challenges, we introduce, for the first time, the problem ofAgentic Confidence Calibration and proposeHolistic Trajectory Cal...",
+    "results": ", 2017), which measures the accuracy of confidence scores; theBrier Score (BS)(Brier, 1950), a proper scoring rule assessing both calibr | , 2017): ECE measures the difference between a model\u2019s average confidence and its actual accuracy | The ECE is the weighted average of the absolute difference between the accuracy and confidence of each bin: ECE= MX m=1 |Bm| N |acc(Bm)\u2212conf(B m)|(6) where acc(Bm) and conf(Bm) ar",
+    "scope": "that define the boundaries of this work and offer avenues for future research. Grey-Box Dependency.Our methodology is fundamentally a grey-box approach, as it requires access to token-levellogprobs to compute the diagnostic feature set. Consequently, it cannot be directly applied to models that do not expose this information through their APIs, such as the current version of Anthropic\u2019s Claude se..."
+  },
+  {
+    "file": "AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf",
+    "title": "AGEN TRACER : W HO IS INDUCING FAILURE IN THE",
+    "authors": "AGEN TRACER : W HO IS INDUCING FAILURE IN THE, LLM A GENTIC SYSTEMS ?, Guibin Zhang",
+    "year": "2026",
+    "abstract": "Large Language Model (LLM)-based agentic systems, often comprising multiple models, complex tool invocations, and orchestration protocols, substantially out- perform monolithic agents. Yet this very sophistication amplifies their fragility, making them more prone to system failure. Pinpointing the specific agent or step responsible for an error within long execution traces defines the task of agentic system failure attribution . Current state-of-the-art reasoning LLMs, however, remain strikingly inadequate for this challenge, with accuracy generally below 10%. To address this gap, we propose A...",
+    "results": "ent state-of-the-art reasoning LLMs, however, remain strikingly inadequate for this challenge, with accuracy generally below 10% | , 2023), yet achieved accuracy below 10% | The total reward Rk for a candidate predic- tion \u02c6pk is a gated combination of content accuracy and format compliance: R(\u02c6pk) = Iformat \u00b7 \u0010 \u03bb \u00b7 rstep(\u02c6tk) + (1 \u2212 \u03bb) \u00b7 ragent(\u02c6ik) \u0011 , (11) whose c",
+    "scope": "of relying on a single monolithic model have become increasingly conspicuous. Consequently, numerous multi-agent frameworks, motivated by collective intelligence (Wang et al., 2025a; Zhang et al., 2024a;b) and the society of mind theory (Minsky, 1988; Li et al., 2023), have emerged, ensembling multiple LLM agents to achieve refined subtask orchestration (Zhang et al., 1 Published as a conference..."
+  },
+  {
+    "file": "Demystifying Multi-Agent Debate The Role of Confidence and Diversity.pdf",
+    "title": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity",
+    "authors": "Xiaochen Zhu*, Caiqi Zhang*, Yizhou Chi",
+    "year": "2026",
+    "abstract": "Multi-agent debate (MAD) is widely used to improve large language model (LLM) perfor- mance through test-time scaling, yet recent work shows that vanilla MAD often underper- forms simple majority vote despite higher com- putational cost. Studies show that, under homo- geneous agents and uniform belief updates, de- bate preserves expected correctness and there- fore cannot reliably improve outcomes. Draw- ing on findings from human deliberation and collective decision-making, we identify two key mechanisms missing from vanilla MAD: (i) diversity of initial viewpoints and (ii) explicit, calibrat...",
+    "results": "9 Dataset Accuracy 0 | 45Initial Diversity Dataset Accuracy vs Initial Round Diversity Pearson r=-0 | 9 Dataset Accuracy 0",
+    "scope": "is needed to assess whether our findings generalize to more open-ended, interactive, or real-world multi-agent settings. Ethics Statement Our research adheres to strict ethical guidelines. We verified the licenses of all the software and datasets used in this study to ensure full compli- ance with their terms. No privacy concerns have been identified. We have conducted a thorough assessment of th..."
+  },
+  {
+    "file": "MASPrism Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals.pdf",
+    "title": "MASPrism: Lightweight Failure Attribution for Multi-Agent",
+    "authors": "Systems Using Prefill-Stage Signals, Yang Liu, Sun Yat-sen University",
+    "year": "2026",
+    "abstract": "Failure attribution in LLM-based multi-agent systems aims to iden- tify the steps that contribute to a failed execution. This task remains difficult because a single execution can contain many agent actions and tool calls, failure evidence can appear many steps after the original mistake, and existing methods often rely on costly agent workflows, replay, or training on synthetic failure logs. To address these challenges, we proposeMASPrism, a lightweight framework that performs failure attribution using prefill-stage signals from a small language model (SLM).MASPrismfirst extracts token-level ...",
+    "results": "best performance on three of the four evaluated subsets across Who&When and TRAIL, improving Top-1 accuracy on Who&When-HC by 33 | e SLM,MASPrismachieves the best performance on three of the four evaluated subsets, improving Top-1 accuracy on Who&When-HC from 20 | each failed trace is mapped to a unique root-cause step, we report Top-1 root-cause identification accuracy",
+    "scope": "of Existing Approaches.Recent studies attempt to automate this failure attribution process through several directions. We refer to the first direction asagent-basedfailure attribution, where researchers design a diagnostic agent or workflow to reason over the failed trace\ud835\udc3f and identify the root cause [3, 37, 49, 51]. Such methods range from direct prompting with a single diagnostic agent to multi..."
+  },
+  {
+    "file": "Rethinking Failure Attribution in Multi-Agent Systems A Multi-Perspective Benchmark and Evaluation.pdf",
+    "title": "Rethinking Failure Attribution in Multi-Agent Systems: A",
+    "authors": "Multi-Perspective Benchmark and Evaluation, Yeonjun In\u2217",
+    "year": "2026",
+    "abstract": "Failure attribution is essential for diagnosing and improving multi- agent systems (MAS), yet existing benchmarks and methods largely assume a single deterministic root cause for each failure. In prac- tice, MAS failures often admit multiple plausible attributions due to complex inter-agent dependencies and ambiguous execution trajec- tories. We revisit MAS failure attribution from a multi-perspective standpoint and proposemulti-perspective failure attribution, a prac- tical paradigm that explicitly accounts for attribution ambiguity. To support this setting, we introduceMP-Bench, the first be...",
+    "results": "-Once method [34] in a zero-shot setting, which provides a favorable balance between efficiency and accuracy | To mitigate this burden, recent studies have ex- plored automating failure attribution in MAS [11, 13, 25, 31, 32, 34] | 1 LLM-based Multi-Agent Systems Multi-agent systems built on LLMs have recently emerged as an effective paradigm for solving complex tasks through collaboration among multiple",
+    "scope": "WhileMP-Benchestablishes the first rigorous benchmark for multi- perspective failure attribution, it also has several limitations that suggest directions for future work. Domain Coverage.Our benchmark currently focuses on general- purpose assistant tasks. Extending the benchmark to more special- ized domains, such as scientific research, software engineering, and creative tasks, would broaden its..."
+  },
+  {
+    "file": "Trust-Aware Multi-Agent Traceability Confidence-Calibrated Knowledge Graphs for Consistent Software Artifact Management.pdf",
+    "title": "Trust-Aware Multi-Agent Traceability: Confidence-Calibrated Knowledge Graphs for",
+    "authors": "Confidence-Calibrated Knowledge Graphs for, Consistent Software Artifact Management, Mohamed Essam, Kareem Wael, Azza Hassan, Ahmed Haitham, Mahmoud Soliman*, Samer Saber, Ibrahim Habib",
+    "year": "2026",
+    "abstract": "\u2014Multi-agent AI systems are increasingly used to automate software engineering tasks including requirements analysis, architecture design, test generation, and traceability linking. When these agents operate as a sequential pipeline over shared software artifacts, errors and low-confidence de- cisions made by upstream agents propagate to downstream stages, producing orphaned requirements, contradictory links, and compliance gaps that pose significant risks in safety-critical domains. We propose a trust-aware coordination framework where a shared knowledge graph serves as both centralized seman...",
+    "results": "TABLE II TRACEABILITYLINKPREDICTIONACCURACY(GLOBALAVERAGE) Baseline Precision Recall F1-Score MAP TF-IDF + Cosine 1 | TABLE III FULLPIPELINEACCURACY BYRELATIONSHIPTYPE Relationship Path Precision F1 MAP REF_BY SysReq\u2192SwReq 1 | TABLE VII IMPACT OFCREATIONTHRESHOLD(\u03b8 create)ONTRACEABILITY ACCURACY ANDMANUALEFFORT(AVERAGED ACROSS5 DATASETS) \u03b8create Precision Recall F1-Score Queue Size 0",
+    "scope": "include automated conflict resolution, domain generalization to adjacent regulated areas such as avionics and medical devices, and confidence calibration in the absence of ground truth. More broadly, the pattern of using calibrated confidence as a coordination signal generalizes to any multi-stage AI pipeline in which upstream decisions constrain downstream behavior, and the core contribution\u2014tha..."
+  }
+]

@@ -1,0 +1,42 @@
+# DILS FROZEN CONFIGURATION FOR SCIENTIFIC REPRODUCIBILITY
+global:
+  seed: 42
+  execution_mode: "real"
+  llm_providers:
+    primary: "nvidia_nim"
+    nim_endpoint: "https://integrate.api.nvidia.com/v1"
+  sampling:
+    temperature: 0.2
+    top_p: 0.95
+    max_tokens: 1024
+
+dils_middleware:
+  trust_engine:
+    prior_alpha: 2.0
+    prior_beta: 1.0
+    decay_factor: 0.95
+    min_trust_threshold: 0.60
+  calibration:
+    method: "platt_scaling"
+    temperature: 1.45
+    bins: 5
+  verification:
+    confidence_threshold: 0.85
+    fact_coverage_threshold: 0.75
+    max_retries: 2
+  routing:
+    policy: "heterogeneous_dynamic"
+    default_worker: "meta/llama-3.2-11b-vision-instruct"
+    complex_worker: "nvidia/nemotron-4-340b-instruct"
+    verifier: "nvidia/llama-3.1-nemotron-70b-instruct"
+
+suites:
+  homogeneous_llama11b:
+    generator: "meta/llama-3.2-11b-vision-instruct"
+    verifier: "meta/llama-3.2-11b-vision-instruct"
+  homogeneous_nemotron30b:
+    generator: "nvidia/nemotron-4-340b-reward"
+    verifier: "nvidia/nemotron-4-340b-reward"
+  heterogeneous_mixed:
+    generator: "meta/llama-3.2-11b-vision-instruct"
+    verifier: "nvidia/llama-3.1-nemotron-70b-instruct"

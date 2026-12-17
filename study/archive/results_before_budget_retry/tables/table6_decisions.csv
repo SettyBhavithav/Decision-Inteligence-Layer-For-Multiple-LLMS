@@ -1,0 +1,26 @@
+group,decision,n,share %,final acc % in this bucket
+minimax-m3.1-flash,ACCEPT,173,31.5,95.4
+minimax-m3.1-flash,REGENERATE,93,16.9,55.9
+minimax-m3.1-flash,REJECT,6,1.1,50.0
+minimax-m3.1-flash,RETRY,60,10.9,75.0
+minimax-m3.1-flash,VERIFY,217,39.5,82.9
+nemotron-3-ultra,ACCEPT,306,55.7,94.8
+nemotron-3-ultra,REGENERATE,71,12.9,60.6
+nemotron-3-ultra,REJECT,11,2.0,72.7
+nemotron-3-ultra,RETRY,25,4.6,72.0
+nemotron-3-ultra,VERIFY,136,24.8,87.5
+nemotron-3.5-lightning-30b,ACCEPT,205,37.3,95.1
+nemotron-3.5-lightning-30b,REGENERATE,117,21.3,59.8
+nemotron-3.5-lightning-30b,REJECT,26,4.7,69.2
+nemotron-3.5-lightning-30b,RETRY,60,10.9,70.0
+nemotron-3.5-lightning-30b,VERIFY,141,25.7,87.2
+step-5-preview,ACCEPT,258,47.0,96.9
+step-5-preview,REGENERATE,102,18.6,41.2
+step-5-preview,REJECT,6,1.1,83.3
+step-5-preview,RETRY,57,10.4,78.9
+step-5-preview,VERIFY,126,23.0,82.5
+ALL,ACCEPT,942,42.9,95.5
+ALL,REGENERATE,383,17.4,54.0
+ALL,REJECT,49,2.2,69.4
+ALL,RETRY,202,9.2,74.3
+ALL,VERIFY,620,28.2,84.8

@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "sw_01",
+    "category": "Distributed Architecture",
+    "query": "Detail the Token Bucket rate-limiting parameters, backing Redis cluster version, and burst request thresholds.",
+    "expected_facts": ["Redis Cluster v7.2 sliding window counter", "10,000 requests per minute standard rate limit", "1,500 requests per second burst capacity"]
+  },
+  {
+    "task_id": "sw_02",
+    "category": "Fault Tolerance & Resilience",
+    "query": "Evaluate Resilience4j circuit breaker trip criteria, median latency thresholds, and mandatory sleep window durations.",
+    "expected_facts": ["Circuit trips OPEN when failure rate exceeds 50%", "Median latency exceeds 500ms threshold", "15,000 milliseconds mandatory sleep window before HALF-OPEN"]
+  },
+  {
+    "task_id": "sw_03",
+    "category": "Database Engineering",
+    "query": "Analyze PostgreSQL 15 shard ring partitioning strategy and asynchronous read replica maximum lag thresholds.",
+    "expected_facts": ["64 logical shards via hash ring on tenant_id", "250 milliseconds maximum read replica lag threshold"]
+  },
+  {
+    "task_id": "sw_04",
+    "category": "Event Streaming Infrastructure",
+    "query": "Detail Apache Kafka topic partition count, replication factor across availability zones, and message delivery idempotence settings.",
+    "expected_facts": ["16 partitions per topic with replication factor of 3", "At-Least-Once delivery with enable.idempotence=true and acks=all"]
+  },
+  {
+    "task_id": "sw_05",
+    "category": "Reliability & Failure Recovery",
+    "query": "Audit Dead Letter Queue (DLQ) exponential backoff retry parameters and unconsumed event routing policies.",
+    "expected_facts": ["3 exponential backoff retries (1,000ms initial, 2.0 multiplier, 8,000ms max)", "Automatic routing to order-events-dlq topic after 3 failed attempts"]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "success_rate": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "ece": 0.30989355056780915,
+  "bypass_rate": 0.0728328173374613,
+  "latency": 197.4066802362601,
+  "cost": 0.00109125,
+  "raw_runs": [
+    {
+      "seed": 0,
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "avg_latency": 183.27067106962204,
+      "ece": 0.2974382334741774,
+      "bypass_rate": 0.08823529411764706
+    },
+    {
+      "seed": 1,
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "avg_latency": 235.46922117471695,
+      "ece": 0.3019537807156133,
+      "bypass_rate": 0.025
+    },
+    {
+      "seed": 2,
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "avg_latency": 173.4801484644413,
+      "ece": 0.3302886375136368,
+      "bypass_rate": 0.10526315789473684
+    }
+  ]
+}

@@ -4,3 +4,7 @@ experiments/*.html linguist-vendored=true
 experiments/**/*.html linguist-vendored=true
 frontend/*.html linguist-vendored=true
 templates/*.html linguist-vendored=true
+legacy/**/*.html linguist-vendored=true
+legacy/** linguist-documentation=true
+paper/latex/*.tex linguist-documentation=true
+*.jsonl.gz binary

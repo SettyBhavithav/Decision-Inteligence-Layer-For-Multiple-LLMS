@@ -1,0 +1,722 @@
+{
+  "sweep_timestamp": "2026-08-31T12:11:38.094076",
+  "task_count": 25,
+  "scoring_weights": {
+    "factual_verification": 0.6,
+    "query_relevance": 0.25,
+    "structural_cap": 0.15
+  },
+  "summary_statistics": {
+    "DILS_Proposed": {
+      "mean": 72.6752,
+      "std_dev": 2.0147,
+      "sem": 0.4029,
+      "ci_lower": 71.8436,
+      "ci_upper": 73.5068,
+      "sample_size": 25,
+      "avg_duration_s": 0.2
+    },
+    "Control_LowerBound": {
+      "mean": 79.1528,
+      "std_dev": 4.0587,
+      "sem": 0.8117,
+      "ci_lower": 77.4775,
+      "ci_upper": 80.8281,
+      "sample_size": 25,
+      "avg_duration_s": 7.28
+    },
+    "AutoGen_Baseline": {
+      "mean": 0.0,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "sample_size": 25,
+      "avg_duration_s": 4.8
+    },
+    "MetaGPT_Baseline": {
+      "mean": 79.1528,
+      "std_dev": 4.0587,
+      "sem": 0.8117,
+      "ci_lower": 77.4775,
+      "ci_upper": 80.8281,
+      "sample_size": 25,
+      "avg_duration_s": 0.33
+    }
+  },
+  "paired_hypothesis_tests": {
+    "DILS_vs_Control_LowerBound": {
+      "t_statistic": -7.7902,
+      "p_value": 0.0,
+      "is_significant_p005": true,
+      "cohens_d": -1.558,
+      "mean_difference": -6.4776
+    },
+    "DILS_vs_AutoGen_Baseline": {
+      "t_statistic": 180.3638,
+      "p_value": 0.0,
+      "is_significant_p005": true,
+      "cohens_d": 36.0728,
+      "mean_difference": 72.6752
+    },
+    "DILS_vs_MetaGPT_Baseline": {
+      "t_statistic": -7.7902,
+      "p_value": 0.0,
+      "is_significant_p005": true,
+      "cohens_d": -1.558,
+      "mean_difference": -6.4776
+    }
+  },
+  "raw_task_results": [
+    {
+      "task_id": "task_research_1",
+      "category": "research_question",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 72.73,
+          "duration_s": 0.44,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 85.91,
+          "duration_s": 178.77,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 118.72,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 85.91,
+          "duration_s": 4.82,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_research_2",
+      "category": "research_question",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.0,
+          "duration_s": 0.36,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 81.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 81.0,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_research_3",
+      "category": "research_question",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 75.0,
+          "duration_s": 0.34,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 77.5,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 77.5,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_research_4",
+      "category": "research_question",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.2,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 77.73,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 77.73,
+          "duration_s": 0.11,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_research_5",
+      "category": "research_question",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.16,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_1",
+      "category": "technical_writing",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_2",
+      "category": "technical_writing",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.75,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.75,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.04,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.75,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_3",
+      "category": "technical_writing",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 72.5,
+          "duration_s": 0.16,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 77.5,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 77.5,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_4",
+      "category": "technical_writing",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 79.62,
+          "duration_s": 0.17,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 79.62,
+          "duration_s": 0.17,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_5",
+      "category": "technical_writing",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.19,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.22,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_1",
+      "category": "citation",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.75,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 82.5,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 82.5,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_2",
+      "category": "citation",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 76.67,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.33,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.33,
+          "duration_s": 0.16,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_3",
+      "category": "citation",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 72.5,
+          "duration_s": 0.19,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 85.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 85.0,
+          "duration_s": 0.19,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_4",
+      "category": "citation",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.0,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.0,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_5",
+      "category": "citation",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.0,
+          "duration_s": 0.19,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_1",
+      "category": "reasoning",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 72.73,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 77.73,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 77.73,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_2",
+      "category": "reasoning",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 75.0,
+          "duration_s": 0.1,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.17,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_3",
+      "category": "reasoning",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 75.0,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 80.0,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 80.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_4",
+      "category": "reasoning",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 75.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 75.0,
+          "duration_s": 0.14,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_5",
+      "category": "reasoning",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 72.5,
+          "duration_s": 0.16,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 77.5,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.07,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 77.5,
+          "duration_s": 0.16,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_1",
+      "category": "domain_specific_qa",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.0,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 87.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 87.0,
+          "duration_s": 0.12,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_2",
+      "category": "domain_specific_qa",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.0,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 90.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.05,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 90.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_3",
+      "category": "domain_specific_qa",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 76.0,
+          "duration_s": 0.17,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.0,
+          "duration_s": 0.16,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_4",
+      "category": "domain_specific_qa",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 73.75,
+          "duration_s": 0.22,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.75,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.75,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_5",
+      "category": "domain_specific_qa",
+      "scores": {
+        "DILS_Proposed": {
+          "score": 70.0,
+          "duration_s": 0.18,
+          "text_snippet": "{\"response\": \"API Execution Error: Request failed after 4 retries (Error code: 410 - {'type': 'about"
+        },
+        "Control_LowerBound": {
+          "score": 78.0,
+          "duration_s": 0.15,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        },
+        "AutoGen_Baseline": {
+          "score": 0.0,
+          "duration_s": 0.06,
+          "error": "can only concatenate str (not \"NoneType\") to str"
+        },
+        "MetaGPT_Baseline": {
+          "score": 78.0,
+          "duration_s": 0.13,
+          "text_snippet": "# TECHNICAL RESEARCH REPORT\n\n## Introduction to Chain of Thought Prompting\n\nIntroduction to Chain of"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+<USER_REQUEST>
+PHASE 5
+AGENT INTELLIGENCE SPECIFICATION (AIS)
+Project Title
+
+Confidence-Calibrated Trust-Aware Dynamic Collaboration Framework for Autonomous Multi-Agent LLM Systems
+
+1. Objective
+
+The objective of the Agent Intelligence Specification is to define the responsibilities, behavior, communication protocol, memory access, tools, and decision authority of every AI agent participating in the proposed framework.
+
+Unlike traditional Multi-Agent systems where agents directly exchange information, the proposed framework introduces intelligent collaboration governed by the Decision Intelligence Layer.
+
+Each agent performs only one specialized responsibility, ensuring modularity, explainability, and extensibility.
+
+2. Agent Architecture
+                    User
+                     │
+                     ▼
+              Planner Agent
+                     │
+         Task Decomposition
+                     │
+        Dynamic Task Scheduler
+                     │
+     ┌────────────┬────────────┬────────────┬────────────┐
+     ▼            ▼            ▼            ▼            ▼
+ Research     Writing      Citation     Reviewer   Verification
+   Agent        Agent         Agent        Agent        Agent
+     │            │            │            │            │
+     └────────────┴────────────┴────────────┴────────────┘
+                     │
+                     ▼
+        Decision Intelligence Layer
+                     │
+      Trust • Confidence • Verification
+                     │
+                     ▼
+              Final Response
+3. Core Agents
+
+Our framework contains six intelligent agents.
+
+Agent 1 — Planner Agent
+Purpose
+
+Acts as the brain of the framework.
+
+Responsibilities
+Understand user query
+Identify user intent
+Break task into subtasks
+Estimate task complexity
+Select required agents
+Send subtasks to scheduler
+Input
+User Query
+Output
+Task List
+Execution Plan
+Memory Access
+
+Read
+
+No Write
+
+Tools
+LLM
+Prompt Templates
+Communicates With
+Task Scheduler
+Agent 2 — Research Agent
+Purpose
+
+Gather accurate information.
+
+Responsibilities
+Research
+Information Retrieval
+Semantic Search
+Knowledge Analysis
+Evidence Collection
+Input
+
+Task
+
+Output
+
+Research Findings
+
+Memory
+
+Read
+
+Write
+
+Tools
+LLM
+Vector Search
+Internet APIs (optional)
+Communicates With
+
+Decision Layer
+
+Agent 3 — Writing Agent
+Purpose
+
+Convert research into professional content.
+
+Responsibilities
+Report Writing
+Grammar
+Structure
+Clarity
+Formatting
+Input
+
+Research Output
+
+Output
+
+Draft
+
+Memory
+
+Read
+
+Write
+
+Tools
+
+LLM
+
+Agent 4 — Citation Agent
+Purpose
+
+Handle references.
+
+Responsibilities
+Citation Formatting
+Reference Validation
+DOI Verification
+IEEE Style
+APA Style
+Input
+
+Research Draft
+
+Output
+
+References
+
+Memory
+
+Read
+
+Tools
+
+Reference Database
+
+Agent 5 — Reviewer Agent
+Purpose
+
+Quality Assurance.
+
+Responsibilities
+Review
+Detect Mistakes
+Logical Consistency
+Missing Information
+Improvement Suggestions
+Input
+
+Draft
+
+Output
+
+Review Report
+
+Memory
+
+Read
+
+Agent 6 — Verification Agent
+Purpose
+
+Fact Verification.
+
+Responsibilities
+Verify Facts
+Cross Validation
+Evidence Matching
+Detect Hallucinations
+Input
+
+Suspicious Response
+
+Output
+
+Verification Result
+
+4. Decision Intelligence Layer (Research Contribution)
+
+This is NOT an agent.
+
+It is our research contribution.
+
+Modules:
+
+Trust Engine
+
+↓
+
+Confidence Estimator
+
+↓
+
+Decision Engine
+
+↓
+
+Communication Manager
+
+↓
+
+Failure Attribution
+
+Every agent passes through this layer.
+
+5. Agent Communication Protocol
+
+Every communication contains:
+
+Task ID
+
+Agent ID
+
+Agent Name
+
+Input
+
+Output
+
+Confidence
+
+Trust
+
+Timestamp
+
+Status
+6. Agent Lifecycle
+Receive Task
+
+↓
+
+Understand Task
+
+↓
+
+Generate Response
+
+↓
+
+Confidence Estimation
+
+↓
+
+Trust Evaluation
+
+↓
+
+Decision Layer
+
+↓
+
+Verification (if required)
+
+↓
+
+Return Output
+
+↓
+
+Update Memory
+
+↓
+
+Update Trust
+7. Memory Access Policy
+Agent	Read	Write
+Planner	✅	❌
+Research	✅	✅
+Writing	✅	✅
+Citation	✅	❌
+Reviewer	✅	❌
+Verification	✅	❌
+8. Agent Permissions
+
+Planner
+
+Create Tasks
+
+Research
+
+Retrieve Knowledge
+
+Writing
+
+Create Content
+
+Citation
+
+Manage References
+
+Reviewer
+
+Review Output
+
+Verification
+
+Verify Facts
+9. LLM Assignment Strategy
+
+Every agent does not need a separate model.
+
+Instead:
+
+One LLM API
+
+↓
+
+Different Prompts
+
+↓
+
+Different Roles
+
+↓
+
+Different Behaviors
+
+Example
+
+Planner
+
+↓
+
+GPT-4.1
+
+Research
+
+↓
+
+GPT-4.1
+
+Writer
+
+↓
+
+GPT-4.1
+
+Reviewer
+
+↓
+
+GPT-4.1
+
+Different System Prompt
+
+Different Memory
+
+Different Context
+
+Different Responsibility
+
+This reduces cost while maintaining specialization.
+
+10. Prompt Engineering Strategy
+
+Every agent has
+
+System Prompt
+Role Prompt
+Context Prompt
+Memory Prompt
+Output Format
+
+Each prompt is independent.
+
+11. Failure Handling
+
+If an agent fails
+
+↓
+
+Decision Layer
+
+↓
+
+Verification
+
+↓
+
+Retry
+
+↓
+
+Alternative Agent
+
+↓
+
+Failure Attribution
+
+↓
+
+Trust Update
+
+12. Agent Collaboration Strategy
+
+Old Systems
+
+Agent
+
+↓
+
+Agent
+
+↓
+
+Agent
+
+Our Framework
+
+Agent
+
+↓
+
+Decision Layer
+
+↓
+
+Trust
+
+↓
+
+Confidence
+
+↓
+
+Verification
+
+↓
+
+Next Agent
+13. Future Agents
+
+Architecture supports
+
+Coding Agent
+Mathematics Agent
+Planning Agent
+Image Agent
+Medical Agent
+Finance Agent
+Security Agent
+
+without changing the architecture.
+
+14. Agent Advantages
+
+Our agent architecture provides
+
+Single Responsibility
+Explainability
+Adaptive Collaboration
+Dynamic Trust
+Confidence Awareness
+Failure Recovery
+Scalability
+Extensibility
+Phase 5 Deliverables
+
+✅ Complete Agent Design
+
+✅ Agent Responsibilities
+
+✅ Agent Lifecycle
+
+✅ Agent Communication
+
+✅ Memory Access Rules
+
+✅ LLM Strategy
+
+✅ Prompt Strategy
+
+✅ Failure Handling
+
+✅ Phase 5 Status: Complete
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-30T17:15:15+05:30.
+</ADDITIONAL_METADATA>

@@ -1,0 +1,44 @@
+{
+  "homogeneous_llama11b": {
+    "2x2_matrix": {
+      "base_corr_dils_corr": 8,
+      "base_corr_dils_wrong": 1,
+      "base_wrong_dils_corr": 1,
+      "base_wrong_dils_wrong": 10
+    },
+    "recovered_errors": 1,
+    "regressions": 1,
+    "unchanged_correct": 8,
+    "unchanged_wrong": 10,
+    "net_change_pp": 0.0,
+    "scientific_interpretation": "DILS actively changed decisions: recovered 1 error but suffered 1 regression, resulting in net 0.0 pp accuracy change."
+  },
+  "homogeneous_nemotron30b": {
+    "2x2_matrix": {
+      "base_corr_dils_corr": 11,
+      "base_corr_dils_wrong": 0,
+      "base_wrong_dils_corr": 0,
+      "base_wrong_dils_wrong": 9
+    },
+    "recovered_errors": 0,
+    "regressions": 0,
+    "unchanged_correct": 11,
+    "unchanged_wrong": 9,
+    "net_change_pp": 0.0,
+    "scientific_interpretation": "Homogeneous verifier agreed with generator; no decisions altered."
+  },
+  "heterogeneous_mixed": {
+    "2x2_matrix": {
+      "base_corr_dils_corr": 16,
+      "base_corr_dils_wrong": 1,
+      "base_wrong_dils_corr": 1,
+      "base_wrong_dils_wrong": 2
+    },
+    "recovered_errors": 1,
+    "regressions": 1,
+    "unchanged_correct": 16,
+    "unchanged_wrong": 2,
+    "net_change_pp": 0.0,
+    "scientific_interpretation": "DILS actively changed decisions: recovered 1 error but suffered 1 regression, resulting in net 0.0 pp accuracy change."
+  }
+}

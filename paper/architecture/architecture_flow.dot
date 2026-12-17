@@ -1,0 +1,107 @@
+digraph DILS {
+  graph [rankdir=TB, splines=ortho, nodesep=0.45, ranksep=0.42, fontname="Helvetica", fontsize=13,
+         pad=0.3, newrank=true, label=<<b>DILS: architecture of the complete project</b>>, labelloc=t, labeljust=c];
+  node  [shape=box, style=solid, color=black, penwidth=1.0, fontname="Helvetica", fontsize=11,
+         margin="0.14,0.07", width=2.6];
+  edge  [color=black, penwidth=0.9, arrowsize=0.65, fontname="Helvetica", fontsize=9.5];
+
+  /* ======================= runtime flow ======================= */
+  subgraph cluster_runtime {
+    label=<<b>Runtime framework: how one query is processed</b>>; style=dashed; color="#777777"; fontsize=12;
+
+    start   [shape=oval, label="User enters a query, task complexity\nand mode in the Streamlit dashboard\n(app/main.py, port 8501)"];
+    api     [label="FastAPI backend receives the request\nPOST /api/query  (backend/app.py, port 8000)\nother routes: /api/health, /api/trust,\n/api/evaluation, /api/evaluate"];
+    orch    [label="Workflow orchestrator starts the run\n(workflows/graph.py)\nreal or simulated mode; DILS switches for\ntrust, calibration, decision engine, attribution"];
+    plan    [label="Planner agent splits the query into subtasks\nintent analyzer, task decomposer, task prioritizer,\nagent selector, workflow generator\n(agents/planner/)"];
+    sched   [label="Dynamic task scheduler builds the dependency\ngraph (DAG) and takes the next ready subtask\n(agents/scheduler/, agent registry)"];
+    skip    [shape=diamond, width=2.2, label="Communication manager:\nis this role trusted enough\nto skip the step?"];
+    logskip [label="Skip the step and log the\ncommunication decision\n(routing engine, message filter,\ngraph builder, optimizer)"];
+    agent   [label="Specialist agent runs the subtask\nResearch | Writing | Citation | Reviewer\n(agents/research, writing, citation, reviewer)\nreturns answer, reasoning, confidence"];
+    conf    [label="Confidence engine estimates and calibrates\nconfidence c (Platt scaling)\n(decision_layer/confidence_engine/)"];
+    trust   [label="Trust engine supplies the role's trust T\n(proposed, Bayesian and other calculators)\n(decision_layer/trust_engine/)"];
+    decide  [label="Decision engine\nrule: risk >= 0.5 gives REGENERATE\nutility U = T x c x (1 - risk)^2 compared with\naccept / verify / retry thresholds\n(decision_layer/decision_engine/)"];
+    route   [shape=diamond, width=2.0, label="Decision?"];
+    verify  [label="Verification agent checks the answer\nclaim extractor, fact checker, evidence matcher,\nhallucination detector, citation verifier\n(agents/verification/)"];
+    ok      [shape=diamond, width=1.6, label="Verified?"];
+    accept  [label="Accept the output\ntrust engine rewards the role\nsave subtask state"];
+    budget  [shape=diamond, width=2.0, label="Retries left?\n(budget 2 to 4)"];
+    attrib  [label="Failure attribution finds the role at fault\ndetector, classifier, root-cause and\npropagation analyzer, recovery planner\n(decision_layer/failure_attribution/)"];
+    penal   [label="Trust engine penalises the blamed role;\nrejection reason stored as retry feedback"];
+    fail    [label="Mark the subtask failed\n(REJECT / ESCALATE, flagged)"];
+    more    [shape=diamond, width=2.0, label="All subtasks\nfinished?"];
+    agg     [label="Response aggregator merges the\naccepted outputs into one answer\n(memory/aggregator.py)"];
+    save    [label="Save the conversation and trust\ntrajectory to long-term memory"];
+    finish  [shape=oval, label="Final answer and trust scores\nshown in the dashboard"];
+  }
+
+  start -> api -> orch -> plan -> sched -> skip;
+  skip -> logskip [xlabel="yes "];
+  logskip -> more;
+  skip -> agent [xlabel="no "];
+  agent -> conf -> decide;
+  trust -> decide;
+  decide -> route;
+  route -> accept [xlabel="ACCEPT "];
+  route -> verify [xlabel="VERIFY "];
+  route -> budget [xlabel="RETRY / REGENERATE / REJECT "];
+  verify -> ok;
+  ok -> accept [xlabel="yes "];
+  ok -> budget [xlabel="no "];
+  budget -> attrib [xlabel="yes "];
+  attrib -> penal;
+  penal -> agent [xlabel="retry with feedback ", constraint=false];
+  budget -> fail [xlabel="no "];
+  accept -> more;
+  fail -> more;
+  more -> sched [xlabel="no ", constraint=false];
+  more -> agg [xlabel="yes "];
+  agg -> save -> finish;
+
+  { rank=same; conf; trust; }
+  { rank=same; accept; verify; budget; stm; }
+  { rank=same; ok; attrib; }
+
+  /* ======================= supporting services ======================= */
+  {
+    llm   [label="LLM client (agents/base_agent.py)\nOpenAI-compatible calls, LiteLLM in the dashboard\nmodel per role from config/model_config.json"];
+    nim   [shape=box3d, label="NVIDIA NIM API (primary)\nOpenRouter (backup, same model only)\n22 models from 10 providers used\nacross the project"];
+    stm   [shape=cylinder, label="Short-term memory\nsubtask states, decisions, trust\n(memory/short_term.py)"];
+    db    [shape=cylinder, label="SQLite metadata.db\nconversations, subtasks,\ntrust_history, failures\n(database/connection.py)"];
+    ltm   [shape=cylinder, label="Long-term memory\nconversations, trust transitions,\nfailure reports (memory/long_term.py)"];
+    logg  [label="Event logger and calibration data\n(evaluation/metrics.py)\nRedis cache service"];
+    dock  [shape=note, label="Deployment: Docker Compose\nredis, backend (8000), frontend (8501)"];
+    llm -> nim;
+    ltm -> db;
+  }
+  agent -> llm [style=dashed, xlabel="model calls "];
+  accept -> stm [style=dashed];
+  save -> ltm [style=dashed];
+  conf -> logg [style=dashed];
+  api -> dock [style=invis];
+  { rank=same; agent; llm; nim; }
+  { rank=same; api; dock; }
+  { rank=same; conf; trust; logg; }
+  { rank=same; save; ltm; db; }
+
+  /* ======================= evaluation and paper pipeline ======================= */
+  subgraph cluster_eval {
+    label=<<b>Evaluation study and paper pipeline (dils_v2_q1/, journal_paper_v2/)</b>>; style=dashed; color="#777777"; fontsize=12;
+    e0 [shape=oval, label="Start of the study"];
+    e1 [label="Prepare benchmarks (data/prepare_data.py)\nGSM8K, HotpotQA, MMLU: 250 items each\nHumanEval: all 164 problems\n40% calibration split, 60% test split"];
+    e2 [label="Collect model outputs (src/collect.py)\n4 models x 11 calls per item\n(direct, CoT, 5 samples, 2 debate, review, retry)\nrate-limited, every call cached and logged"];
+    e3 [label="Heterogeneous reviews (src/collect_hetero.py)\na model from another company reviews\neach worker's answer (4 pairs)"];
+    e4 [label="Replay through the real DILS engines\n(the trust and decision engines on the left,\ncopied byte for byte into vendor/; src/dils.py)\nno ground truth used inside the policy"];
+    e5 [label="Analysis (analysis/*.py)\n5 baselines, paired tests, calibration,\nrouting, ablation, cost, mixed reviewers,\nthreshold tuning, 3 samples, selective accuracy"];
+    e6 [label="Build the paper (journal_paper_v2/source/)\npaper.md to LaTeX, Word and PDF;\ntables read from results; numbers checked"];
+    e7 [shape=oval, label="Manuscript ready for submission"];
+    e0 -> e1 -> e2 -> e3 -> e4 -> e5 -> e6 -> e7;
+  }
+
+  subgraph cluster_dev {
+    label=<<b>Earlier development work</b>>; style=dashed; color="#777777"; fontsize=12;
+    d1 [label="Development and domain experiments\nevaluation/ (benchmark runner, metrics, simulator,\nstatistics), experiments/ (ablation, robustness,\nhyperparameters, scalability), baselines/ (AutoGen,\nMetaGPT, unsupervised control), domains/ (finance,\nmedicine, law, software, research), tests/ (19 files)"];
+    d2 [label="Compact prototype (trust_collaboration/)\nfirst-version evaluation: 220 runs"];
+    d1 -> d2;
+  }
+  d2 -> e0 [style=dashed, xlabel="replaced by "];
+}

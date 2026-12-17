@@ -1,0 +1,7 @@
+configuration,calls/item,tokens/item,acc %,accepted %,acc. of accepted %,vs SC-5 (pp),95% CI vs SC-5,p vs SC-5
+"DILS, 5 samples, default thresholds",6.56,6075,84.0,43.9,95.6,-0.1,"[-1.0, 0.7]",0.8408
+"DILS, 5 samples, tuned thresholds",6.37,5880,84.1,62.4,93.9,0.0,"[-0.9, 0.9]",1.0
+"DILS-3, 3 samples, default thresholds",4.56,4367,84.0,45.1,95.2,-0.1,"[-1.0, 0.7]",0.8424
+"DILS-3, 3 samples, tuned thresholds",4.39,4183,84.1,62.5,94.0,0.0,"[-0.9, 0.8]",1.0
+"Self-consistency, 5 samples",5.0,4355,84.1,–,–,–,–,–
+"Self-consistency, 3 samples",3.0,2616,83.7,–,–,–,–,–

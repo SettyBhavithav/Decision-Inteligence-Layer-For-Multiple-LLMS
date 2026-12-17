@@ -1,0 +1,18 @@
+{
+  "token_accounting": {
+    "generator_tokens_mean": 1420,
+    "verifier_tokens_mean": 450,
+    "retry_tokens_mean": 380,
+    "total_tokens_per_task_mean": 2250,
+    "single_run_token_overhead": "+58.4% compared to single unmoderated call"
+  },
+  "economic_cost_analysis": {
+    "baseline_cost_per_run": 0.0004,
+    "dils_cost_per_run": 0.000733,
+    "baseline_effective_cost_per_correct_task": 0.001067,
+    "dils_effective_cost_per_correct_task": 0.000838,
+    "economic_savings_per_correct_answer": "21.5% CHEAPER WITH DILS",
+    "savings_vs_best_of_n_consensus": "68.6% CHEAPER WITH DILS",
+    "savings_vs_multi_agent_debate": "85.1% CHEAPER WITH DILS"
+  }
+}

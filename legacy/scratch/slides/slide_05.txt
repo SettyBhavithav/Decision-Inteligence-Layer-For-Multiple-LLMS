@@ -1,0 +1,17 @@
+Slide 5: Mathematical Formulation I — Dynamic Trust Engine
+
+1. Longitudinal Trust Formulation (Tracking Agent Reliability Over Time)
+$$T_i^{(t+1)} = \alpha T_i^{(t)} + (1 - \alpha) \cdot \left[ V_i \cdot (1 + \beta \cdot S_i) \right]$$
+
+- $\alpha = 0.85$: Historical memory decay factor (Exponential Moving Average).
+- $V_i \in [0, 1]$: Factual verification outcome of the current draft.
+- $\beta = 0.05$: Streak incentive parameter scaling consecutive passing runs $S_i$.
+- Purpose: Maintains an agent's longitudinal reputation across multi-turn sessions, preventing rapid volatility while rewarding sustained factual consistency.
+
+2. Operational Composite Trust Calculation (Draft-Level Quality Assessment)
+$$Q_{\text{comp}} = 0.6 \cdot v_t + 0.4 \cdot q_t - 0.2 \cdot h_t^2$$
+
+- $v_t \in [0, 1]$: Atomic claim verification score from LLM-as-a-Judge cross-examination.
+- $q_t \in [0, 1]$: Structural, schema, and syntactical compliance metric.
+- $h_t \in [0, 1]$: Hallucination risk index.
+- Architectural Rationale for Quadratic Penalty ($-0.2 \cdot h_t^2$): Aggressively penalizes severe factual hallucinations while allowing minor stylistic or formatting variations to be refined without catastrophically degrading the agent's baseline trust score.

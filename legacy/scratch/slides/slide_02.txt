@@ -1,0 +1,16 @@
+Slide 2: Problem Statement & Motivation
+
+The Cascading Failure Crisis in Multi-Agent LLMs
+
+The Illusion of Multi-Agent Consensus: Standard multi-agent frameworks (e.g., AutoGen, MetaGPT, standard debate) assume collaborative consensus leads to truth. In practice, uncalibrated LLM agents suffer from cascading error amplification—an unverified hallucination from an upstream agent is accepted as factual context by downstream agents.
+
+Overconfidence Misalignment: Raw LLM softmax probabilities and self-reported confidence are severely uncalibrated ($ECE > 0.35$), expressing high confidence even when outputting hazardous, factually incorrect assertions.
+
+High Economic & Compute Inefficiency: Existing multi-agent debates utilize fixed round interactions ($3 \times 3$ passes = 9 calls per query), causing massive token inflation without guaranteeing factual correctness.
+
+The Industrial Need: Mission-critical domains (Healthcare dosing, SEC financial filings, Statutory legal compliance, Distributed system software) cannot tolerate unmoderated multi-agent generation.
+
+Speaker Script: "When multiple LLM agents collaborate, if the first agent makes a subtle factual error, subsequent agents treat that error as ground truth. In our baseline experiments, a single LLM baseline failed 62.5% of high-complexity tasks, yet expressed an average confidence of 75.5%. Our motivation was to build an intelligent, plug-and-play middleware that sits between agents to verify claims, calibrate confidence probabilistically, and autonomously redraft flawed outputs before user delivery."
+
+
+

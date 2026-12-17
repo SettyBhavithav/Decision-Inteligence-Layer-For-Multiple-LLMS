@@ -1,0 +1,8 @@
+# Benchmark Log — Mode: SIMULATION
+# Timestamp: 2026-07-07T14:59:10.174833
+# Seeds: 1
+# Qualified Configurations: ['Config 3', 'Config 6', 'Config 7']
+
+[Config 3] success=0.875 ece=0.4329 latency=0.05s cost=$0.00013
+[Config 6] success=0.875 ece=0.4329 latency=0.05s cost=$0.00013
+[Config 7] success=0.875 ece=0.4329 latency=0.05s cost=$0.00013

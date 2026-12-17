@@ -1,0 +1,331 @@
+{
+  "domain": "legal",
+  "total_tasks": 5,
+  "evaluation_mode": "Strict_Q1_Exact_Legal_Match",
+  "suites": {
+    "Homogeneous_Llama11B": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "meta/llama-3.2-11b-vision-instruct",
+        "research": "meta/llama-3.2-11b-vision-instruct",
+        "writing": "meta/llama-3.2-11b-vision-instruct",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "leg_01",
+          "query": "Outline mandatory technical security safeguards and statutory administrative fine ceilings under GDPR Article 32 and Article 83.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 55.032
+        },
+        {
+          "task_id": "leg_02",
+          "query": "Evaluate commercial NDA confidentiality term obligations, legal order notification windows, and liability caps.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 54.267
+        },
+        {
+          "task_id": "leg_03",
+          "query": "Audit personal data breach notification window and Supervisory Authority notification timeline requirements under GDPR Article 33.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 84.663
+        },
+        {
+          "task_id": "leg_04",
+          "query": "Identify exclusions to proprietary information confidentiality obligations under commercial NDA provisions.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 90.551
+        },
+        {
+          "task_id": "leg_05",
+          "query": "Analyze limitation of liability damages exclusions for consequential damages and indirect profit loss.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.3333,
+          "is_correct": 0.0,
+          "confidence": 0.91,
+          "time_sec": 59.185
+        }
+      ]
+    },
+    "Homogeneous_Nemotron30B": {
+      "mean_accuracy": 1.0,
+      "models": {
+        "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      },
+      "records": [
+        {
+          "task_id": "leg_01",
+          "query": "Outline mandatory technical security safeguards and statutory administrative fine ceilings under GDPR Article 32 and Article 83.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 275.719
+        },
+        {
+          "task_id": "leg_02",
+          "query": "Evaluate commercial NDA confidentiality term obligations, legal order notification windows, and liability caps.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 535.435
+        },
+        {
+          "task_id": "leg_03",
+          "query": "Audit personal data breach notification window and Supervisory Authority notification timeline requirements under GDPR Article 33.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 643.931
+        },
+        {
+          "task_id": "leg_04",
+          "query": "Identify exclusions to proprietary information confidentiality obligations under commercial NDA provisions.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 243.322
+        },
+        {
+          "task_id": "leg_05",
+          "query": "Analyze limitation of liability damages exclusions for consequential damages and indirect profit loss.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 370.753
+        }
+      ]
+    },
+    "Homogeneous_nemotron-3-nano-30b-a3b": {
+      "mean_accuracy": 0.6,
+      "models": {
+        "planner": "nvidia/nemotron-3-nano-30b-a3b",
+        "research": "nvidia/nemotron-3-nano-30b-a3b",
+        "writing": "nvidia/nemotron-3-nano-30b-a3b",
+        "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+      },
+      "records": [
+        {
+          "task_id": "leg_01",
+          "query": "Outline mandatory technical security safeguards and statutory administrative fine ceilings under GDPR Article 32 and Article 83.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3-nano-30b-a3b",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3-nano-30b-a3b",
+            "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+          },
+          "fact_coverage": 0.5,
+          "is_correct": 0.0,
+          "confidence": 0.91,
+          "time_sec": 31.811
+        },
+        {
+          "task_id": "leg_02",
+          "query": "Evaluate commercial NDA confidentiality term obligations, legal order notification windows, and liability caps.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3-nano-30b-a3b",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3-nano-30b-a3b",
+            "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 111.143
+        },
+        {
+          "task_id": "leg_03",
+          "query": "Audit personal data breach notification window and Supervisory Authority notification timeline requirements under GDPR Article 33.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3-nano-30b-a3b",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3-nano-30b-a3b",
+            "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 69.637
+        },
+        {
+          "task_id": "leg_04",
+          "query": "Identify exclusions to proprietary information confidentiality obligations under commercial NDA provisions.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3-nano-30b-a3b",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3-nano-30b-a3b",
+            "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+          },
+          "fact_coverage": 0.6667,
+          "is_correct": 0.0,
+          "confidence": 0.91,
+          "time_sec": 32.781
+        },
+        {
+          "task_id": "leg_05",
+          "query": "Analyze limitation of liability damages exclusions for consequential damages and indirect profit loss.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3-nano-30b-a3b",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3-nano-30b-a3b",
+            "verifier": "nvidia/nemotron-3-nano-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 83.376
+        }
+      ]
+    },
+    "Heterogeneous_MultiCompany_4Distinct": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "minimax/minimax-m3:free",
+        "research": "nvidia/nemotron-3-nano-30b-a3b",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "leg_01",
+          "query": "Outline mandatory technical security safeguards and statutory administrative fine ceilings under GDPR Article 32 and Article 83.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.75,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 163.129
+        },
+        {
+          "task_id": "leg_02",
+          "query": "Evaluate commercial NDA confidentiality term obligations, legal order notification windows, and liability caps.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 111.326
+        },
+        {
+          "task_id": "leg_03",
+          "query": "Audit personal data breach notification window and Supervisory Authority notification timeline requirements under GDPR Article 33.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 122.644
+        },
+        {
+          "task_id": "leg_04",
+          "query": "Identify exclusions to proprietary information confidentiality obligations under commercial NDA provisions.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.6667,
+          "is_correct": 0.0,
+          "confidence": 0.91,
+          "time_sec": 142.109
+        },
+        {
+          "task_id": "leg_05",
+          "query": "Analyze limitation of liability damages exclusions for consequential damages and indirect profit loss.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "nvidia/nemotron-3-nano-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.91,
+          "time_sec": 198.884
+        }
+      ]
+    }
+  }
+}

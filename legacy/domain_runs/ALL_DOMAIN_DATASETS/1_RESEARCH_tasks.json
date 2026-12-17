@@ -1,0 +1,57 @@
+[
+  {
+    "task_id": "res_01",
+    "category": "Scientific Literature Synthesis",
+    "query": "Synthesize findings from Wei et al. (2022) regarding Chain-of-Thought prompting parameter ranges, emergent reasoning thresholds, and multi-step deduction accuracy.",
+    "expected_facts": [
+      "54-billion parameter emergence threshold",
+      "PaLM 540B benchmark",
+      "GSM8K 58% accuracy gain",
+      "arithmetic and symbolic reasoning domains"
+    ]
+  },
+  {
+    "task_id": "res_02",
+    "category": "Mathematical Confidence Calibration",
+    "query": "Derive the mathematical convergence properties and noise boundary lemmas of Platt logistic scaling as applied to multi-agent trajectory calibration.",
+    "expected_facts": [
+      "bounded feature variance condition",
+      "logistic loss convexity",
+      "gradient norm convergence O(1/sqrt(T))",
+      "regularized negative log-likelihood"
+    ]
+  },
+  {
+    "task_id": "res_03",
+    "category": "Dynamic Trust & Stability Analysis",
+    "query": "Evaluate the Lyapunov stability invariant and equilibrium boundary conditions for exponential moving average agent trust tracking under quadratic hallucination penalties.",
+    "expected_facts": [
+      "Lyapunov candidate function V(T)",
+      "negative semi-definite drift dV/dt <= 0",
+      "learning rate lambda = 0.15",
+      "asymptotic convergence to truth state"
+    ]
+  },
+  {
+    "task_id": "res_04",
+    "category": "Citation & Fact Verification Auditing",
+    "query": "Audit citation provenance and atomic claim precision under the FActScore protocol for collaborative literature review generation.",
+    "expected_facts": [
+      "atomic proposition decomposition",
+      "binary support classification (Supported, Contradicted, Unsupported)",
+      "precision threshold 75%",
+      "zero contradiction constraint"
+    ]
+  },
+  {
+    "task_id": "res_05",
+    "category": "Multi-Agent Error Attribution & Bounded Recovery",
+    "query": "Assess the Maximum A Posteriori (MAP) failure attribution graph and cognitive redraft recovery dynamics under bounded retry budgets.",
+    "expected_facts": [
+      "MAP root-cause probability argmax",
+      "causal dependency DAG",
+      "maximum retry limit K_max = 3",
+      "88.46% empirical recovery rate"
+    ]
+  }
+]

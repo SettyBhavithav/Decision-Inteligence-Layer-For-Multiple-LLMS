@@ -1,0 +1,386 @@
+[
+  {
+    "filename": "AGENTIC CONFIDENCE CALIBRATION.pdf",
+    "path": "base papers\\AGENTIC CONFIDENCE CALIBRATION.pdf",
+    "pages": 38,
+    "title": "001",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "MMLU (Multi-task Language Understanding)",
+      "GAIA (General AI Assistant)",
+      "HotpotQA (Multi-hop QA)",
+      "StrategyQA",
+      "AgentBench"
+    ]
+  },
+  {
+    "filename": "AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf",
+    "path": "base papers\\AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf",
+    "pages": 23,
+    "title": "Published as a conference paper at ICLR 2026",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "MBPP (Python Programming)",
+      "GAIA (General AI Assistant)",
+      "HotpotQA (Multi-hop QA)",
+      "DROP (Discrete Reasoning Over Paragraphs)",
+      "Custom / Task-Specific Datasets"
+    ]
+  },
+  {
+    "filename": "Language Models (Mostly) Know What They Know.pdf",
+    "path": "base papers\\Language Models (Mostly) Know What They Know.pdf",
+    "pages": 43,
+    "title": "Language Models (Mostly) Know What They Know",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "MMLU (Multi-task Language Understanding)"
+    ]
+  },
+  {
+    "filename": "METAGPT META PROGRAMMING FOR A.pdf",
+    "path": "base papers\\METAGPT META PROGRAMMING FOR A.pdf",
+    "pages": 29,
+    "title": "Published as a conference paper at ICLR 2024",
+    "datasets": [
+      "HumanEval (Python Coding)",
+      "MBPP (Python Programming)",
+      "WebArena (Web Agents)",
+      "BIRD (Text-to-SQL)",
+      "HumanEval-X / MBPP-X"
+    ]
+  },
+  {
+    "filename": "Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf",
+    "path": "base papers\\Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf",
+    "pages": 17,
+    "title": "Which Agent Causes Task Failures and When?",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "SWE-bench / SWE-bench Lite (Software Engineering)",
+      "GAIA (General AI Assistant)",
+      "DROP (Discrete Reasoning Over Paragraphs)"
+    ]
+  },
+  {
+    "filename": "Chain-of-Thought Prompting Elicits Reasoning.pdf",
+    "path": "papers\\2022\\Chain-of-Thought Prompting Elicits Reasoning.pdf",
+    "pages": 43,
+    "title": "Chain-of-Thought Prompting Elicits Reasoning",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "StrategyQA"
+    ]
+  },
+  {
+    "filename": "Language Models (Mostly) Know What They Know.pdf",
+    "path": "papers\\2022\\Language Models (Mostly) Know What They Know.pdf",
+    "pages": 43,
+    "title": "Language Models (Mostly) Know What They Know",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "MMLU (Multi-task Language Understanding)"
+    ]
+  },
+  {
+    "filename": "Large Language Models are Zero-Shot Reasoners.pdf",
+    "path": "papers\\2022\\Large Language Models are Zero-Shot Reasoners.pdf",
+    "pages": 42,
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "StrategyQA"
+    ]
+  },
+  {
+    "filename": "Program of Thoughts Prompting Disentangling Computation from Reasoning for Numerical Reasoning Tasks.pdf",
+    "path": "papers\\2022\\Program of Thoughts Prompting Disentangling Computation from Reasoning for Numerical Reasoning Tasks.pdf",
+    "pages": 20,
+    "title": "Published in Transactions on Machine Learning Research (10/2023)",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "MBPP (Python Programming)",
+      "FinQA / Financial Reasoning",
+      "StrategyQA",
+      "DROP (Discrete Reasoning Over Paragraphs)"
+    ]
+  },
+  {
+    "filename": "ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+    "path": "papers\\2022\\ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+    "pages": 33,
+    "title": "Published as a conference paper at ICLR 2023",
+    "datasets": [
+      "ALFWorld (Embodied Agents)",
+      "HotpotQA (Multi-hop QA)",
+      "WebShop"
+    ]
+  },
+  {
+    "filename": "SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT.pdf",
+    "path": "papers\\2022\\SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT.pdf",
+    "pages": 24,
+    "title": "Published as a conference paper at ICLR 2023",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HotpotQA (Multi-hop QA)",
+      "StrategyQA",
+      "BoolQ",
+      "ARC (AI2 Reasoning Challenge)"
+    ]
+  },
+  {
+    "filename": "STaR  Self-Taught Reasoner.pdf",
+    "path": "papers\\2022\\STaR  Self-Taught Reasoner.pdf",
+    "pages": 30,
+    "title": "STaR: Self-Taught Reasoner",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)"
+    ]
+  },
+  {
+    "filename": "Socratic Models Composing Zero-Shot Multimodal Reasoning with Language.pdf",
+    "path": "papers\\2022\\Socratic Models Composing Zero-Shot Multimodal Reasoning with Language.pdf",
+    "pages": 30,
+    "title": "Socratic Models: Composing Zero-Shot",
+    "datasets": []
+  },
+  {
+    "filename": "AUTOGEN ENABLING NEXT-GEN LLM.pdf",
+    "path": "papers\\2023\\AUTOGEN ENABLING NEXT-GEN LLM.pdf",
+    "pages": 44,
+    "title": "ICLR 2024 Workshop on LLM Agents",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "ALFWorld (Embodied Agents)",
+      "Natural Questions (NQ)"
+    ]
+  },
+  {
+    "filename": "CAMEL Communicative Agents for Mind Exploration of Large Language Model Society.pdf",
+    "path": "papers\\2023\\CAMEL Communicative Agents for Mind Exploration of Large Language Model Society.pdf",
+    "pages": 77,
+    "title": "CAMEL: Communicative Agents for \u201cMind\u201d",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "MMLU (Multi-task Language Understanding)",
+      "WebArena (Web Agents)",
+      "HellaSwag",
+      "ARC (AI2 Reasoning Challenge)"
+    ]
+  },
+  {
+    "filename": "Generative Agents Interactive Simulacra of Human Behavior.pdf",
+    "path": "papers\\2023\\Generative Agents Interactive Simulacra of Human Behavior.pdf",
+    "pages": 22,
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "datasets": [
+      "ARC (AI2 Reasoning Challenge)"
+    ]
+  },
+  {
+    "filename": "METAGPT META PROGRAMMING FOR A.pdf",
+    "path": "papers\\2023\\METAGPT META PROGRAMMING FOR A.pdf",
+    "pages": 29,
+    "title": "Published as a conference paper at ICLR 2024",
+    "datasets": [
+      "HumanEval (Python Coding)",
+      "MBPP (Python Programming)",
+      "WebArena (Web Agents)",
+      "BIRD (Text-to-SQL)",
+      "HumanEval-X / MBPP-X"
+    ]
+  },
+  {
+    "filename": "Tree of Thoughts Deliberate Problem Solving with Large Language Models.pdf",
+    "path": "papers\\2023\\Tree of Thoughts Deliberate Problem Solving with Large Language Models.pdf",
+    "pages": 14,
+    "title": "Tree of Thoughts: Deliberate Problem Solving",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "StrategyQA"
+    ]
+  },
+  {
+    "filename": "Adaptive Data Flywheel Applying MAPE Control Loops to AI Agent.pdf",
+    "path": "papers\\2024\\Adaptive Data Flywheel Applying MAPE Control Loops to AI Agent.pdf",
+    "pages": 17,
+    "title": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics",
+    "datasets": [
+      "Custom / Task-Specific Datasets"
+    ]
+  },
+  {
+    "filename": "AgentVerse Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors.pdf",
+    "path": "papers\\2024\\AgentVerse Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors.pdf",
+    "pages": 39,
+    "title": "Preprint",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "WebArena (Web Agents)",
+      "DROP (Discrete Reasoning Over Paragraphs)",
+      "AgentBench"
+    ]
+  },
+  {
+    "filename": "ChatEval Towards Better LLM-based Evaluators through Multi-Agent Debate.pdf",
+    "path": "papers\\2024\\ChatEval Towards Better LLM-based Evaluators through Multi-Agent Debate.pdf",
+    "pages": 16,
+    "title": "CHATEVAL: T OWARDS BETTER LLM- BASED EVALUA -",
+    "datasets": []
+  },
+  {
+    "filename": "Mixture-of-Agents Enhances Large Language Model Capabilities.pdf",
+    "path": "papers\\2024\\Mixture-of-Agents Enhances Large Language Model Capabilities.pdf",
+    "pages": 15,
+    "title": "Mixture-of-Agents Enhances Large Language Model",
+    "datasets": [
+      "MATH (Hendrycks)"
+    ]
+  },
+  {
+    "filename": "Multiagent Finetuning Self Improvement with Diverse Reasoning Chains.pdf",
+    "path": "papers\\2024\\Multiagent Finetuning Self Improvement with Diverse Reasoning Chains.pdf",
+    "pages": 23,
+    "title": "Published as a conference paper at ICLR 2025",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "MMLU (Multi-task Language Understanding)",
+      "DROP (Discrete Reasoning Over Paragraphs)",
+      "Custom / Task-Specific Datasets"
+    ]
+  },
+  {
+    "filename": "Benchmark Self-Evolving A Multi-Agent Framework for Dynamic LLM Evaluation.pdf",
+    "path": "papers\\2025\\Benchmark Self-Evolving A Multi-Agent Framework for Dynamic LLM Evaluation.pdf",
+    "pages": 19,
+    "title": "Proceedings of the 31st International Conference on Computational Linguistics , pages 3310\u20133328",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "MedQA / Medical VQA",
+      "HotpotQA (Multi-hop QA)",
+      "StrategyQA",
+      "Natural Questions (NQ)",
+      "BoolQ"
+    ]
+  },
+  {
+    "filename": "Confidence Calibration for Multimodal LLMs An Empirical Study through Medical VQA.pdf",
+    "path": "papers\\2025\\Confidence Calibration for Multimodal LLMs An Empirical Study through Medical VQA.pdf",
+    "pages": 10,
+    "title": "Confidence Calibration for Multimodal LLMs:",
+    "datasets": [
+      "MedQA / Medical VQA"
+    ]
+  },
+  {
+    "filename": "When Debate Fails Bias Reinforcement in Large Language Models.pdf",
+    "path": "papers\\2025\\When Debate Fails Bias Reinforcement in Large Language Models.pdf",
+    "pages": 30,
+    "title": "Preprint.",
+    "datasets": [
+      "MATH (Hendrycks)"
+    ]
+  },
+  {
+    "filename": "Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf",
+    "path": "papers\\2025\\Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf",
+    "pages": 17,
+    "title": "Which Agent Causes Task Failures and When?",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "SWE-bench / SWE-bench Lite (Software Engineering)",
+      "GAIA (General AI Assistant)",
+      "DROP (Discrete Reasoning Over Paragraphs)"
+    ]
+  },
+  {
+    "filename": "AGENTIC CONFIDENCE CALIBRATION.pdf",
+    "path": "papers\\2026\\AGENTIC CONFIDENCE CALIBRATION.pdf",
+    "pages": 38,
+    "title": "001",
+    "datasets": [
+      "MATH (Hendrycks)",
+      "MMLU (Multi-task Language Understanding)",
+      "GAIA (General AI Assistant)",
+      "HotpotQA (Multi-hop QA)",
+      "StrategyQA",
+      "AgentBench"
+    ]
+  },
+  {
+    "filename": "AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf",
+    "path": "papers\\2026\\AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf",
+    "pages": 23,
+    "title": "Published as a conference paper at ICLR 2026",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "HumanEval (Python Coding)",
+      "MBPP (Python Programming)",
+      "GAIA (General AI Assistant)",
+      "HotpotQA (Multi-hop QA)",
+      "DROP (Discrete Reasoning Over Paragraphs)",
+      "Custom / Task-Specific Datasets"
+    ]
+  },
+  {
+    "filename": "Demystifying Multi-Agent Debate The Role of Confidence and Diversity.pdf",
+    "path": "papers\\2026\\Demystifying Multi-Agent Debate The Role of Confidence and Diversity.pdf",
+    "pages": 22,
+    "title": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity",
+    "datasets": [
+      "GSM8K (Grade School Math)",
+      "MATH (Hendrycks)",
+      "MMLU (Multi-task Language Understanding)",
+      "HellaSwag",
+      "ARC (AI2 Reasoning Challenge)"
+    ]
+  },
+  {
+    "filename": "MASPrism Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals.pdf",
+    "path": "papers\\2026\\MASPrism Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals.pdf",
+    "pages": 12,
+    "title": "MASPrism: Lightweight Failure Attribution for Multi-Agent",
+    "datasets": [
+      "SWE-bench / SWE-bench Lite (Software Engineering)",
+      "GAIA (General AI Assistant)"
+    ]
+  },
+  {
+    "filename": "Rethinking Failure Attribution in Multi-Agent Systems A Multi-Perspective Benchmark and Evaluation.pdf",
+    "path": "papers\\2026\\Rethinking Failure Attribution in Multi-Agent Systems A Multi-Perspective Benchmark and Evaluation.pdf",
+    "pages": 14,
+    "title": "Rethinking Failure Attribution in Multi-Agent Systems: A",
+    "datasets": [
+      "GAIA (General AI Assistant)"
+    ]
+  },
+  {
+    "filename": "Trust-Aware Multi-Agent Traceability Confidence-Calibrated Knowledge Graphs for Consistent Software Artifact Management.pdf",
+    "path": "papers\\2026\\Trust-Aware Multi-Agent Traceability Confidence-Calibrated Knowledge Graphs for Consistent Software Artifact Management.pdf",
+    "pages": 8,
+    "title": "Trust-Aware Multi-Agent Traceability:",
+    "datasets": [
+      "SWE-bench / SWE-bench Lite (Software Engineering)",
+      "DROP (Discrete Reasoning Over Paragraphs)"
+    ]
+  }
+]

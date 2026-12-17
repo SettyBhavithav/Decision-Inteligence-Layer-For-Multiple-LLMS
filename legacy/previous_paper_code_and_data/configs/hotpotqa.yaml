@@ -1,0 +1,15 @@
+dataset: "HotpotQA"
+official_source: "https://huggingface.co/datasets/hotpotqa/hotpot_qa"
+split: "validation"
+sample_size: 20
+seed: 42
+eval_metric: "multihop_qa_f1_em"
+prompt_template: |
+  Answer the following multi-hop question accurately based on verifiable facts.
+  Synthesize information carefully across multiple facts and state your definitive answer clearly.
+
+  Question:
+  {question}
+
+  Context Paragraphs:
+  {context}

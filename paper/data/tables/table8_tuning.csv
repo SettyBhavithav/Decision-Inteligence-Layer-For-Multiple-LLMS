@@ -1,0 +1,5 @@
+method,n,acc %,calls/item,tokens/item,accepted %,acc. of accepted %,vs default (pp),p vs default,vs SC-5 (pp),95% CI vs SC-5,p vs SC-5,vs SC-3 (pp),p vs SC-3
+"DILS (5 samples, default thresholds)",2196,84.0,6.56,6075,43.9,95.6,0.0,1.0,-0.1,"[-1.0, 0.7]",0.8408,0.3,0.6208
+"DILS (5 samples, tuned thresholds)",2196,84.1,6.37,5880,62.4,93.9,0.1,0.375,0.0,"[-0.9, 0.9]",1.0,0.4,0.4262
+"DILS (5 samples, tuned for cost)",2196,84.1,6.37,5867,62.1,94.0,0.1,0.5,-0.0,"[-0.9, 0.8]",1.0,0.4,0.4841
+"Self-consistency, 5 samples",2196,84.1,5.0,4355,,,,,,,,,

@@ -1,0 +1,186 @@
+{
+  "execution_mode": "real",
+  "success_rate": 1.0,
+  "average_ece": 0.28792722009888183,
+  "average_latency": 37.227946519851685,
+  "average_tokens": 1300.0,
+  "average_cost": 0.0005549999999999999,
+  "runs": [
+    {
+      "task_id": "task_research_1",
+      "category": "research_question",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 54.22427558898926,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.89675
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_research_2",
+      "category": "research_question",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 48.706622838974,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.957248046875
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_writing_1",
+      "category": "technical_writing",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 23.29945993423462,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.9861857751464844
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_writing_2",
+      "category": "technical_writing",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 23.617807865142822,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.9958211969818115
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_citation_1",
+      "category": "citation",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 22.070631742477417,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.998735912086998
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_citation_2",
+      "category": "citation",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 50.72698950767517,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.9996176134063169
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_verification_1",
+      "category": "verification",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 51.88734173774719,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.9998843280554108
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_reasoning_1",
+      "category": "reasoning",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 23.290442943572998,
+      "prompt_tokens": 500,
+      "completion_tokens": 800,
+      "token_usage": {
+        "prompt": 500,
+        "completion": 800,
+        "total": 1300
+      },
+      "estimated_cost": 0.0005549999999999999,
+      "trust_scores": {
+        "writing": 0.9999650092367618
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    }
+  ]
+}

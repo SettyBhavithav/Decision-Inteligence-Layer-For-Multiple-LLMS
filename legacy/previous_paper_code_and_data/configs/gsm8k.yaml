@@ -1,0 +1,14 @@
+dataset: "GSM8K"
+official_source: "https://github.com/openai/grade-school-math"
+split: "test"
+sample_size: 20
+seed: 42
+eval_metric: "numerical_exact_match"
+prompt_template: |
+  Solve the following grade-school math problem step-by-step.
+  Provide clear, step-by-step mathematical reasoning.
+  State your final numeric answer clearly on the last line in the format:
+  #### <number>
+
+  Problem:
+  {question}

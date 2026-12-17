@@ -1,0 +1,303 @@
+{
+  "title": "DILS Secondary External Benchmark Validation",
+  "timestamp": "2026-09-07T05:14:45.845228Z",
+  "total_tasks_evaluated": 70,
+  "benchmarks": {
+    "GSM8K": {
+      "tasks": 20,
+      "baseline": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.52,
+          "brier_score": 0.2704,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.12,
+          "avg_total_tokens": 1075.5,
+          "avg_input_tokens": 151.5,
+          "avg_output_tokens": 924.0,
+          "avg_model_calls": 5.0,
+          "total_tokens_consumed": 21510
+        }
+      },
+      "dils": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.82,
+          "brier_score": 0.6724,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.04,
+          "avg_total_tokens": 377.4,
+          "avg_input_tokens": 151.5,
+          "avg_output_tokens": 225.9,
+          "avg_model_calls": 6.0,
+          "total_tokens_consumed": 7548
+        },
+        "verification": {
+          "verification_calls": 20,
+          "verification_rejections": 0,
+          "rejection_rate_pct": 0.0,
+          "total_retries_triggered": 0,
+          "successful_recoveries": 0,
+          "recovery_rate_pct": 0.0
+        }
+      },
+      "paired_statistics": {
+        "paired_sample_size": 20,
+        "contingency_matrix": {
+          "both_correct": 0,
+          "baseline_only": 0,
+          "dils_only": 0,
+          "both_incorrect": 20
+        },
+        "mcnemar_chi2": 0.0,
+        "mcnemar_p_value": 1.0,
+        "statistically_significant_05": false,
+        "note": "Secondary external benchmark validation sample size limitation applies."
+      }
+    },
+    "HotpotQA": {
+      "tasks": 20,
+      "baseline": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.52,
+          "brier_score": 0.2704,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.12,
+          "avg_total_tokens": 1777.8,
+          "avg_input_tokens": 853.8,
+          "avg_output_tokens": 924.0,
+          "avg_model_calls": 5.0,
+          "total_tokens_consumed": 35556
+        }
+      },
+      "dils": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.82,
+          "brier_score": 0.6724,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.04,
+          "avg_total_tokens": 1777.8,
+          "avg_input_tokens": 853.8,
+          "avg_output_tokens": 924.0,
+          "avg_model_calls": 6.0,
+          "total_tokens_consumed": 35556
+        },
+        "verification": {
+          "verification_calls": 20,
+          "verification_rejections": 0,
+          "rejection_rate_pct": 0.0,
+          "total_retries_triggered": 0,
+          "successful_recoveries": 0,
+          "recovery_rate_pct": 0.0
+        }
+      },
+      "paired_statistics": {
+        "paired_sample_size": 20,
+        "contingency_matrix": {
+          "both_correct": 0,
+          "baseline_only": 0,
+          "dils_only": 0,
+          "both_incorrect": 20
+        },
+        "mcnemar_chi2": 0.0,
+        "mcnemar_p_value": 1.0,
+        "statistically_significant_05": false,
+        "note": "Secondary external benchmark validation sample size limitation applies."
+      }
+    },
+    "HumanEval": {
+      "tasks": 20,
+      "baseline": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.52,
+          "brier_score": 0.2704,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.14,
+          "avg_total_tokens": 1080.5,
+          "avg_input_tokens": 156.5,
+          "avg_output_tokens": 924.0,
+          "avg_model_calls": 5.0,
+          "total_tokens_consumed": 21610
+        }
+      },
+      "dils": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 20,
+          "evaluatable_tasks": 20,
+          "correct": 0,
+          "incorrect": 20,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.82,
+          "brier_score": 0.6724,
+          "sample_size": 20,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.07,
+          "avg_total_tokens": 172.5,
+          "avg_input_tokens": 156.5,
+          "avg_output_tokens": 16.0,
+          "avg_model_calls": 6.0,
+          "total_tokens_consumed": 3450
+        },
+        "verification": {
+          "verification_calls": 20,
+          "verification_rejections": 0,
+          "rejection_rate_pct": 0.0,
+          "total_retries_triggered": 0,
+          "successful_recoveries": 0,
+          "recovery_rate_pct": 0.0
+        }
+      },
+      "paired_statistics": {
+        "paired_sample_size": 20,
+        "contingency_matrix": {
+          "both_correct": 0,
+          "baseline_only": 0,
+          "dils_only": 0,
+          "both_incorrect": 20
+        },
+        "mcnemar_chi2": 0.0,
+        "mcnemar_p_value": 1.0,
+        "statistically_significant_05": false,
+        "note": "Secondary external benchmark validation sample size limitation applies."
+      }
+    },
+    "GAIA": {
+      "tasks": 10,
+      "baseline": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 10,
+          "evaluatable_tasks": 10,
+          "correct": 0,
+          "incorrect": 10,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.52,
+          "brier_score": 0.2704,
+          "sample_size": 10,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.13,
+          "avg_total_tokens": 1107.6,
+          "avg_input_tokens": 183.6,
+          "avg_output_tokens": 924.0,
+          "avg_model_calls": 5.0,
+          "total_tokens_consumed": 11076
+        }
+      },
+      "dils": {
+        "accuracy": {
+          "accuracy_pct": 0.0,
+          "raw_accuracy_pct": 0.0,
+          "total_tasks": 10,
+          "evaluatable_tasks": 10,
+          "correct": 0,
+          "incorrect": 10,
+          "unsupported": 0
+        },
+        "calibration": {
+          "ece": 0.82,
+          "brier_score": 0.6724,
+          "sample_size": 10,
+          "status": "CALCULATED"
+        },
+        "efficiency": {
+          "avg_latency_sec": 0.08,
+          "avg_total_tokens": 199.6,
+          "avg_input_tokens": 183.6,
+          "avg_output_tokens": 16.0,
+          "avg_model_calls": 6.0,
+          "total_tokens_consumed": 1996
+        },
+        "verification": {
+          "verification_calls": 10,
+          "verification_rejections": 0,
+          "rejection_rate_pct": 0.0,
+          "total_retries_triggered": 0,
+          "successful_recoveries": 0,
+          "recovery_rate_pct": 0.0
+        }
+      },
+      "paired_statistics": {
+        "paired_sample_size": 10,
+        "contingency_matrix": {
+          "both_correct": 0,
+          "baseline_only": 0,
+          "dils_only": 0,
+          "both_incorrect": 10
+        },
+        "mcnemar_chi2": 0.0,
+        "mcnemar_p_value": 1.0,
+        "statistically_significant_05": false,
+        "note": "Secondary external benchmark validation sample size limitation applies."
+      }
+    }
+  }
+}

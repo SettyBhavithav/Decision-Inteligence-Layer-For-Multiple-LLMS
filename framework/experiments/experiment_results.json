@@ -1,0 +1,39 @@
+{
+  "skills_configured": {
+    "research": 0.82,
+    "writing": 0.7,
+    "citation": 0.88,
+    "reviewer": 0.68,
+    "verification": 0.95
+  },
+  "biases_configured": {
+    "research": 0.06,
+    "writing": 0.0,
+    "citation": -0.05,
+    "reviewer": 0.12,
+    "verification": 0.0
+  },
+  "runs_executed": 30,
+  "proposed": {
+    "success_rate": 0.7333333333333333,
+    "ece": 0.08538907019016828,
+    "brier": 0.007296794947005641,
+    "avg_tokens": 355.0,
+    "avg_latency": 0.01759347915649414,
+    "interactions": 4
+  },
+  "baseline": {
+    "success_rate": 0.8,
+    "ece": 0.19540259270952193,
+    "brier": 0.07325259845496959,
+    "avg_tokens": 720.0,
+    "avg_latency": 0.037447635332743326,
+    "interactions": 6
+  },
+  "comparison_metrics": {
+    "accuracy_improvement_pct": -6.666666666666677,
+    "tokens_saved": 365.0,
+    "tokens_saved_pct": 50.69444444444444,
+    "ece_improvement": 0.11001352251935365
+  }
+}

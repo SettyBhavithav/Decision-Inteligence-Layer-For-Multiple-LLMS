@@ -1,0 +1,30 @@
+Slide 13: Qualitative Results & Deep Forensic Case Studies
+
+The 88.46% Autonomous Self-Recovery in Action
+
+Case 1: Clinical Pharmacology (MED_02 - CKD Stage 4 Renal Dosing)
+
+Initial Writer Draft: Recommended standard dosage (500mg q8h), toxic for Stage 4 renal failure ($eGFR < 30 \text{ mL/min}$).
+
+Verifier Action: Intercepted draft; flagged contraindication rule.
+
+Targeted Feedback: "Dose exceeds renal clearance threshold. Adjust to 250mg q24h based on Cockcroft-Gault equation."
+
+Autonomous Recovery: Writer redrafted; verified clean and approved.
+
+Case 2: Distributed Software Systems (SWE_04 - Token Bucket Rate Limiter)
+
+Initial Writer Draft: Implemented async rate limiter with non-atomic token refill, causing race condition starvation.
+
+Verifier Action: AST validator caught unlocked mutation in async coroutine.
+
+Autonomous Recovery: Writer introduced asyncio.Lock() around bucket decrement; verified and passed.
+
+Forensic Breakdown of the 3 Terminal Failures (Scientific Honesty):
+
+LEG_04: Obsolete 2010 EU Standard Contractual Clauses cited instead of 2021 modern SCCs.
+
+SWE_02: Thread-safe ring buffer deadlocked under extreme lock-free edge cases.
+
+SWE_05: Directed graph cycle detection triggered timeout boundary rather than completion.
+

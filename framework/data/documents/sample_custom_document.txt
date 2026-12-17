@@ -1,0 +1,11 @@
+# CUSTOM DOMAIN GROUND-TRUTH DOCUMENT TEMPLATE
+# Save any .txt, .md, or .pdf files in this folder (data/documents/)
+
+Document ID: doc_custom_01
+Domain: Financial Analytics
+Title: Q4 Corporate Financial Risk Report 2026
+
+Content:
+Company X reported a Q4 net operating margin of 18.5% with a debt-to-equity ratio of 1.2. 
+Liquidity reserves stand at $450 million in short-term treasury yields. 
+Key interest rate volatility risk is managed using 5-year interest rate swaps hedging 80% of variable debt exposure.

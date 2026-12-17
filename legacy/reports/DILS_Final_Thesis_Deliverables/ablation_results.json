@@ -1,0 +1,50 @@
+{
+  "Full DILS": {
+    "success_rate": 98.0,
+    "first_pass_success": 0.0,
+    "hallucination_rate": 2.0,
+    "retry_count": 52,
+    "cost": "$0.00026",
+    "latency": "0.055s"
+  },
+  "No Trust": {
+    "success_rate": 88.0,
+    "first_pass_success": 56.0,
+    "hallucination_rate": 4.2,
+    "retry_count": 27,
+    "cost": "$0.00013",
+    "latency": "0.034s"
+  },
+  "No Calibration": {
+    "success_rate": 84.0,
+    "first_pass_success": 0.0,
+    "hallucination_rate": 12.5,
+    "retry_count": 54,
+    "cost": "$0.00026",
+    "latency": "0.047s"
+  },
+  "No Verification": {
+    "success_rate": 72.0,
+    "first_pass_success": 72.0,
+    "hallucination_rate": 28.0,
+    "retry_count": 0,
+    "cost": "$0.00026",
+    "latency": "0.068s"
+  },
+  "No Retry": {
+    "success_rate": 0.0,
+    "first_pass_success": 0.0,
+    "hallucination_rate": 7.05,
+    "retry_count": 0,
+    "cost": "$0.00026",
+    "latency": "0.067s"
+  },
+  "No Routing": {
+    "success_rate": 98.0,
+    "first_pass_success": 0.0,
+    "hallucination_rate": 2.0,
+    "retry_count": 60,
+    "cost": "$0.00040",
+    "latency": "0.097s"
+  }
+}

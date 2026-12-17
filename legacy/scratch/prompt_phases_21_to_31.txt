@@ -1,0 +1,387 @@
+PHASE 21 — INDEPENDENT RESULT VALIDATOR
+====================================================================
+
+Create:
+
+evaluation/validate_final_results.py
+
+It must fail if:
+
+- numerator/denominator mismatch
+- percentage mismatch
+- ECE mismatch
+- recovery mismatch
+- retry mismatch
+- task count mismatch
+- domain count mismatch
+- baseline/DILS pairing mismatch
+- missing raw evidence
+- duplicate task
+- missing seed
+- invalid configuration
+
+Run validator after generating final results.
+
+Only validated results may enter the manuscript.
+
+====================================================================
+PHASE 22 — ERROR ANALYSIS
+====================================================================
+
+For every failed task identify:
+
+- task
+- domain
+- model
+- failure type
+- evaluator reason
+- verifier behavior
+- retry behavior
+- final outcome
+
+Classify errors:
+
+1. factual error
+2. unsupported claim
+3. retrieval failure
+4. reasoning failure
+5. verification failure
+6. calibration failure
+7. routing failure
+8. API failure
+9. timeout
+10. evaluator ambiguity
+
+Create:
+
+statistics/ERROR_ANALYSIS_FINAL.md
+
+====================================================================
+PHASE 23 — FINAL FIGURES
+====================================================================
+
+Generate publication-quality figures from FINAL_RESULTS only.
+
+Required:
+
+1. DILS architecture
+2. execution workflow
+3. baseline vs DILS
+4. domain performance
+5. ablation
+6. reliability diagram
+7. retry/recovery
+8. failure taxonomy
+
+Do NOT manually edit values into plots.
+
+Every plot must be generated from final result files.
+
+====================================================================
+PHASE 24 — FINAL TABLES
+====================================================================
+
+Generate:
+
+TABLE_1_BENCHMARK.md
+TABLE_2_BASELINE_COMPARISON.md
+TABLE_3_DOMAIN_RESULTS.md
+TABLE_4_ABLATION.md
+TABLE_5_CALIBRATION.md
+TABLE_6_RETRY_RECOVERY.md
+TABLE_7_ERROR_ANALYSIS.md
+TABLE_8_STATISTICAL_TESTS.md
+
+Every table must be automatically generated.
+
+====================================================================
+PHASE 25 — CLAIM AUDIT
+====================================================================
+
+Audit every strong claim in all reports.
+
+Flag:
+
+"100% accuracy"
+"eliminates hallucinations"
+"guarantees reliability"
+"proves"
+"state-of-the-art"
+"Q1 publication guaranteed"
+"generalizes across domains"
+
+Replace unsupported claims.
+
+Preferred wording:
+
+"DILS achieved X% under the defined benchmark."
+
+"DILS reduced accepted factual errors relative to the evaluated baseline."
+
+"The ablation provides evidence that verification contributes to safety."
+
+"The results are limited to the evaluated benchmark and model configurations."
+
+Create:
+
+audit/CLAIM_AUDIT.md
+
+====================================================================
+PHASE 26 — THREATS TO VALIDITY
+====================================================================
+
+Document:
+
+- small benchmark size
+- four selected domains
+- ground-truth limitations
+- evaluator limitations
+- API variability
+- model variability
+- fallback effects
+- calibration data size
+- statistical power
+- prompt sensitivity
+- benchmark contamination risk
+- generalization limitations
+- external validity
+
+Create:
+
+audit/THREATS_TO_VALIDITY_FINAL.md
+
+====================================================================
+PHASE 27 — REPRODUCIBILITY PACKAGE
+====================================================================
+
+Create:
+
+reproducibility/
+
+README.md
+ENVIRONMENT.md
+DEPENDENCIES.txt
+RUN_FINAL_EXPERIMENT.md
+RUN_EVALUATION.md
+RUN_STATISTICS.md
+RESULT_SCHEMA.md
+
+Include:
+
+exact commands
+versions
+seeds
+configurations
+model identifiers
+benchmark checksum
+ground-truth checksum
+evaluator checksum
+
+A fresh environment should be able to reproduce the evaluation.
+
+====================================================================
+PHASE 28 — FINAL PROJECT REPORT
+====================================================================
+
+Generate:
+
+reports/DILS_FINAL_PROJECT_REPORT.md
+
+Structure:
+
+1. Project Overview
+2. Research Problem
+3. Motivation
+4. Contributions
+5. Architecture
+6. DILS Components
+7. Mathematical Formulation
+8. Benchmark
+9. Ground Truth
+10. Experimental Protocol
+11. Baselines
+12. Main Results
+13. Calibration
+14. Verification
+15. Hallucination/Error Analysis
+16. Ablation
+17. Failure/Recovery
+18. Statistical Analysis
+19. Limitations
+20. Reproducibility
+21. Conclusion
+
+Every number must come from FINAL_RESULTS.
+
+====================================================================
+PHASE 29 — PAPER-READY MANUSCRIPT DATA
+====================================================================
+
+Generate:
+
+manuscript/
+
+ABSTRACT_RESULTS.md
+INTRODUCTION_RESULTS.md
+METHODS_RESULTS.md
+EXPERIMENTAL_SETUP.md
+RESULTS_SECTION.md
+ABLATION_SECTION.md
+ERROR_ANALYSIS_SECTION.md
+LIMITATIONS_SECTION.md
+CONCLUSION_SECTION.md
+
+Do not fabricate prose around unsupported results.
+
+====================================================================
+PHASE 30 — FINAL PAPER READINESS AUDIT
+====================================================================
+
+Create:
+
+reports/DILS_PAPER_READINESS_AUDIT.md
+
+Score honestly:
+
+Problem definition /10
+Novelty /10
+Architecture /10
+Mathematical formulation /10
+Benchmark quality /10
+Ground truth /10
+Evaluator validity /10
+Baseline fairness /10
+Ablation /10
+Calibration /10
+Statistical rigor /10
+Error analysis /10
+Reproducibility /10
+Limitations /10
+
+For every score provide:
+
+EVIDENCE
+WEAKNESS
+REQUIRED ACTION
+
+Do not give high scores simply to encourage me.
+
+====================================================================
+PHASE 31 — FINAL COMPLETION CHECKLIST
+====================================================================
+
+Create:
+
+reports/FINAL_COMPLETION_STATUS.md
+
+Answer:
+
+1. Is the implementation complete?
+2. Is the evaluator valid?
+3. Is the benchmark frozen?
+4. Is ground truth verified?
+5. Is fallback bias resolved?
+6. Is calibration valid?
+7. Is ECE independently reproduced?
+8. Is hallucination evaluation defensible?
+9. Are baseline comparisons fair?
+10. Are ablations valid?
+11. Is capability evaluation valid?
+12. Are recovery metrics correct?
+13. Are statistical tests reproducible?
+14. Are all final numbers automatically generated?
+15. Is the final experiment reproducible?
+16. Are all limitations documented?
+17. Are the final tables generated?
+18. Are the final figures generated?
+19. Is the manuscript data ready?
+20. Is the PROJECT experimentally complete?
+
+====================================================================
+CRITICAL FINAL RULE
+====================================================================
+
+DO NOT stop merely because the reports look polished.
+
+The project is COMPLETE only when:
+
+SOURCE CODE
+        ↓
+FROZEN BENCHMARK
+        ↓
+FROZEN GROUND TRUTH
+        ↓
+FROZEN EVALUATOR
+        ↓
+FINAL EXPERIMENTS
+        ↓
+RAW RESULTS
+        ↓
+AUTOMATIC EVALUATION
+        ↓
+INDEPENDENT VALIDATION
+        ↓
+STATISTICS
+        ↓
+FINAL TABLES
+        ↓
+FINAL FIGURES
+        ↓
+ERROR ANALYSIS
+        ↓
+LIMITATIONS
+        ↓
+REPRODUCIBILITY
+        ↓
+FINAL PROJECT REPORT
+
+all agree with each other.
+
+If any stage disagrees:
+
+STOP.
+
+Identify the discrepancy.
+
+Fix it.
+
+Rerun only the affected experiment.
+
+Recalculate downstream results.
+
+Never manually patch the final number.
+
+====================================================================
+FINAL OUTPUT TO ME
+====================================================================
+
+At the very end, provide ONLY a concise summary containing:
+
+A. WHAT WAS WRONG
+B. WHAT WAS FIXED
+C. WHAT WAS RERUN
+D. WHAT WAS RETAINED
+E. FINAL VERIFIED RESULTS
+F. FINAL BENCHMARK SIZE
+G. FINAL BASELINE RESULT
+H. FINAL DILS RESULT
+I. FINAL ECE
+J. FINAL HALLUCINATION/FACTUAL-ERROR RESULT
+K. FINAL RETRY/RECOVERY RESULT
+L. FINAL ABLATION RESULT
+M. FINAL STATISTICAL RESULT
+N. REMAINING LIMITATIONS
+O. EXACT FILES CREATED
+P. WHETHER THE PROJECT IS NOW EXPERIMENTALLY COMPLETE
+Q. WHAT REMAINS FOR PAPER SUBMISSION
+
+MOST IMPORTANT:
+
+If the final results become worse after fixing the evaluator,
+KEEP THE WORSE RESULTS.
+
+Do not optimize for publication appearance.
+
+Optimize for scientific validity.
+
+BEGIN NOW WITH PHASE 0.

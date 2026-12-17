@@ -1,0 +1,118 @@
+================================================================================
+DILS: COMPLETE MATHEMATICAL FORMULATION REFERENCE (VERSION 3)
+================================================================================
+
+This document catalogs every equation, parameter update, scaling factor, and 
+gating threshold model implemented within the Decision Intelligence Layer (DILS).
+
+--------------------------------------------------------------------------------
+1. DYNAMIC TRUST ENGINE FORMULAS
+--------------------------------------------------------------------------------
+
+A. Trust Score Success Update:
+   T_i^(t+1) = T_i^(t) + (eta_success * m) * (1.0 - T_i^(t)) * w_contrib
+   
+   Where:
+   - T_i^(t): Trust score of agent role i at step t. Range: [0.0, 1.0]
+   - eta_success: Success learning rate constant (fixed at 0.15).
+   - w_contrib: Contribution weighting factor (default = 1.0).
+   - m: Success learning rate multiplier:
+     m = min(2.0, 1.0 + 0.10 * S_consec + 0.10 * H_i)
+     - S_consec: Consecutive success count of agent role i.
+     - H_i: Cumulative long-term success rate prior of agent role i:
+       H_i = N_successes / N_total
+
+B. Trust Score Failure Update:
+   T_i^(t+1) = T_i^(t) - eta_failure * T_i^(t)
+   
+   Where:
+   - eta_failure: Failure penalty multiplier (fixed at 0.25).
+
+C. Passive Peer Decay Update:
+   T_j^(t+1) = T_j^(t) - eta_decay * T_j^(t)
+   
+   Where:
+   - j: Any inactive agent role that did not participate in the current subtask.
+   - eta_decay: Peer decay parameter (fixed at 0.02).
+
+D. Boundary Constraint:
+   T_i^(t+1) = max(0.0, min(1.0, T_i^(t+1)))
+
+--------------------------------------------------------------------------------
+2. CONFIDENCE CALIBRATION & ESTIMATION FORMULAS
+--------------------------------------------------------------------------------
+
+A. Structural Consistency Score (C_struct):
+   C_struct = max(0.0, min(1.0, 1.0 - delta_unc - delta_len_reason - delta_len_resp - delta_cite))
+   
+   Where:
+   - delta_unc: Uncertainty word penalty:
+     delta_unc = 0.10 * N_uncertainty
+     - N_uncertainty: Count of words from uncertainty lexicon (e.g., maybe, unsure).
+   - delta_len_reason: Reasoning depth penalty:
+     delta_len_reason = 0.15 if len(reasoning) < 15 else 0.0
+   - delta_len_resp: Response length penalty:
+     delta_len_resp = 0.50 if len(response) < 10 else 0.0
+   - delta_cite: Missing citation reference pattern penalty:
+     delta_cite = 0.10 if citation-pattern references are absent in response text.
+
+B. Platt Sigmoid Calibration (C_calibrated):
+   C_calibrated = 1.0 / (1.0 + exp(-(w^T * X + b)))
+   
+   Where:
+   - X: Input feature vector of length 5:
+     X = [C_self, C_struct, step_index, F_accum, C_history_mean]
+     - C_self: Raw self-reported confidence.
+     - C_struct: Computed structural consistency score.
+     - step_index: Current subtask sequence index.
+     - F_accum: Total historical failure count.
+     - C_history_mean: Historical average calibrated confidence of agent role.
+   - w: Feature weight vector.
+   - b: Scalar intercept bias.
+
+C. Fallback Platt Parameters (Cold Start):
+   w_fallback = [0.70, 0.20, -0.05, -0.10, 0.05]^T
+   b_fallback = 0.10
+
+--------------------------------------------------------------------------------
+3. DECISION ENGINE GATING FORMULAS
+--------------------------------------------------------------------------------
+
+A. Joint Reliability Score (S_reliability):
+   S_reliability = T_i^(t) * C_calibrated
+
+B. Complexity-Dependent Action Gating Rule:
+   Action = ACCEPT if S_reliability >= t_accept
+   Action = VERIFY if t_verify <= S_reliability < t_accept
+   Action = REJECT if S_reliability < t_verify
+   
+   Complexity Gating Bounds:
+   - Low Complexity:    t_accept = 0.5850, t_verify = 0.3150
+   - Medium Complexity: t_accept = 0.6500, t_verify = 0.3500
+   - High Complexity:   t_accept = 0.7475, t_verify = 0.4025
+
+--------------------------------------------------------------------------------
+4. ADAPTIVE COMMUNICATION BYPASS FORMULAS
+--------------------------------------------------------------------------------
+
+A. Bypassing Gating Check:
+   Bypass = True iff S_reliability > t_bypass AND next_role in ["citation", "reviewer"]
+   
+   Complexity Bypass Boundaries:
+   - Low Complexity:    t_bypass = 0.78
+   - Medium Complexity: t_bypass = 0.85
+   - High Complexity:   t_bypass = 0.92 (effectively preventing bypassing)
+
+--------------------------------------------------------------------------------
+5. FAILURE ATTRIBUTION ENGINE FORMULAS
+--------------------------------------------------------------------------------
+
+A. Joint MAP Attribution Rule:
+   responsible_step = argmin( C_calibrated_k * T_agent_k )
+   
+   Where:
+   - k: Index of step in the trajectory.
+   - C_calibrated_k: Calibrated confidence recorded at step k.
+   - T_agent_k: Trust score of the acting agent role at step k.
+   - Blame is assigned to the agent role responsible for the step minimizing the product.
+================================================================================

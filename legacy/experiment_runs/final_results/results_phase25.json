@@ -1,0 +1,756 @@
+{
+  "baseline_summary": {
+    "per_condition": {
+      "Proposed": {
+        "success_rate": {
+          "n": 10,
+          "mean": 0.38,
+          "std": 0.3327,
+          "se": 0.1052,
+          "ci_95_low": 0.142,
+          "ci_95_high": 0.618
+        },
+        "f1_score": {
+          "n": 10,
+          "mean": 0.4726,
+          "std": 0.3679,
+          "se": 0.1163,
+          "ci_95_low": 0.2094,
+          "ci_95_high": 0.7358
+        },
+        "ece": {
+          "n": 10,
+          "mean": 0.1445,
+          "std": 0.0592,
+          "se": 0.0187,
+          "ci_95_low": 0.1022,
+          "ci_95_high": 0.1869
+        },
+        "accept_rate": {
+          "n": 10,
+          "mean": 0.5115,
+          "std": 0.2911,
+          "se": 0.0921,
+          "ci_95_low": 0.3033,
+          "ci_95_high": 0.7198
+        },
+        "filter_ratio": {
+          "n": 10,
+          "mean": 0.0651,
+          "std": 0.088,
+          "se": 0.0278,
+          "ci_95_low": 0.0021,
+          "ci_95_high": 0.128
+        },
+        "top1_accuracy": {
+          "n": 10,
+          "mean": 1.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 1.0,
+          "ci_95_high": 1.0
+        },
+        "average_e2e_latency_s": {
+          "n": 10,
+          "mean": 0.036,
+          "std": 0.0067,
+          "se": 0.0021,
+          "ci_95_low": 0.0312,
+          "ci_95_high": 0.0408
+        }
+      },
+      "Baseline_A_FixedRule": {
+        "success_rate": {
+          "n": 10,
+          "mean": 0.12,
+          "std": 0.1398,
+          "se": 0.0442,
+          "ci_95_low": 0.02,
+          "ci_95_high": 0.22
+        },
+        "f1_score": {
+          "n": 10,
+          "mean": 0.1905,
+          "std": 0.2129,
+          "se": 0.0673,
+          "ci_95_low": 0.0381,
+          "ci_95_high": 0.3428
+        },
+        "ece": {
+          "n": 10,
+          "mean": 0.2021,
+          "std": 0.0564,
+          "se": 0.0178,
+          "ci_95_low": 0.1618,
+          "ci_95_high": 0.2425
+        },
+        "accept_rate": {
+          "n": 10,
+          "mean": 1.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 1.0,
+          "ci_95_high": 1.0
+        },
+        "filter_ratio": {
+          "n": 10,
+          "mean": 0.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 0.0,
+          "ci_95_high": 0.0
+        },
+        "top1_accuracy": {
+          "n": 10,
+          "mean": 0.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 0.0,
+          "ci_95_high": 0.0
+        },
+        "average_e2e_latency_s": {
+          "n": 10,
+          "mean": 0.012,
+          "std": 0.0017,
+          "se": 0.0005,
+          "ci_95_low": 0.0108,
+          "ci_95_high": 0.0132
+        }
+      },
+      "Baseline_B_Standard": {
+        "success_rate": {
+          "n": 10,
+          "mean": 0.28,
+          "std": 0.215,
+          "se": 0.068,
+          "ci_95_low": 0.1262,
+          "ci_95_high": 0.4338
+        },
+        "f1_score": {
+          "n": 10,
+          "mean": 0.4032,
+          "std": 0.232,
+          "se": 0.0734,
+          "ci_95_low": 0.2372,
+          "ci_95_high": 0.5691
+        },
+        "ece": {
+          "n": 10,
+          "mean": 0.1872,
+          "std": 0.0524,
+          "se": 0.0166,
+          "ci_95_low": 0.1498,
+          "ci_95_high": 0.2247
+        },
+        "accept_rate": {
+          "n": 10,
+          "mean": 0.9121,
+          "std": 0.0546,
+          "se": 0.0173,
+          "ci_95_low": 0.873,
+          "ci_95_high": 0.9511
+        },
+        "filter_ratio": {
+          "n": 10,
+          "mean": 0.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 0.0,
+          "ci_95_high": 0.0
+        },
+        "top1_accuracy": {
+          "n": 10,
+          "mean": 0.9,
+          "std": 0.3162,
+          "se": 0.1,
+          "ci_95_low": 0.6738,
+          "ci_95_high": 1.1262
+        },
+        "average_e2e_latency_s": {
+          "n": 10,
+          "mean": 0.0161,
+          "std": 0.0038,
+          "se": 0.0012,
+          "ci_95_low": 0.0135,
+          "ci_95_high": 0.0188
+        }
+      },
+      "Baseline_C_Ablation": {
+        "success_rate": {
+          "n": 10,
+          "mean": 0.54,
+          "std": 0.2319,
+          "se": 0.0733,
+          "ci_95_low": 0.3741,
+          "ci_95_high": 0.7059
+        },
+        "f1_score": {
+          "n": 10,
+          "mean": 0.6726,
+          "std": 0.2132,
+          "se": 0.0674,
+          "ci_95_low": 0.5201,
+          "ci_95_high": 0.8251
+        },
+        "ece": {
+          "n": 10,
+          "mean": 0.157,
+          "std": 0.0906,
+          "se": 0.0287,
+          "ci_95_low": 0.0922,
+          "ci_95_high": 0.2218
+        },
+        "accept_rate": {
+          "n": 10,
+          "mean": 0.7766,
+          "std": 0.1327,
+          "se": 0.042,
+          "ci_95_low": 0.6817,
+          "ci_95_high": 0.8716
+        },
+        "filter_ratio": {
+          "n": 10,
+          "mean": 0.2342,
+          "std": 0.0624,
+          "se": 0.0197,
+          "ci_95_low": 0.1896,
+          "ci_95_high": 0.2789
+        },
+        "top1_accuracy": {
+          "n": 10,
+          "mean": 1.0,
+          "std": 0.0,
+          "se": 0.0,
+          "ci_95_low": 1.0,
+          "ci_95_high": 1.0
+        },
+        "average_e2e_latency_s": {
+          "n": 10,
+          "mean": 0.0255,
+          "std": 0.0049,
+          "se": 0.0016,
+          "ci_95_low": 0.022,
+          "ci_95_high": 0.029
+        }
+      }
+    },
+    "deltas": {
+      "Baseline_A_FixedRule": {
+        "success_rate": 0.26,
+        "f1_score": 0.2821,
+        "ece": -0.0576,
+        "accept_rate": -0.4885,
+        "filter_ratio": 0.0651,
+        "top1_accuracy": 1.0,
+        "average_e2e_latency_s": 0.024
+      },
+      "Baseline_B_Standard": {
+        "success_rate": 0.1,
+        "f1_score": 0.0694,
+        "ece": -0.0427,
+        "accept_rate": -0.4006,
+        "filter_ratio": 0.0651,
+        "top1_accuracy": 0.1,
+        "average_e2e_latency_s": 0.0199
+      },
+      "Baseline_C_Ablation": {
+        "success_rate": -0.16,
+        "f1_score": -0.2,
+        "ece": -0.0125,
+        "accept_rate": -0.2651,
+        "filter_ratio": -0.1691,
+        "top1_accuracy": 0.0,
+        "average_e2e_latency_s": 0.0105
+      }
+    }
+  },
+  "rq_results": {
+    "RQ1": {
+      "description": "Task quality vs baselines",
+      "metric": "success_rate",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.120 \u00b1 0.140",
+          "p_value": 0.039,
+          "significant": true,
+          "cohens_d": 1.0189,
+          "effect_size": "large"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.280 \u00b1 0.215",
+          "p_value": 0.1382,
+          "significant": false,
+          "cohens_d": 0.357,
+          "effect_size": "small"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.540 \u00b1 0.232",
+          "p_value": 0.1965,
+          "significant": false,
+          "cohens_d": -0.558,
+          "effect_size": "medium"
+        }
+      }
+    },
+    "RQ2": {
+      "description": "Long-term reliability (trust engine)",
+      "metric": "success_rate",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.120 \u00b1 0.140",
+          "p_value": 0.039,
+          "significant": true,
+          "cohens_d": 1.0189,
+          "effect_size": "large"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.280 \u00b1 0.215",
+          "p_value": 0.1382,
+          "significant": false,
+          "cohens_d": 0.357,
+          "effect_size": "small"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "0.380 \u00b1 0.333",
+          "baseline_mean_std": "0.540 \u00b1 0.232",
+          "p_value": 0.1965,
+          "significant": false,
+          "cohens_d": -0.558,
+          "effect_size": "medium"
+        }
+      }
+    },
+    "RQ3": {
+      "description": "Confidence calibration quality",
+      "metric": "ece",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "0.144 \u00b1 0.059",
+          "baseline_mean_std": "0.202 \u00b1 0.056",
+          "p_value": 0.024,
+          "significant": true,
+          "cohens_d": -0.9962,
+          "effect_size": "large"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "0.144 \u00b1 0.059",
+          "baseline_mean_std": "0.187 \u00b1 0.052",
+          "p_value": 0.1104,
+          "significant": false,
+          "cohens_d": -0.7647,
+          "effect_size": "medium"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "0.144 \u00b1 0.059",
+          "baseline_mean_std": "0.157 \u00b1 0.091",
+          "p_value": 0.7637,
+          "significant": false,
+          "cohens_d": -0.163,
+          "effect_size": "negligible"
+        }
+      }
+    },
+    "RQ4": {
+      "description": "Decision correctness & efficiency",
+      "metric": "accept_rate",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "0.511 \u00b1 0.291",
+          "baseline_mean_std": "1.000 \u00b1 0.000",
+          "p_value": 0.0005,
+          "significant": true,
+          "cohens_d": -2.3732,
+          "effect_size": "large"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "0.511 \u00b1 0.291",
+          "baseline_mean_std": "0.912 \u00b1 0.055",
+          "p_value": 0.0034,
+          "significant": true,
+          "cohens_d": -1.9126,
+          "effect_size": "large"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "0.511 \u00b1 0.291",
+          "baseline_mean_std": "0.777 \u00b1 0.133",
+          "p_value": 0.0297,
+          "significant": true,
+          "cohens_d": -1.172,
+          "effect_size": "large"
+        }
+      }
+    },
+    "RQ5": {
+      "description": "Communication overhead reduction",
+      "metric": "filter_ratio",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "0.065 \u00b1 0.088",
+          "baseline_mean_std": "0.000 \u00b1 0.000",
+          "p_value": 0.0442,
+          "significant": true,
+          "cohens_d": 1.0455,
+          "effect_size": "large"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "0.065 \u00b1 0.088",
+          "baseline_mean_std": "0.000 \u00b1 0.000",
+          "p_value": 0.0442,
+          "significant": true,
+          "cohens_d": 1.0455,
+          "effect_size": "large"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "0.065 \u00b1 0.088",
+          "baseline_mean_std": "0.234 \u00b1 0.062",
+          "p_value": 0.0005,
+          "significant": true,
+          "cohens_d": -2.2177,
+          "effect_size": "large"
+        }
+      }
+    },
+    "RQ6": {
+      "description": "Failure attribution accuracy",
+      "metric": "top1_accuracy",
+      "comparisons": {
+        "Baseline_A_FixedRule": {
+          "proposed_mean_std": "1.000 \u00b1 0.000",
+          "baseline_mean_std": "0.000 \u00b1 0.000",
+          "p_value": 0.0,
+          "significant": true,
+          "cohens_d": 0.0,
+          "effect_size": "negligible"
+        },
+        "Baseline_B_Standard": {
+          "proposed_mean_std": "1.000 \u00b1 0.000",
+          "baseline_mean_std": "0.900 \u00b1 0.316",
+          "p_value": 0.3434,
+          "significant": false,
+          "cohens_d": 0.4472,
+          "effect_size": "small"
+        },
+        "Baseline_C_Ablation": {
+          "proposed_mean_std": "1.000 \u00b1 0.000",
+          "baseline_mean_std": "1.000 \u00b1 0.000",
+          "p_value": NaN,
+          "significant": false,
+          "cohens_d": 0.0,
+          "effect_size": "negligible"
+        }
+      }
+    }
+  },
+  "ablation": {
+    "A1_No_Trust": {
+      "success_rate_drop": 0.2,
+      "f1_drop": 0.1786,
+      "latency_increase_s": -0.0158
+    },
+    "A2_No_Confidence": {
+      "success_rate_drop": 0.2,
+      "f1_drop": 0.1786,
+      "latency_increase_s": -0.0025
+    },
+    "A3_No_Decision": {
+      "success_rate_drop": 0.2,
+      "f1_drop": 0.1786,
+      "latency_increase_s": -0.0095
+    },
+    "A4_No_Communication": {
+      "success_rate_drop": 0.6,
+      "f1_drop": 0.75,
+      "latency_increase_s": 0.0283
+    },
+    "A5_No_Failure_Attrib": {
+      "success_rate_drop": 0.2,
+      "f1_drop": 0.1786,
+      "latency_increase_s": -0.0022
+    }
+  },
+  "hyperparameter": {
+    "trust_alpha": {
+      "0.1": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1069,
+        "average_e2e_latency_s": 0.0455
+      },
+      "0.2": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1441,
+        "average_e2e_latency_s": 0.0644
+      },
+      "0.3": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2049,
+        "average_e2e_latency_s": 0.052
+      },
+      "0.4": {
+        "success_rate": 0.4,
+        "f1_score": 0.5714,
+        "ece": 0.1195,
+        "average_e2e_latency_s": 0.0445
+      },
+      "0.5": {
+        "success_rate": 0.8,
+        "f1_score": 0.8889,
+        "ece": 0.0763,
+        "average_e2e_latency_s": 0.0289
+      }
+    },
+    "confidence_threshold": {
+      "0.6": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1441,
+        "average_e2e_latency_s": 0.0647
+      },
+      "0.65": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1345,
+        "average_e2e_latency_s": 0.0675
+      },
+      "0.7": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2049,
+        "average_e2e_latency_s": 0.0551
+      },
+      "0.75": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2547,
+        "average_e2e_latency_s": 0.0443
+      },
+      "0.8": {
+        "success_rate": 0.4,
+        "f1_score": 0.5714,
+        "ece": 0.1195,
+        "average_e2e_latency_s": 0.0507
+      }
+    },
+    "decision_threshold": {
+      "0.55": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1069,
+        "average_e2e_latency_s": 0.0527
+      },
+      "0.65": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1441,
+        "average_e2e_latency_s": 0.0656
+      },
+      "0.75": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2049,
+        "average_e2e_latency_s": 0.0667
+      },
+      "0.85": {
+        "success_rate": 0.4,
+        "f1_score": 0.5714,
+        "ece": 0.1195,
+        "average_e2e_latency_s": 0.046
+      }
+    },
+    "comm_value_threshold": {
+      "0.3": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1069,
+        "average_e2e_latency_s": 0.0504
+      },
+      "0.4": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1441,
+        "average_e2e_latency_s": 0.0668
+      },
+      "0.5": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2049,
+        "average_e2e_latency_s": 0.0523
+      },
+      "0.6": {
+        "success_rate": 0.4,
+        "f1_score": 0.5714,
+        "ece": 0.1195,
+        "average_e2e_latency_s": 0.0436
+      },
+      "0.7": {
+        "success_rate": 0.8,
+        "f1_score": 0.8889,
+        "ece": 0.0763,
+        "average_e2e_latency_s": 0.0333
+      }
+    },
+    "failure_severity_threshold": {
+      "0.1": {
+        "success_rate": 0.0,
+        "f1_score": 0.0,
+        "ece": 0.1345,
+        "average_e2e_latency_s": 0.068
+      },
+      "0.15": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2049,
+        "average_e2e_latency_s": 0.0554
+      },
+      "0.2": {
+        "success_rate": 0.2,
+        "f1_score": 0.3333,
+        "ece": 0.2547,
+        "average_e2e_latency_s": 0.0419
+      },
+      "0.25": {
+        "success_rate": 0.4,
+        "f1_score": 0.5714,
+        "ece": 0.1195,
+        "average_e2e_latency_s": 0.0491
+      }
+    }
+  },
+  "robustness": {
+    "Noisy_Inputs": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Conflicting_Evidence": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Missing_Citations": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Hallucinated_Outputs": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Partial_Retrieval_Failure": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Communication_Failure": {
+      "success_rate": 0.4,
+      "f1_drop": 0.5714
+    },
+    "Agent_Timeout": {
+      "success_rate": 0.2,
+      "f1_drop": 0.3333
+    }
+  },
+  "scalability": {
+    "num_agents": {
+      "2": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0363,
+        "total_tokens": 2550,
+        "throughput": 27.5287
+      },
+      "4": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0345,
+        "total_tokens": 2550,
+        "throughput": 28.9913
+      },
+      "6": {
+        "success_rate": 0.4,
+        "average_e2e_latency_s": 0.0427,
+        "total_tokens": 3300,
+        "throughput": 23.4416
+      },
+      "8": {
+        "success_rate": 0.4,
+        "average_e2e_latency_s": 0.051,
+        "total_tokens": 3450,
+        "throughput": 19.6145
+      },
+      "10": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0426,
+        "total_tokens": 3000,
+        "throughput": 23.4751
+      }
+    },
+    "workflow_depth": {
+      "2": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.038,
+        "total_tokens": 2550,
+        "throughput": 26.3328
+      },
+      "3": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0375,
+        "total_tokens": 2550,
+        "throughput": 26.6811
+      },
+      "4": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0369,
+        "total_tokens": 2550,
+        "throughput": 27.1032
+      },
+      "5": {
+        "success_rate": 0.4,
+        "average_e2e_latency_s": 0.044,
+        "total_tokens": 3300,
+        "throughput": 22.7068
+      },
+      "6": {
+        "success_rate": 0.4,
+        "average_e2e_latency_s": 0.0433,
+        "total_tokens": 3300,
+        "throughput": 23.1002
+      }
+    },
+    "token_budget": {
+      "500": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0369,
+        "total_tokens": 2550,
+        "throughput": 27.0671
+      },
+      "1000": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0371,
+        "total_tokens": 2550,
+        "throughput": 26.9634
+      },
+      "2000": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0481,
+        "total_tokens": 3150,
+        "throughput": 20.8006
+      },
+      "4000": {
+        "success_rate": 0.0,
+        "average_e2e_latency_s": 0.0522,
+        "total_tokens": 3150,
+        "throughput": 19.1672
+      }
+    }
+  },
+  "seed_info": {
+    "best_seed": 6,
+    "worst_seed": 0,
+    "best_value": 1.0,
+    "worst_value": 0.0
+  },
+  "charts_generated": 9,
+  "wall_time_seconds": 38.04
+}

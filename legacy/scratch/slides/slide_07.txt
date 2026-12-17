@@ -1,0 +1,42 @@
+Slide 7: End-to-End Execution & Autonomous Self-Recovery
+
+Sequence of Operations:
+
+1. User Query ───────────────────► Planner decomposes subtasks
+
+2. Planner ──────────────────────► Researcher fetches raw statutory/empirical evidence
+
+3. Researcher ───────────────────► Writer synthesizes initial structured draft
+
+4. Writer ───────────────────────► Verifier extracts atomic factual claims
+
+5. Verifier + Engine ────────────► Evaluates Reliability = Trust × Calibrated Confidence
+
+                                       │
+
+                ┌──────────────────────┴──────────────────────┐
+
+                ▼                                             ▼
+
+       PASS (Reliability ≥ 0.65)                     FAIL (Reliability < 0.65)
+
+                │                                             │
+
+      Emit Final Approved Response               Attempts < 3? ──► [YES]
+
+      (70.0% First-Pass Success)                              │
+
+                                                  Generate Precise Error String
+
+                                                  (e.g., "Missing Warfarin INR limit")
+
+                                                              │
+
+                                                  Writer Re-drafts with Feedback
+
+                                                              │
+
+                                                  SECONDARY PASS: 88.46% Recovered!
+
+Separation of Retry Types: Network/Rate-limit (HTTP 429) retries ($N=13$) are strictly decoupled from Cognitive Redrafts ($N=26$).
+

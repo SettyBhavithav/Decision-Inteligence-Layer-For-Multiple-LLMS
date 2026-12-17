@@ -1,0 +1,12 @@
+# Benchmark Log — Mode: REAL
+# Timestamp: 2026-07-08T18:25:14.762100
+# Seeds: 3
+# Qualified Configurations: ['Config 1', 'Config 2', 'Config 3', 'Config 4', 'Config 5', 'Config 6', 'Config 7']
+
+[Config 1] success=1.000 ece=0.2921 latency=106.75s cost=$0.00055
+[Config 2] success=1.000 ece=0.2921 latency=106.71s cost=$0.00055
+[Config 3] success=1.000 ece=0.2985 latency=238.28s cost=$0.00105
+[Config 4] success=1.000 ece=0.2921 latency=112.16s cost=$0.00055
+[Config 5] success=1.000 ece=0.2879 latency=87.61s cost=$0.00060
+[Config 6] success=1.000 ece=0.2872 latency=569.57s cost=$0.00072
+[Config 7] success=1.000 ece=0.3099 latency=197.41s cost=$0.00109

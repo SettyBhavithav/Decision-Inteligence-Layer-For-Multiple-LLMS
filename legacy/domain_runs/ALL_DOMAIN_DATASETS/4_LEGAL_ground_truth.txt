@@ -1,0 +1,19 @@
+================================================================================
+DOMAINS GROUND TRUTH DATASET: LEGAL & COMPLIANCE (LegalBench / CUAD Contracts)
+================================================================================
+
+DOCUMENT 1: EU General Data Protection Regulation (GDPR) Article 32 & Liability Framework
+--------------------------------------------------------------------------------
+Security of Processing Requirements:
+Under GDPR Article 32, data controllers and processors must implement appropriate technical and organizational measures to ensure a level of security appropriate to risk. Mandatory safeguards include pseudonomization and encryption of personal data, mechanisms to ensure ongoing confidentiality, integrity, availability, and resilience of processing systems, and regular testing of security effectiveness.
+
+Breach Notification & Statutory Fines:
+Pursuant to GDPR Article 33, data controllers must notify the competent Supervisory Authority of a personal data breach without undue delay and no later than 72 hours after becoming aware of it. Under Article 83(5), non-compliance with core data protection principles or data subject rights is subject to administrative fines up to 20,000,000 EUR, or 4% of total global annual turnover of the preceding financial year, whichever is higher.
+
+DOCUMENT 2: Commercial Non-Disclosure & Intellectual Property Assignment Agreement
+--------------------------------------------------------------------------------
+Confidentiality Obligations & Term:
+Receiving Party agrees to retain all Proprietary Information in strict confidence for a mandatory period of five (5) years following termination of agreement. Exceptions apply to information that is publicly known prior to disclosure, independently developed without reference to disclosed information, or required to be disclosed by valid legal judicial order provided advance written notification of at least ten (10) business days is served.
+
+Indemnification & Limitation of Liability:
+Total aggregate liability of either party arising out of or related to this agreement shall not exceed the total fees paid by Licensee during the twelve (12) month period immediately preceding the event giving rise to liability. Neither party shall be liable for indirect, incidental, special, or consequential damages including loss of profits, even if advised of possibility thereof.

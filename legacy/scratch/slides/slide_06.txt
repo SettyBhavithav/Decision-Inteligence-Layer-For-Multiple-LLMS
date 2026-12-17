@@ -1,0 +1,23 @@
+Slide 6: Mathematical Formulation II — Calibration & MAP Attribution
+
+1. Operational Confidence Feature Construction (Pre-Calibration Input Metric)
+$$C_{\text{comp}} = 0.5 \cdot V_{\text{coverage}} + 0.3 \cdot Q_{\text{credibility}} - 0.2 \cdot h_{\text{risk}}^2$$
+
+- $V_{\text{coverage}} \in [0, 1]$: Ratio of verified atomic claims against retrieved premise context.
+- $Q_{\text{credibility}} \in [0, 1]$: Source attribution quality and grounding metric.
+- $h_{\text{risk}} \in [0, 1]$: Model hallucination risk indicator.
+- Purpose: Aggregates raw execution signals into a synthesized multi-feature confidence vector before entering the probabilistic calibration layer.
+
+2. Platt-Scaled Logistic Confidence Calibration Layer
+$$C_{\text{calibrated}} = P(\text{Correct} \mid \mathbf{x}) = \frac{1}{1 + \exp(-(\mathbf{w}^T \mathbf{x} + b))}$$
+
+- Feature Vector $\mathbf{x}$: Five distinct operational dimensions:
+  $$\mathbf{x} = \big[ c_{\text{raw}},\, \ell_{\text{syntax}},\, \tau_{\text{latency}},\, e_{\text{err}},\, T_{\text{agent}} \big]$$
+  (Raw self-confidence, syntax compliance score, response latency, historical error frequency, current agent trust score).
+- Empirical Impact: Transforms raw, overconfident agent probabilities into well-calibrated posterior probabilities, reducing Expected Calibration Error ($ECE$) from $0.3800$ to $0.0500$.
+
+3. Maximum A Posteriori (MAP) Failure Attribution
+When a multi-agent pipeline fails verification, DILS isolates the root-cause agent in the dependency chain via Bayesian attribution:
+$$\hat{k} = \arg\max_k P(A_k \mid \mathcal{E}_{1:T}) = \arg\max_k \frac{P(\mathcal{E}_{1:T} \mid A_k) \cdot P(A_k)}{\sum_j P(\mathcal{E}_{1:T} \mid A_j) \cdot P(A_j)}$$
+
+- Prevents falsely penalizing the Writer Agent when the failure originated from inaccurate factual retrieval by the Research Agent.

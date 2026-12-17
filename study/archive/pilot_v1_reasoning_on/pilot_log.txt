@@ -1,0 +1,7 @@
+48 (model, item) pairs x 11 calls = 528 API calls
+  10/48 done
+  20/48 done
+  30/48 done
+  40/48 done
+  48/48 done
+done. failed calls (scored as wrong): 1

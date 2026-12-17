@@ -1,0 +1,9 @@
+{
+  "planner": "meta/llama-3.2-11b-vision-instruct",
+  "research": "meta/llama-3.2-11b-vision-instruct",
+  "writing": "meta/llama-3.2-11b-vision-instruct",
+  "citation": "meta/llama-3.2-11b-vision-instruct",
+  "reviewer": "meta/llama-3.2-11b-vision-instruct",
+  "verification": "meta/llama-3.2-11b-vision-instruct",
+  "api_timeout": 20.0
+}

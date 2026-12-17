@@ -1,0 +1,22 @@
+================================================================================
+DOMAINS GROUND TRUTH DATASET: SOFTWARE ENGINEERING (SWE-bench / HumanEval Specs)
+================================================================================
+
+DOCUMENT 1: Distributed Microservices Rate-Limiting & Fault-Tolerance Specification
+--------------------------------------------------------------------------------
+System Architecture & Token Bucket Algorithm:
+The ingress gateway service implements a distributed Token Bucket rate limiter backed by a Redis Cluster (v7.2) running sliding window counter state synchronization. Standard rate limit is set to 10,000 requests per minute per tenant API key with a burst capacity of 1,500 requests per second.
+
+Circuit Breaker & Resilience Metrics:
+Service-to-service RPC calls utilize Resilience4j circuit breakers. The circuit trips to OPEN state when consecutive failure rate exceeds 50% across a rolling window of 100 requests, or when median latency exceeds 500ms. In OPEN state, fallback responses are served immediately with HTTP 503 status code for a mandatory sleep window of 15,000 milliseconds before transitioning to HALF-OPEN state.
+
+Database Sharding & Replication:
+Primary persistent database consists of PostgreSQL 15 partitioned into 64 logical shards via hash ring partitioning on `tenant_id`. Asynchronous read replication maintains a maximum lag threshold of 250 milliseconds across secondary read replicas.
+
+DOCUMENT 2: Event-Driven Kafka Microservice Architecture
+--------------------------------------------------------------------------------
+Event Streaming & Partitions:
+Order processing event pipeline uses Apache Kafka clusters with 16 partitions per topic and a replication factor of 3 across distinct availability zones. Message delivery guarantees strictly enforce At-Least-Once delivery using idempotent producer configurations (`enable.idempotence=true`, `acks=all`).
+
+Dead Letter Queue (DLQ) & Retry Policy:
+Failed event messages undergo 3 exponential backoff retry attempts (initial backoff 1,000ms, multiplier 2.0, max backoff 8,000ms). If unconsumed after 3 attempts, events are automatically routed to `order-events-dlq` topic for manual ops inspection.

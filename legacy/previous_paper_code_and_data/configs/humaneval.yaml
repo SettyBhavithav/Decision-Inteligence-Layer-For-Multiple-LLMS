@@ -1,0 +1,11 @@
+dataset: "HumanEval"
+official_source: "https://github.com/openai/human-eval"
+split: "test"
+sample_size: 20
+seed: 42
+eval_metric: "sandboxed_execution_pass1"
+prompt_template: |
+  Complete the following Python function according to the docstring specifications and type hints.
+  Provide ONLY valid, clean Python code that can be directly executed against automated unit tests.
+
+  {prompt}

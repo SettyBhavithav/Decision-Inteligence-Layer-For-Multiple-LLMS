@@ -1,0 +1,13 @@
+Slide 1: Title Slide & Project Overview
+
+Project Title: Dynamic Information Layering and Confidence-Calibrated Trust Routing in Heterogeneous Multi-LLM Agent Architectures (DILS)
+
+Review Stage: Review Stage 3 — Implementation Phase (Weightage: 27 Marks)
+
+Domain: Distributed Multi-Agent Systems, Trust Calibration, AI Safety & Verification Middleware
+
+Publication Goal: Peer-Reviewed Conference / Journal Publication
+
+Implementation Status: 100% Full Implementation Completed; 100% Real API Execution Data (CURRENT_EXECUTION_MODE = 'real'); 0.0% Mock Contamination; Cryptographically Frozen.
+
+Speaker Script (What to say): "Good morning respected evaluators. Today, I am presenting Review Stage 3 for our project, DILS—a dynamic information layering and confidence-calibrated middleware designed to resolve cascading hallucinations and uncalibrated failures in multi-LLM systems. We have completely implemented our proposed architecture end-to-end, executed our experiments using live API calls without synthetic fallbacks, validated all mathematical invariants, and completed our methodology, experimental evaluation, and manuscript chapters."

@@ -1,0 +1,112 @@
+{
+ "n": 2196,
+ "n_boot": 2000,
+ "table10": {
+  "CoT answer, calibrated 5-sample confidence": {
+   "at25": 96.9,
+   "at50": 94.7,
+   "at75": 92.4,
+   "at100": 83.8,
+   "aurc": 0.0601
+  },
+  "CoT answer, calibrated 3-sample confidence": {
+   "at25": 96.7,
+   "at50": 94.8,
+   "at75": 92.2,
+   "at100": 83.8,
+   "aurc": 0.0631
+  },
+  "SC-5 answer, vote share": {
+   "at25": 89.9,
+   "at50": 89.9,
+   "at75": 89.9,
+   "at100": 84.1,
+   "aurc": 0.107
+  },
+  "DILS answer, calibrated 5-sample confidence": {
+   "at25": 96.6,
+   "at50": 94.5,
+   "at75": 92.3,
+   "at100": 84.0,
+   "aurc": 0.0618
+  }
+ },
+ "aurc_calibrated": 0.0601,
+ "aurc_votes": 0.107,
+ "aurc_reduction": 0.0469,
+ "aurc_reduction_relative_pct": 43.8,
+ "aurc_reduction_ci": [
+  0.0355,
+  0.059
+ ],
+ "boot_share_no_reduction": 0.0,
+ "acc50_calibrated": 94.7,
+ "acc50_votes": 89.9,
+ "acc50_gain_pp": 4.8,
+ "acc50_gain_ci_pp": [
+  3.3,
+  6.3
+ ],
+ "per_model": {
+  "minimax-m3.1-flash": {
+   "aurc_calibrated": 0.0833,
+   "aurc_votes": 0.1405,
+   "aurc_reduction_ci": [
+    0.0317,
+    0.0824
+   ],
+   "acc50_calibrated": 91.9,
+   "acc50_votes": 86.5,
+   "acc50_gain_pp": 5.3,
+   "acc50_gain_ci_pp": [
+    1.9,
+    8.7
+   ]
+  },
+  "nemotron-3-ultra": {
+   "aurc_calibrated": 0.0488,
+   "aurc_votes": 0.0813,
+   "aurc_reduction_ci": [
+    0.0137,
+    0.051
+   ],
+   "acc50_calibrated": 94.9,
+   "acc50_votes": 92.2,
+   "acc50_gain_pp": 2.7,
+   "acc50_gain_ci_pp": [
+    0.2,
+    5.1
+   ]
+  },
+  "nemotron-3.5-lightning-30b": {
+   "aurc_calibrated": 0.0711,
+   "aurc_votes": 0.1124,
+   "aurc_reduction_ci": [
+    0.019,
+    0.0641
+   ],
+   "acc50_calibrated": 95.0,
+   "acc50_votes": 90.1,
+   "acc50_gain_pp": 4.9,
+   "acc50_gain_ci_pp": [
+    2.3,
+    7.7
+   ]
+  },
+  "step-5-preview": {
+   "aurc_calibrated": 0.0454,
+   "aurc_votes": 0.0961,
+   "aurc_reduction_ci": [
+    0.0224,
+    0.076
+   ],
+   "acc50_calibrated": 96.3,
+   "acc50_votes": 90.9,
+   "acc50_gain_pp": 5.4,
+   "acc50_gain_ci_pp": [
+    2.4,
+    8.4
+   ]
+  }
+ }
+}

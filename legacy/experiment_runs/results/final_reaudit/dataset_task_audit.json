@@ -1,0 +1,43 @@
+{
+  "primary_domain_benchmark": {
+    "source": "evaluation/benchmark_dataset.json",
+    "domains": [
+      "finance",
+      "medicine",
+      "legal",
+      "software"
+    ],
+    "task_count": 20,
+    "runs_per_task": 4,
+    "total_executions": 80,
+    "gold_leakage_risk": "ZERO - models prompted with query only, gold facts evaluated post-hoc"
+  },
+  "gsm8k": {
+    "source": "Datasets of previouspaper/raw_data/gsm8k/test.jsonl",
+    "task_count": 20,
+    "split": "test",
+    "seed": 42,
+    "paired_identity": "EXACT - baseline and DILS ran on identical task_ids 0 to 19"
+  },
+  "hotpotqa": {
+    "source": "Datasets of previouspaper/raw_data/hotpotqa/hotpot_dev_distractor_v1.json",
+    "task_count": 20,
+    "split": "dev",
+    "seed": 42,
+    "paired_identity": "EXACT - baseline and DILS ran on identical task_ids 0 to 19"
+  },
+  "humaneval": {
+    "source": "Datasets of previouspaper/raw_data/humaneval/HumanEval.jsonl.gz",
+    "task_count": 20,
+    "split": "test",
+    "seed": 42,
+    "paired_identity": "EXACT - baseline and DILS ran on identical task_ids 0 to 19"
+  },
+  "mmlu": {
+    "source": "Datasets of previouspaper/raw_data/mmlu/data/test",
+    "task_count": 20,
+    "split": "test",
+    "seed": 42,
+    "paired_identity": "EXACT - baseline and DILS ran on identical task_ids 0 to 19"
+  }
+}

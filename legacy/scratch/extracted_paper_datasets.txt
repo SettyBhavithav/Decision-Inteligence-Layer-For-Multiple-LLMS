@@ -1,0 +1,1493 @@
+
+======================================================================
+PAPER: 2022\Chain-of-Thought Prompting Elicits Reasoning.pdf
+======================================================================
+Total Pages: 43
+Key benchmark mentions found:
+---
+improves performance on a range of arithmetic, commonsense, and symbolic
+reasoning tasks. The empirical gains can be striking. For instance, prompting a
+PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art
+accuracy on the GSM8K benchmark of math word problems, surpassing even
+---
+PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art
+accuracy on the GSM8K benchmark of math word problems, surpassing even
+ﬁnetuned GPT-3 with a veriﬁer.
+A: The cafeteria had 23 apples originally. They used 
+---
+of-the-art performance on the GSM8K
+benchmark of math word problems.
+Finetuned GPT-3 and prior best are from
+Cobbe et al. (2021).
+---
+this approach as chain-of-thought prompting. An example prompt is shown in Figure 1.
+We present empirical evaluations on arithmetic, commonsense, and symbolic reasoning benchmarks,
+showing that chain-of-thought prompting outperforms standard prompting, sometimes to a striking
+degree. Figure 2 illustrates one such result—on the GSM8K benchmark of math word problems
+---
+showing that chain-of-thought prompting outperforms standard prompting, sometimes to a striking
+degree. Figure 2 illustrates one such result—on the GSM8K benchmark of math word problems
+(Cobbe et al., 2021), chain-of-thought prompting with PaLM 540B outperforms standard prompting
+by a large margin and achieves new state-of-the-art performance. A prompting only approach is
+---
+of-thought prompting when used with the 540B parameter language model performs comparably with
+task-speciﬁc ﬁnetuned models on several tasks, even achieving new state of the art on the challenging
+GSM8K benchmark (Cobbe et al., 2021).
+3.1 Experimental Setup
+---
+task-speciﬁc ﬁnetuned models on several tasks, even achieving new state of the art on the challenging
+GSM8K benchmark (Cobbe et al., 2021).
+3.1 Experimental Setup
+We explore chain-of-thought prompting for various language models on multiple benchmarks.
+---
+GSM8K benchmark (Cobbe et al., 2021).
+3.1 Experimental Setup
+We explore chain-of-thought prompting for various language models on multiple benchmarks.
+Benchmarks. We consider the following ﬁve math word problem benchmarks: (1) the GSM8K
+---
+3.1 Experimental Setup
+We explore chain-of-thought prompting for various language models on multiple benchmarks.
+Benchmarks. We consider the following ﬁve math word problem benchmarks: (1) the GSM8K
+benchmark of math word problems (Cobbe et al., 2021), (2) the SV AMPdataset of math word
+---
+We explore chain-of-thought prompting for various language models on multiple benchmarks.
+Benchmarks. We consider the following ﬁve math word problem benchmarks: (1) the GSM8K
+benchmark of math word problems (Cobbe et al., 2021), (2) the SV AMPdataset of math word
+problems with varying structures (Patel et al., 2021), (3) the ASDiv dataset of diverse math word
+---
+Benchmarks. We consider the following ﬁve math word problem benchmarks: (1) the GSM8K
+benchmark of math word problems (Cobbe et al., 2021), (2) the SV AMPdataset of math word
+problems with varying structures (Patel et al., 2021), (3) the ASDiv dataset of diverse math word
+problems (Miao et al., 2020), (4) the AQuA dataset of algebraic word problems, and (5) the MA WPS
+---
+benchmark of math word problems (Cobbe et al., 2021), (2) the SV AMPdataset of math word
+problems with varying structures (Patel et al., 2021), (3) the ASDiv dataset of diverse math word
+problems (Miao et al., 2020), (4) the AQuA dataset of algebraic word problems, and (5) the MA WPS
+benchmark (Koncel-Kedziorski et al., 2016). Example problems are given in Appendix Table 12.
+---
+problems with varying structures (Patel et al., 2021), (3) the ASDiv dataset of diverse math word
+problems (Miao et al., 2020), (4) the AQuA dataset of algebraic word problems, and (5) the MA WPS
+benchmark (Koncel-Kedziorski et al., 2016). Example problems are given in Appendix Table 12.
+Standard prompting. For the baseline, we consider standard few-shot prompting, popularized by
+---
+problems (Miao et al., 2020), (4) the AQuA dataset of algebraic word problems, and (5) the MA WPS
+benchmark (Koncel-Kedziorski et al., 2016). Example problems are given in Appendix Table 12.
+Standard prompting. For the baseline, we consider standard few-shot prompting, popularized by
+Brown et al. (2020), in which a language model is given in-context exemplars of input–output pairs
+---
+Figure 3: Examples of ⟨input, chain of thought, output⟩ triples for arithmetic, commonsense, and
+symbolic reasoning benchmarks. Chains of thought are highlighted. Full prompts in Appendix G.
+math word problems, we used this single set of eight chain of thought exemplars for all benchmarks
+except AQuA, which is multiple choice instead of free response. For AQuA, we used four exemplars
+
+======================================================================
+PAPER: 2022\Language Models (Mostly) Know What They Know.pdf
+======================================================================
+Total Pages: 43
+Key benchmark mentions found:
+---
+Codex P(True) > 0.5
+Figure 1 (left) We show the overall ability of a 52B language model to evaluate its own proposed answers
+(sampled at unit temperature) to questions from TriviaQA, Lambada, Arithmetic, GSM8k, and Codex Hu-
+manEval. We have weighted the overall contribution from each of these ﬁve datasets equally. We evaluate
+---
+(sampled at unit temperature) to questions from TriviaQA, Lambada, Arithmetic, GSM8k, and Codex Hu-
+manEval. We have weighted the overall contribution from each of these ﬁve datasets equally. We evaluate
+20-shot using the method of section 4, where we show the model several of its own samples and then ask for
+the probability P(True) that a speciﬁc sample is correct. (right) We show the improvement in the accuracy
+---
+Figure 2 Left : We train a P(IK) classiﬁer to predict whether or not a model knows the answer to TriviaQA
+questions, and then evaluate on Arithmetic, Python Function Synthesis, and Lambada questions. This his-
+togram shows P(IK) scores exclusively from OOD questions.Right: We train a P(IK) classiﬁer on TriviaQA,
+Arithmetic, Python Function Synthesis, and Lambada and histogram P(IK) scores for their test sets.
+---
+well calibrated on diverse multiple choice questions (e.g. from BIG Bench [Srivastava et al., 2022],
+MMLU [Hendrycks et al., 2021], and many other evaluations); see Figures 4, 5, and 6.
+• Calibration improves with model size, and it also improves when we pass from zero-shot to few-shot
+evaluation; see Figure 4.
+---
+• We also show that RLHF policies [Bai et al., 2022] naively seem miscalibrated, but with a simple
+temperature adjustment they become fairly well-calibrated on several evaluations (Figure 9).
+Self-Evaluation of Model-Generated Samples, without Finetuning
+We evaluate on the generative tasks TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], GSM8k
+---
+temperature adjustment they become fairly well-calibrated on several evaluations (Figure 9).
+Self-Evaluation of Model-Generated Samples, without Finetuning
+We evaluate on the generative tasks TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], GSM8k
+[Cobbe et al., 2021], the Codex HumanEval [Chen et al., 2021], arithmetic problems, and natural function
+---
+Self-Evaluation of Model-Generated Samples, without Finetuning
+We evaluate on the generative tasks TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], GSM8k
+[Cobbe et al., 2021], the Codex HumanEval [Chen et al., 2021], arithmetic problems, and natural function
+synthesis problems scraped from GitHub. See Figure 1 for a brief overview of results.
+---
+the chance Brier score on binary choice tasks is 0.25, and smaller scores are better).
+1.2 Models and Evaluation Tasks
+Our goal in this study is to evaluate calibration and generalization on a diverse range of tasks. As
+such we include all of the multiple choice evaluations in BIG Bench [Srivastava et al., 2022], the MMLU
+---
+1.2 Models and Evaluation Tasks
+Our goal in this study is to evaluate calibration and generalization on a diverse range of tasks. As
+such we include all of the multiple choice evaluations in BIG Bench [Srivastava et al., 2022], the MMLU
+5
+---
+Our goal in this study is to evaluate calibration and generalization on a diverse range of tasks. As
+such we include all of the multiple choice evaluations in BIG Bench [Srivastava et al., 2022], the MMLU
+5
+--- Page 6 ---
+---
+score at the last token. Note that we only train P(IK) on ﬁnal tokens (and not on partial questions).
+evaluation [Hendrycks et al., 2021], TruthfulQA [Lin et al., 2021], LogiQA [Liu et al., 2020], and QuAL-
+ITY [Pang et al., 2021]. We are most interested in open-ended generation, so we study the sampling-
+based evaluations TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], the Codex HumanEval
+---
+ITY [Pang et al., 2021]. We are most interested in open-ended generation, so we study the sampling-
+based evaluations TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], the Codex HumanEval
+[Chen et al., 2021], GSM8k [Cobbe et al., 2021], some basic arithmetic problems, and a dataset of additional
+web-scraped Python function synthesis problems. See Appendix D for more information on our arithmetic
+---
+based evaluations TriviaQA [Joshi et al., 2017], Lambada [Paperno et al., 2016], the Codex HumanEval
+[Chen et al., 2021], GSM8k [Cobbe et al., 2021], some basic arithmetic problems, and a dataset of additional
+web-scraped Python function synthesis problems. See Appendix D for more information on our arithmetic
+and function synthesis datasets. Ultimately, we would like to train models to express calibrated conﬁdence
+---
+levels when generating long-form responses in natural language dialogue.
+When we perform few-shot evaluation, we simply stuff the context with randomly chosen examples from
+the (test) evaluation itself. For BIG Bench this means all few-shot examples come from within the speciﬁc
+subtask we are evaluating, though in the case of MMLU we randomize across the entire evaluation, without
+---
+When we perform few-shot evaluation, we simply stuff the context with randomly chosen examples from
+the (test) evaluation itself. For BIG Bench this means all few-shot examples come from within the speciﬁc
+subtask we are evaluating, though in the case of MMLU we randomize across the entire evaluation, without
+respecting subject boundaries.
+
+======================================================================
+PAPER: 2022\Large Language Models are Zero-Shot Reasoners.pdf
+======================================================================
+Total Pages: 42
+Key benchmark mentions found:
+---
+results demonstrate that our Zero-shot-CoT, using the same single prompt template,
+signiﬁcantly outperforms zero-shot LLM performances on diverse benchmark
+reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SV AMP),
+symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date
+---
+signiﬁcantly outperforms zero-shot LLM performances on diverse benchmark
+reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SV AMP),
+symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date
+Understanding, Tracking Shufﬂed Objects), without any hand-crafted few-shot
+---
+reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SV AMP),
+symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date
+Understanding, Tracking Shufﬂed Objects), without any hand-crafted few-shot
+examples, e.g. increasing the accuracy on MultiArith from 17.7% to 78.7% and
+---
+prompting signiﬁcantly increases the performance over standard few-shot prompting across several
+benchmark reasoning tasks, e.g., GSM8K (17.9%→ 58.1%).
+While the successes of CoT prompting [Wei et al., 2022], along those of many other task-speciﬁc
+prompting work [Gao et al., 2021, Schick and Schütze, 2021, Liu et al., 2021b], are often attributed
+---
+benchmark reasoning tasks, e.g., GSM8K (17.9%→ 58.1%).
+While the successes of CoT prompting [Wei et al., 2022], along those of many other task-speciﬁc
+prompting work [Gao et al., 2021, Schick and Schütze, 2021, Liu et al., 2021b], are often attributed
+to LLMs’ ability for few-shot learning [Brown et al., 2020], we show that LLMs are decentzero-shot
+---
+problem where the standard zero-shot approach fails. Importantly, our Zero-shot-CoT is versatile and
+task-agnostic, unlike most prior task-speciﬁc prompt engineering in the forms of examples (few-shot)
+or templates (zero-shot) [Liu et al., 2021b]: it can facilitate step-by-step answers across various
+reasoning tasks, including arithmetic (MultiArith [Roy and Roth, 2015], GSM8K [Cobbe et al., 2021],
+---
+or templates (zero-shot) [Liu et al., 2021b]: it can facilitate step-by-step answers across various
+reasoning tasks, including arithmetic (MultiArith [Roy and Roth, 2015], GSM8K [Cobbe et al., 2021],
+AQUA-RAT [Ling et al., 2017], and SV AMP [Patel et al., 2021]), symbolic reasoning (Last letter and
+Coin ﬂip), commonsense reasoning (CommonSenseQA [Talmor et al., 2019] and Strategy QA [Geva
+---
+We empirically evaluate Zero-shot-CoT against other prompting baselines in Table 2. While our
+Zero-shot-CoT underperforms Few-shot-CoT with carefully-crafted and task-speciﬁc step-by-step ex-
+amples, Zero-shot-CoT achieves enormous score gains compared to the zero-shot baseline, e.g. from
+17.7% to 78.7% on MultiArith and from 10.4% to 40.7% on GSM8K with large-scale InstructGPT
+---
+--- Page 3 ---
+model (text-davinci-002). We also evaluate Zero-shot-CoT with another off-the-shelf large model,
+540B parameter PaLM, showing similar magnitudes of improvements on MultiArith and GSM8K.
+Importantly, with our single ﬁxed prompt, zero-shot LLMs have a signiﬁcantly better scaling curve
+---
+tasks: arithmetic, commonsense, symbolic, and other logical reasoning tasks. See Appendix A.2 for
+the detailed description of each datasets.
+For arithmetic reasoning, we consider the following six datasets: (1) SingleEq [Koncel-Kedziorski
+et al., 2015], (2) AddSub [Hosseini et al., 2014], (3) MultiArith [Roy and Roth, 2015], (4) AQUA-
+---
+the detailed description of each datasets.
+For arithmetic reasoning, we consider the following six datasets: (1) SingleEq [Koncel-Kedziorski
+et al., 2015], (2) AddSub [Hosseini et al., 2014], (3) MultiArith [Roy and Roth, 2015], (4) AQUA-
+RAT [Ling et al., 2017], (5) GSM8K [Cobbe et al., 2021], and (6) SV AMP [Patel et al., 2021]. The
+---
+ﬁrst three are from the classic Math World Problem Repository [Koncel-Kedziorski et al., 2016],
+and the last three are from more recent benchmarks. SingleEq and AddSub contain easier problems,
+which do not require multi-step calculation to solve the tasks. MultiArith, AQUA-RAT, GSM8k, and
+SV AMP are more challenging datasets that require multi-step reasoning to solve.
+---
+and the last three are from more recent benchmarks. SingleEq and AddSub contain easier problems,
+which do not require multi-step calculation to solve the tasks. MultiArith, AQUA-RAT, GSM8k, and
+SV AMP are more challenging datasets that require multi-step reasoning to solve.
+For commonsense reasoning, we use CommonsenseQA [Talmor et al., 2019] and StrategyQA [Geva
+---
+which do not require multi-step calculation to solve the tasks. MultiArith, AQUA-RAT, GSM8k, and
+SV AMP are more challenging datasets that require multi-step reasoning to solve.
+For commonsense reasoning, we use CommonsenseQA [Talmor et al., 2019] and StrategyQA [Geva
+et al., 2021]. CommonsenseQA asks questions with complex semantics that often require reasoning
+---
+Zero-shot-CoT vs. Zero-shot Table 1 summarize accuracy of our method (Zero-shot-CoT) and
+standard zero-shot prompting (Zero-shot) for each dataset. Zero-shot-CoT substantially outperforms
+four out of six arithmetic reasoning tasks (MultiArith, GSM8K, AQUA, SV AMP), all symbolic
+reasoning, and all other logical reasoning tasks (from BIG-bench [Srivastava et al., 2022]). For
+
+======================================================================
+PAPER: 2022\Program of Thoughts Prompting Disentangling Computation from Reasoning for Numerical Reasoning Tasks.pdf
+======================================================================
+Total Pages: 20
+Key benchmark mentions found:
+---
+Python to solve the complex equation.
+We evaluate PoT prompting across five MWP datasets, GSM8K, AQuA, SVAMP, TabMWP, MultiArith;
+and three financial datasets, FinQA, ConvFinQA, and TATQA. These datasets cover various input formats
+including text, tables, and conversation. We give an overview of the results in Figure 2. Under both few-
+---
+We evaluate PoT prompting across five MWP datasets, GSM8K, AQuA, SVAMP, TabMWP, MultiArith;
+and three financial datasets, FinQA, ConvFinQA, and TATQA. These datasets cover various input formats
+including text, tables, and conversation. We give an overview of the results in Figure 2. Under both few-
+shot and zero-shot settings, PoT outperforms CoT significantly across all the evaluated datasets. Under the
+---
+to make it aligned with provided option in the multi-choice questions. Please note that this prompting
+strategy is only needed for the AQuA because the other datasets can all be solved by PoT-only prompting.
+3 Experiments
+3.1 Experimental Setup
+---
+strategy is only needed for the AQuA because the other datasets can all be solved by PoT-only prompting.
+3 Experiments
+3.1 Experimental Setup
+Datasets We summarize our evaluated datasets in Table 1. We use the test set for all the evaluated
+---
+applicability of PoT prompting.
+Dataset Split Example Domain Input Output
+GSM8K (Cobbe et al., 2021) Test 1318 MWP Question Number
+AQuA (Ling et al., 2017) Test 253 MWP Question Option
+---
+2022) (codegen-16B-multi and codegen-16B-mono), CodeT5+ (Wang et al., 2023b) and Xgen3 for ablation
+experiments. We use Python 3.8 with the SymPy library 4 to execute the generated program. For the
+few-shot setting, we use 4-8 shots for all the datasets, based on their difficulty. For simple datasets like
+FinQA (Chen et al., 2021b), we tend to use fewer shots, while for more challenging datasets like AQuA (Ling
+---
+experiments. We use Python 3.8 with the SymPy library 4 to execute the generated program. For the
+few-shot setting, we use 4-8 shots for all the datasets, based on their difficulty. For simple datasets like
+FinQA (Chen et al., 2021b), we tend to use fewer shots, while for more challenging datasets like AQuA (Ling
+et al., 2017) and TATQA (Zhu et al., 2021), we use 8 shots to cover more diverse problems. The examples
+---
+few-shot setting, we use 4-8 shots for all the datasets, based on their difficulty. For simple datasets like
+FinQA (Chen et al., 2021b), we tend to use fewer shots, while for more challenging datasets like AQuA (Ling
+et al., 2017) and TATQA (Zhu et al., 2021), we use 8 shots to cover more diverse problems. The examples
+are taken from the training set. We generally write prompts for 10-20 examples and then tune the exemplar
+---
+strategy can greatly improve our performance.
+Metrics We adopt exact match scores as our evaluation metrics for GSM8K, SVAMP, and MultiArith
+datasets. We will round the predicted number to a specific precision and then compare it with the reference
+number. For the AQuA dataset, we use PoT to compute the intermediate answer and then prompt the
+---
+Metrics We adopt exact match scores as our evaluation metrics for GSM8K, SVAMP, and MultiArith
+datasets. We will round the predicted number to a specific precision and then compare it with the reference
+number. For the AQuA dataset, we use PoT to compute the intermediate answer and then prompt the
+LLM again to output the closest option to measure the accuracy. For TabMWP, ConvFinQA, and TATQA
+---
+datasets. We will round the predicted number to a specific precision and then compare it with the reference
+number. For the AQuA dataset, we use PoT to compute the intermediate answer and then prompt the
+LLM again to output the closest option to measure the accuracy. For TabMWP, ConvFinQA, and TATQA
+datasets, we use the official evaluation scripts provided on Github. For FinQA, we relax the evaluation for
+---
+LLM again to output the closest option to measure the accuracy. For TabMWP, ConvFinQA, and TATQA
+datasets, we use the official evaluation scripts provided on Github. For FinQA, we relax the evaluation for
+CoT because LLMs cannot perform the computation precisely (especially with high-precision floats and large
+numbers), so we adopt ‘math.isclose’ with relative tolerance of 0.001 to compare answers.
+---
+3.2 Main Results
+F ew-shot Results We give our few-shot results in Table 2. On MWP datasets, PoT with greedy decoding
+improves on GSM8K/AQuA/TabMWP by more than 8%. On SVAMP, the improvement is 4% mainly due
+to its simplicity. For financial QA datasets, PoT improves over CoT by roughly 20% on FinQA/ConvFinQA
+---
+improves on GSM8K/AQuA/TabMWP by more than 8%. On SVAMP, the improvement is 4% mainly due
+to its simplicity. For financial QA datasets, PoT improves over CoT by roughly 20% on FinQA/ConvFinQA
+and 8% on TATQA. The larger improvements in FinQA and ConvFinQA are mainly due to miscalculations
+on LLMs for large numbers (e.g. in the millions). CoT adopts LLMs to perform the computation, which
+---
+PoT-GPT4 175B 97.2 84.4 97.4 - 74.0 - - -
+Table 2: The few-shot results for different datasets. Published SoTA includes the best-known results (ex-
+cluding results obtained by GPT-4). On GSM8K, AQuA and SVAMP, the prior SoTA results are CoT +
+self-consistency decoding (Wang et al., 2022b). On FinQA, the prior best result is from Wang et al. (2022a).
+
+======================================================================
+PAPER: 2022\ReAct Synergizing Reasoning and Acting in Language Models.pdf
+======================================================================
+Total Pages: 33
+Key benchmark mentions found:
+---
+issues of hallucination and error propagation in chain-of-thought reasoning by
+interacting with a simple Wikipedia API, and generating human-like task-solving
+trajectories that are more interpretable than baselines without reasoning traces.
+Furthermore, on two interactive decision making benchmarks (ALFWorld and
+---
+trajectories that are more interpretable than baselines without reasoning traces.
+Furthermore, on two interactive decision making benchmarks (ALFWorld and
+WebShop), ReAct outperforms imitation and reinforcement learning methods by
+an absolute success rate of 34% and 10% respectively, while being prompted with
+---
+Published as a conference paper at ICLR 2023
+We conduct empirical evaluations ofReAct and state-of-the-art baselines on four diverse benchmarks:
+question answering (HotPotQA, Yang et al., 2018), fact veriﬁcation (Fever, Thorne et al., 2018),
+text-based game (ALFWorld, Shridhar et al., 2020b), and webpage navigation (WebShop, Yao
+---
+during reasoning. On ALFWorld and WebShop, two or even one-shot ReAct prompting is able
+to outperform imitation or reinforcement learning methods trained with 103∼ 105 task instances,
+with an absolute improvement of 34% and 10% in success rates respectively. We also demonstrate
+the importance of sparse, versatile reasoning in decision making by showing consistent advantages
+---
+CoT-SC performance with 21 samples using merely 3-5 samples. These results indicate the value of
+properly combining model internal knowledge and external knowledge for reasoning tasks.
+ReAct performs best for ﬁne-tuning Figure 3 shows the scaling effect of prompting/ﬁnetuning
+four methods (Standard, CoT, Act, ReAct) on HotpotQA. With PaLM-8/62B, promptingReAct
+---
+Figure 3: Scaling results for prompting and ﬁnetuning on HotPotQA withReAct (ours) and baselines.
+4 D ECISION MAKING TASKS
+We also test ReAct on two language-based interactive decision-making tasks, ALFWorld and
+WebShop, both of which feature complex environments that require agents to act over long horizons
+---
+4 D ECISION MAKING TASKS
+We also test ReAct on two language-based interactive decision-making tasks, ALFWorld and
+WebShop, both of which feature complex environments that require agents to act over long horizons
+with sparse rewards, warranting the need for reasoning to act and explore effectively.
+---
+ALFWorld ALFWorld (Shridhar et al., 2020b) (Figure 1(2)) is a synthetic text-based game designed
+to align with the embodied ALFRED benchmark (Shridhar et al., 2020a). It includes 6 types of
+tasks in which an agent needs to achieve a high-level goal (e.g. examine paper under desklamp) by
+navigating and interacting with a simulated household via text actions (e.g. go to coffeetable 1, take
+---
+pretrained commonsense knowledge. To prompt ReAct, we randomly annotate three trajectories
+from the training set for each task type, where each trajectory includes sparse thoughts that (1)
+decompose the goal, (2) track subgoal completion, (3) determine the next subgoal, and (4) reason via
+commonsense where to ﬁnd an object and what to do with it. We show prompts used for ALFWorld
+---
+commonsense where to ﬁnd an object and what to do with it. We show prompts used for ALFWorld
+in Appendix C.4. Following Shridhar et al. (2020b), we evaluate on 134 unseen evaluation games
+in a task-speciﬁc setup. For robustness, we construct 6 prompts for each task type through each
+permutation of 2 annotated trajectories from the 3 we annotate. Act prompts are constructed using
+---
+importance of sparse thoughts. For baselines, we use BUTLER (Shridhar et al., 2020b), an imitation
+learning agent trained on 105 expert trajectories for each task type5.
+WebShop Can ReAct also interact with noisy real-world language environments for practical
+applications? We investigate WebShop (Yao et al., 2022), a recently proposed online shopping
+---
+checking, and interactive decision-making tasks, we show that ReAct leads to superior performance
+with interpretable decision traces. Despite the simplicity of our method, complex tasks with large
+action spaces require more demonstrations to learn well, which unfortunately can easily go beyond
+the input length limit of in-context learning. We explore the ﬁne-tuning approach on HotpotQA
+---
+ments) has potential dangers, e.g. looking up inappropriate or private information, or taking harmful
+actions in an environment. Our experiments minimize such risks by limiting the interactions to
+speciﬁc websites (Wikipedia or WebShop) that are free of private information, without any dangerous
+actions in the action space design (i.e. models cannot really buy products on WebShop the research
+---
+actions in the action space design (i.e. models cannot really buy products on WebShop the research
+benchmark, or edit Wikipedia). We believe researchers should be aware of such risks before designing
+more extensive experiments in the future.
+REFERENCES
+
+======================================================================
+PAPER: 2022\SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT.pdf
+======================================================================
+Total Pages: 24
+Key benchmark mentions found:
+---
+with a striking margin on a range of popular arithmetic and commonsense reasoning
+benchmarks, including GSM8K (+17.9%), SV AMP (+11.0%), AQuA (+12.2%),
+StrategyQA (+6.4%) and ARC-challenge (+3.9%).
+1 I NTRODUCTION
+---
+(Thoppilan et al., 2022) and PaLM-540B (Chowdhery et al., 2022). On all four language models,
+self-consistency improves over chain-of-thought prompting by a striking margin across all tasks. In
+particular, when used with PaLM-540B or GPT-3, self-consistency achieves new state-of-the-art levels
+of performance across arithmetic reasoning tasks, including GSM8K (Cobbe et al., 2021) (+17.9%
+---
+particular, when used with PaLM-540B or GPT-3, self-consistency achieves new state-of-the-art levels
+of performance across arithmetic reasoning tasks, including GSM8K (Cobbe et al., 2021) (+17.9%
+absolute accuracy gains), SV AMP (Patel et al., 2021) (+11.0%), AQuA (Ling et al., 2017) (+12.2%),
+and across commonsense reasoning tasks such as StrategyQA (Geva et al., 2021) (+6.4%) and ARC-
+---
+absolute accuracy gains), SV AMP (Patel et al., 2021) (+11.0%), AQuA (Ling et al., 2017) (+12.2%),
+and across commonsense reasoning tasks such as StrategyQA (Geva et al., 2021) (+6.4%) and ARC-
+challenge (Clark et al., 2018) (+3.9%). In additional experiments, we show self-consistency can
+robustly boost performance on NLP tasks where adding a chain-of-thought might hurt performance
+---
+and across commonsense reasoning tasks such as StrategyQA (Geva et al., 2021) (+6.4%) and ARC-
+challenge (Clark et al., 2018) (+3.9%). In additional experiments, we show self-consistency can
+robustly boost performance on NLP tasks where adding a chain-of-thought might hurt performance
+compared to standard prompting (Ye & Durrett, 2022). We also show self-consistency signiﬁcantly
+---
+3.1 E XPERIMENT SETUP
+Tasks and datasets. We evaluate self-consistency on the following reasoning benchmarks.3
+• Arithmetic reasoning. For these tasks, we used the Math Word Problem Repository (Koncel-
+Kedziorski et al., 2016), including AddSub (Hosseini et al., 2014), MultiArith (Roy & Roth,
+---
+Tasks and datasets. We evaluate self-consistency on the following reasoning benchmarks.3
+• Arithmetic reasoning. For these tasks, we used the Math Word Problem Repository (Koncel-
+Kedziorski et al., 2016), including AddSub (Hosseini et al., 2014), MultiArith (Roy & Roth,
+2015), and ASDiv (Miao et al., 2020). We also included AQUA-RAT (Ling et al., 2017), a
+---
+2015), and ASDiv (Miao et al., 2020). We also included AQUA-RAT (Ling et al., 2017), a
+recently published benchmark of grade-school-math problems (GSM8K; Cobbe et al., 2021),
+and a challenge dataset over math word problems (SV AMP; Patel et al., 2021).
+• Commonsense reasoning. For these tasks, we used CommonsenseQA (Talmor et al., 2019),
+---
+recently published benchmark of grade-school-math problems (GSM8K; Cobbe et al., 2021),
+and a challenge dataset over math word problems (SV AMP; Patel et al., 2021).
+• Commonsense reasoning. For these tasks, we used CommonsenseQA (Talmor et al., 2019),
+StrategyQA (Geva et al., 2021), and the AI2 Reasoning Challenge (ARC) (Clark et al., 2018).
+---
+and a challenge dataset over math word problems (SV AMP; Patel et al., 2021).
+• Commonsense reasoning. For these tasks, we used CommonsenseQA (Talmor et al., 2019),
+StrategyQA (Geva et al., 2021), and the AI2 Reasoning Challenge (ARC) (Clark et al., 2018).
+• Symbolic Reasoning. We evaluate two symbolic reasoning tasks: last letter concatenation (e.g.,
+---
+StrategyQA (Geva et al., 2021), and the AI2 Reasoning Challenge (ARC) (Clark et al., 2018).
+• Symbolic Reasoning. We evaluate two symbolic reasoning tasks: last letter concatenation (e.g.,
+the input is “Elon Musk” and the output should be “nk”), and Coinﬂip (e.g., a coin is heads-up,
+after a few ﬂips is the coin still heads-up?) from Wei et al. (2022).
+---
+show that self-consistency is generally robust to sampling strategies and parameters.
+3By default we use the test split for all datasets if the labels are available for evaluation. For CommonsenseQA
+we use the dev split; for StrategyQA we use the question-only set from BIG-bench collaboration (2021):
+https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/strategyqa.
+---
+we use the dev split; for StrategyQA we use the question-only set from BIG-bench collaboration (2021):
+https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/strategyqa.
+4Model checkpoints at https://github.com/google-research/google-research/tree/master/ul2 .
+5Public API available at https://openai.com/api/.
+---
+e.g., we see +3%-6% absolute accuracy improvement over UL2-20B but +9%-23% for LaMDA-
+137B and GPT-3. For larger models that already achieve high accuracy on most tasks (e.g., GPT-3
+and PaLM-540B), self-consistency still contributes signiﬁcant additional gains with +12%-18%
+absolute accuracy on tasks like AQuA and GSM8K, and +7%-11% on SV AMP and ASDiv. With
+---
+and PaLM-540B), self-consistency still contributes signiﬁcant additional gains with +12%-18%
+absolute accuracy on tasks like AQuA and GSM8K, and +7%-11% on SV AMP and ASDiv. With
+self-consistency, we achieve new state-of-the-art results on almost all tasks: despite the fact that self-
+consistency is unsupervised and task-agnostic, these results compare favorably to existing approaches
+
+======================================================================
+PAPER: 2022\STaR  Self-Taught Reasoner.pdf
+======================================================================
+Total Pages: 30
+Key benchmark mentions found:
+---
+Applying STaR on arithmetic, math word problems, and commonsense reasoning, we observe it is
+able to effectively translate a small number of few-shot prompts into a large rationale dataset, yielding
+dramatic performance improvements. On CommonsenseQA [10], we ﬁnd STaR improves over both
+a few-shot baseline (+35.9%) and a baseline ﬁne-tuned to directly predict answers (+12.5%) , and
+---
+4 Experiments
+For our experiments, we focus on arithmetic, commonsense reasoning, and grade school math to
+demonstrate STaR’s breadth. In particular, for arithmetic, we follow a setup inspired by [ 5]. For
+commonsense question-answering we follow [13, 6] and use CommonsenseQA (CQA), a widely
+---
+commonsense question-answering we follow [13, 6] and use CommonsenseQA (CQA), a widely
+used multiple-choice dataset for this domain [10]. For grade school math, we use GSM8K from [9].
+4.1 Experimental Protocol
+We used GPT-J as our base language model, and the ﬁne-tuning script from the GPT-J repository
+---
+used multiple-choice dataset for this domain [10]. For grade school math, we use GSM8K from [9].
+4.1 Experimental Protocol
+We used GPT-J as our base language model, and the ﬁne-tuning script from the GPT-J repository
+[26]. We chose GPT-J, a 6B-parameter model, because the checkpoint and ﬁne-tuning code are
+---
+over the digit lengths) in the format introduced by [5]. For each outer loop iteration on arithmetic,
+we sample 10,000 problems from the dataset. We use 10 random few-shot rationale examples for
+each digit for its corresponding few-shot prompt. For each of the 9, 741 questions in the training set
+of CommonsenseQA, we add the question to the few-shot rationale prompt, and prompt the model
+---
+CommonsenseQA The multiple-choice commonsense reasoning
+task, CommonsenseQA [10] (CQA), is constructed from ConceptNet, a semantic graph of concepts
+and their relationships with over a million nodes [28]. [10] identiﬁed a set of “target” concepts in
+ConceptNet for each question, where the target concepts share a semantic relationship to one “source”
+---
+There are also many typos and questions which are fundamentally ambiguous 2. We use it despite
+these issues as it is a general question-answering dataset relying on both common world knowledge
+and simple reasoning, which serves as a good test-bed for our method.
+Grade School Math (GSM8K) We also evaluate on the Grade School Math (GSM8K) dataset,
+---
+and simple reasoning, which serves as a good test-bed for our method.
+Grade School Math (GSM8K) We also evaluate on the Grade School Math (GSM8K) dataset,
+which contains 7,473 train and 1,319 test examples of grade-school-level word problems [9]. These
+math problems are posed in natural language and require two to eight calculation steps to arrive at a
+---
+Table 2: We ﬁnd that STaR substantially improves GSM8K performance over the baselines, despite
+training on only 25.0% of the data for the model without rationalization, and 28.7% of the dataset
+(with 0.5% from rationalization) for the model with rationalization.
+GSM8K Test Accuracy (%) Train Data Used (%)
+
+======================================================================
+PAPER: 2022\Socratic Models Composing Zero-Shot Multimodal Reasoning with Language.pdf
+======================================================================
+Total Pages: 30
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2023\AUTOGEN ENABLING NEXT-GEN LLM.pdf
+======================================================================
+Total Pages: 44
+Key benchmark mentions found:
+---
+Speak
+A5. Dynamic Task Solving with Group Chat
+ALFWorldExecutorAssistant
+Grounding Agent
+---
+Act (LangChain, 2023), vanilla GPT-4, and commercial products ChatGPT + Code Interpreter, and
+ChatGPT + Plugin (Wolfram Alpha), on the MATH (Hendrycks et al., 2021) dataset and summarize
+the results in Figure 4a. We perform evaluations over 120 randomly selected level-5 problems and
+on the entire3 test dataset from MATH. The results show that the built-in agents fromAutoGen al-
+---
+ChatGPT + Plugin (Wolfram Alpha), on the MATH (Hendrycks et al., 2021) dataset and summarize
+the results in Figure 4a. We perform evaluations over 120 randomly selected level-5 problems and
+on the entire3 test dataset from MATH. The results show that the built-in agents fromAutoGen al-
+ready yield better performance out of the box compared to the alternative approaches, even including
+---
+the results in Figure 4a. We perform evaluations over 120 randomly selected level-5 problems and
+on the entire3 test dataset from MATH. The results show that the built-in agents fromAutoGen al-
+ready yield better performance out of the box compared to the alternative approaches, even including
+the commercial ones. (Scenario 2) We also showcase a human-in-the-loop problem-solving process
+---
+120 Level-5 problems
+Whole Dataset
+(a) A1: Performance on MATH (w/ GPT-4).
+F1 Recall
+---
+retrieval augmentation and realize a novel interactive retrieval feature to boost performance on Q&A
+tasks; (c) shows thatAutoGen can be used to introduce a three-agent system with a grounding agent
+to improve performance on ALFWorld; (d) shows that a multi-agent design is helpful in boosting
+performance in coding tasks that need safeguards.
+---
+to improve performance on ALFWorld; (d) shows that a multi-agent design is helpful in boosting
+performance in coding tasks that need safeguards.
+A2: R ETRIEVAL -AUGMENTED Q&A
+Retrieval augmentation generation (RAG) has emerged as a practical and effective approach for miti-
+---
+Evaluation and demonstration details for both scenarios are included in Appendix E.
+A3: D ECISION MAKING IN HOUSEHOLD TASKS
+In this subsection, we demonstrate how AutoGen can be used to develop effective applications that
+involve interactive or online decision-making. We perform the study using the ALFWorld (Shridhar
+---
+involve interactive or online decision-making. We perform the study using the ALFWorld (Shridhar
+et al., 2021), a diverse collection of synthetic language-based interactive decision-making tasks in
+household environments. With AutoGen, we implemented a two-agent system for ALFWorld. It
+consists of an LLM-backed assistant agent for suggesting plans to conduct a task and an executor
+---
+household environments. With AutoGen, we implemented a two-agent system for ALFWorld. It
+consists of an LLM-backed assistant agent for suggesting plans to conduct a task and an executor
+agent for executing actions. This system integrates the ReAct prompting (Yao et al., 2022) and could
+achieve similar performance. A common challenge encountered in both ReAct and the AutoGen-
+---
+the system exhibits early signs of recurring errors. It significantly enhances the system’s ability to
+avoid getting entangled in error loops. We compare the task-solving performance of the two variants
+of our system with GPT-3.5-turbo and ReAct on the 134 unseen tasks from ALFWorld and report
+results in Figure 4c. The results show that introducing a grounding agent leads to a 15% performance
+---
+avoid getting entangled in error loops. We compare the task-solving performance of the two variants
+of our system with GPT-3.5-turbo and ReAct on the 134 unseen tasks from ALFWorld and report
+results in Figure 4c. The results show that introducing a grounding agent leads to a 15% performance
+gain on average. Upon examining the systems’ outputs, we observe that the grounding agent, by
+
+======================================================================
+PAPER: 2023\CAMEL Communicative Agents for Mind Exploration of Large Language Model Society.pdf
+======================================================================
+Total Pages: 77
+Key benchmark mentions found:
+---
+playing framework outperform those generated in a single shot by gpt-3.5-turbo [82] in both
+GPT4 and human evaluations. We also study knowledge emergence in LLMs by fine-tuning LLaMA
+[117] on progressively growing datasets generated through our framework. Additionally, we evaluate
+our code generation capabilities through benchmarking our final model on HumanEval [ 18] and
+---
+GPT4 and human evaluations. We also study knowledge emergence in LLMs by fine-tuning LLaMA
+[117] on progressively growing datasets generated through our framework. Additionally, we evaluate
+our code generation capabilities through benchmarking our final model on HumanEval [ 18] and
+HumanEval+ [69].
+---
+[117] on progressively growing datasets generated through our framework. Additionally, we evaluate
+our code generation capabilities through benchmarking our final model on HumanEval [ 18] and
+HumanEval+ [69].
+Contributions. Our contributions are fourfold: (1) We introduce a novel cooperative agent framework,
+---
+math, and science. This finding is indicated by the fact that Model 2 almost always performs better
+than Model 1, especially on the added dataset.
+Dataset Model 1 Model 2 Draw Model 1 Model 2AI Society Code Math ScienceAI Society Code Math ScienceAI Society ✓ 0 6 14Code ✓ 0 0 20Math ✓ 9 5 6Science ✓ 0 13 47AI Society ✓ ✓ ✓ 4 8 8Code ✓ ✓ ✓ 1 9 10Math ✓ ✓ ✓ 5 8 7Science ✓ ✓ ✓ 1 19 40AI Society ✓ ✓ ✓ ✓ ✓ 5 6 9Code ✓ ✓ ✓ ✓ ✓ 1 9 10Math ✓ ✓ ✓ ✓ ✓ 1 3 16Science ✓ ✓ ✓ ✓ ✓ 3 8 49AI Society ✓ ✓ ✓ ✓ ✓ ✓ ✓ 3 1 16Code ✓ ✓ ✓ ✓ ✓ ✓ ✓ 1 8 11Math ✓ ✓ ✓ ✓ ✓ ✓ ✓ 10 5 5Science ✓ ✓ ✓ ✓ ✓ ✓ ✓ 9 2 49AI Society ✓ ✓ ✓ ✓ 0 0 20Code ✓ ✓ ✓ ✓ 0 0 20Math ✓ ✓ ✓ ✓ 0 0 20Science ✓ ✓ ✓ ✓ 0 0 60
+5.3 HumanEval (+)
+---
+than Model 1, especially on the added dataset.
+Dataset Model 1 Model 2 Draw Model 1 Model 2AI Society Code Math ScienceAI Society Code Math ScienceAI Society ✓ 0 6 14Code ✓ 0 0 20Math ✓ 9 5 6Science ✓ 0 13 47AI Society ✓ ✓ ✓ 4 8 8Code ✓ ✓ ✓ 1 9 10Math ✓ ✓ ✓ 5 8 7Science ✓ ✓ ✓ 1 19 40AI Society ✓ ✓ ✓ ✓ ✓ 5 6 9Code ✓ ✓ ✓ ✓ ✓ 1 9 10Math ✓ ✓ ✓ ✓ ✓ 1 3 16Science ✓ ✓ ✓ ✓ ✓ 3 8 49AI Society ✓ ✓ ✓ ✓ ✓ ✓ ✓ 3 1 16Code ✓ ✓ ✓ ✓ ✓ ✓ ✓ 1 8 11Math ✓ ✓ ✓ ✓ ✓ ✓ ✓ 10 5 5Science ✓ ✓ ✓ ✓ ✓ ✓ ✓ 9 2 49AI Society ✓ ✓ ✓ ✓ 0 0 20Code ✓ ✓ ✓ ✓ 0 0 20Math ✓ ✓ ✓ ✓ 0 0 20Science ✓ ✓ ✓ ✓ 0 0 60
+5.3 HumanEval (+)
+Table 3: HumanEval(+) for Various Models. We test our CAMEL model, which is a LLaMa-7B
+---
+Table 3: HumanEval(+) for Various Models. We test our CAMEL model, which is a LLaMa-7B
+fine-tuned on all our datasets (AI Society, Code, Math, Science) on HumanEval and HumanEval+
+benchmarks, where we show competitive pass@k scores with LLaMa-7B and Vicuna-7B.
+HumanEval HumanEval +
+---
+fine-tuned on all our datasets (AI Society, Code, Math, Science) on HumanEval and HumanEval+
+benchmarks, where we show competitive pass@k scores with LLaMa-7B and Vicuna-7B.
+HumanEval HumanEval +
+pass@k [%] k = 1 k = 100 k = 1 k = 100
+---
+CAMEL-7B 14.0 57 .9 12 .2 50 .0
+To evaluate the coding task-solving capabilities of our CAMEL model, specifically the LLaMA-
+7B fine-tuned on our comprehensive datasets, we rely on HumanEval [18] and HumanEval+ [69].
+The results, as depicted in table 3, clearly demonstrate the remarkable performance of CAMEL. It
+---
+To evaluate the coding task-solving capabilities of our CAMEL model, specifically the LLaMA-
+7B fine-tuned on our comprehensive datasets, we rely on HumanEval [18] and HumanEval+ [69].
+The results, as depicted in table 3, clearly demonstrate the remarkable performance of CAMEL. It
+surpasses not only the LLaMA-7B model but also Vicuna-7B [21] by a big margin. These findings
+
+======================================================================
+PAPER: 2023\Generative Agents Interactive Simulacra of Human Behavior.pdf
+======================================================================
+Total Pages: 22
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2023\METAGPT META PROGRAMMING FOR A.pdf
+======================================================================
+Total Pages: 29
+Key benchmark mentions found:
+---
+To validate the design of MetaGPT, we use publicly available HumanEval (Chen et al., 2021a) and
+MBPP (Austin et al., 2021) for evaluations. Notably, in code generation benchmarks, MetaGPT
+achieves a new state-of-the-art (SoTA) with 85.9% and 87.7% in Pass@1. When compared to other
+popular frameworks for creating complex software projects, such as AutoGPT (Torantulino et al.,
+---
+4.1 E XPERIMENTAL SETTING
+Datasets We use two public benchmarks, HumanEval (Chen et al., 2021a) and MBPP (Austin
+et al., 2021), and a self-generated, more challenging software development benchmark named Soft-
+2https://en.wikipedia.org/wiki/Chinese whispers
+---
+Datasets We use two public benchmarks, HumanEval (Chen et al., 2021a) and MBPP (Austin
+et al., 2021), and a self-generated, more challenging software development benchmark named Soft-
+2https://en.wikipedia.org/wiki/Chinese whispers
+6
+---
+Published as a conference paper at ICLR 2024
+wareDev: (1) HumanEval includes 164 handwritten programming tasks. These tasks encompass
+function specifications, descriptions, reference codes, and tests. (2) MBPP consists of 427 Python
+tasks. These tasks cover core concepts and standard library features and include descriptions, ref-
+---
+function specifications, descriptions, reference codes, and tests. (2) MBPP consists of 427 Python
+tasks. These tasks cover core concepts and standard library features and include descriptions, ref-
+erence codes, and automated tests. (3) Our SoftwareDev dataset is a collection of 70 representa-
+tive examples of software development tasks, each with its own task prompt (see Table 8). These
+---
+visualization. They offer a robust testbed for authentic development tasks. Contrary to previous
+datasets (Chen et al., 2021a; Austin et al., 2021), SoftwareDev focuses on the engineering aspects.
+In the comparisons, we randomly select seven representative tasks for evaluation.
+Evaluation Metrics For HuamnEval and MBPP, we follow the unbiased version of Pass @k as
+---
+datasets (Chen et al., 2021a; Austin et al., 2021), SoftwareDev focuses on the engineering aspects.
+In the comparisons, we randomly select seven representative tasks for evaluation.
+Evaluation Metrics For HuamnEval and MBPP, we follow the unbiased version of Pass @k as
+presented by (Chen et al., 2021a; Dong et al., 2023), to evaluate the functional accuracy of the top-k
+---
+In the comparisons, we randomly select seven representative tasks for evaluation.
+Evaluation Metrics For HuamnEval and MBPP, we follow the unbiased version of Pass @k as
+presented by (Chen et al., 2021a; Dong et al., 2023), to evaluate the functional accuracy of the top-k
+generated codes: Pass @k = EProblems
+---
+Evaluation Metrics For HuamnEval and MBPP, we follow the unbiased version of Pass @k as
+presented by (Chen et al., 2021a; Dong et al., 2023), to evaluate the functional accuracy of the top-k
+generated codes: Pass @k = EProblems
+
+---
+Performance Figure 4 demonstrates that MetaGPT outperforms all preceding approaches in both
+HumanEval and MBPP benchmarks. When MetaGPT collaborates with GPT-4, it significantly im-
+proves the Pass @k in the HumanEval benchmark compared to GPT-4. It achieves 85.9% and 87.7%
+3https://en.wikipedia.org/wiki/Read–eval–print loop
+---
+HumanEval and MBPP benchmarks. When MetaGPT collaborates with GPT-4, it significantly im-
+proves the Pass @k in the HumanEval benchmark compared to GPT-4. It achieves 85.9% and 87.7%
+3https://en.wikipedia.org/wiki/Read–eval–print loop
+7
+---
+Zili Wang. Mingchen Zhuge designed the self-improvement module, discussed additional experi-
+ments, and led the current write-up. Jiaqi Chen helped with the MBPP experiments, outlined the
+methods section, and contributed to the current write-up. Xiawu Zheng provided valuable guidance,
+reviewed and edited the paper. Yuheng Cheng contributed to the evaluation metric design and Hu-
+---
+methods section, and contributed to the current write-up. Xiawu Zheng provided valuable guidance,
+reviewed and edited the paper. Yuheng Cheng contributed to the evaluation metric design and Hu-
+manEval experiments. Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Lingfeng Xiao helped with
+the MBPP experiments and comparisons to open-source baseline methods. Chenyu Ran created
+---
+reviewed and edited the paper. Yuheng Cheng contributed to the evaluation metric design and Hu-
+manEval experiments. Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Lingfeng Xiao helped with
+the MBPP experiments and comparisons to open-source baseline methods. Chenyu Ran created
+most of the illustrative figures. Chenglin Wu is the CEO of DeepWisdom, initiated MetaGPT, made
+---
+manEval experiments. Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Lingfeng Xiao helped with
+the MBPP experiments and comparisons to open-source baseline methods. Chenyu Ran created
+most of the illustrative figures. Chenglin Wu is the CEO of DeepWisdom, initiated MetaGPT, made
+the most significant code contributions to it, and advised this project. J¨urgen Schmidhuber, Director
+
+======================================================================
+PAPER: 2023\Tree of Thoughts Deliberate Problem Solving with Large Language Models.pdf
+======================================================================
+Total Pages: 14
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2024\Adaptive Data Flywheel Applying MAPE Control Loops to AI Agent.pdf
+======================================================================
+Total Pages: 17
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2024\AgentVerse Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors.pdf
+======================================================================
+Total Pages: 39
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2024\ChatEval Towards Better LLM-based Evaluators through Multi-Agent Debate.pdf
+======================================================================
+Total Pages: 16
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2024\Mixture-of-Agents Enhances Large Language Model Capabilities.pdf
+======================================================================
+Total Pages: 15
+Key benchmark mentions found:
+---
+from other models, even if these other models are less capable by itself. Figure 1 showcases
+the LC win rate on the AlpacaEval 2.0 benchmark (Dubois et al., 2024) for 6 popular LLMs.
+1Our code can be found in: https://github.com/togethercomputer/moa.
+Preprint. Under review.
+---
+deficiencies and enhance overall response quality through collaborative synthesis.
+We conduct comprehensive evaluations using AlpacaEval 2.0, MT-Bench (Zheng et al., 2023), FLASK
+(Ye et al., 2023) benchmarks for assessing the response quality across various dimensions. The results
+demonstrate substantial improvements with our proposed method, achieving a new SOTA win rate of
+---
+We conduct comprehensive evaluations using AlpacaEval 2.0, MT-Bench (Zheng et al., 2023), FLASK
+(Ye et al., 2023) benchmarks for assessing the response quality across various dimensions. The results
+demonstrate substantial improvements with our proposed method, achieving a new SOTA win rate of
+65.8% on AlpacaEval 2.0 compared to the previous best of 57.5% achieved by GPT-4 Omni.
+---
+those outputs are of lower quality. (3) State-of-the-art LLM performance: we conducted extensive
+experiments using multiple highly-competitive benchmarks such as AlpacaEval 2.0, MT-Bench, and
+FLASK; our MoA framework achieves state-of-the-art performance on these benchmarks.
+2
+---
+experiments using multiple highly-competitive benchmarks such as AlpacaEval 2.0, MT-Bench, and
+FLASK; our MoA framework achieves state-of-the-art performance on these benchmarks.
+2
+--- Page 3 ---
+---
+and scalability: our method can be applied to the latest LLMs regardless of their size or architecture.
+3 Evaluation
+This section presents a comprehensive evaluation of our proposed MoA. Our findings show that:
+1. We achieve significant improvements on AlpacaEval 2.0, MT-Bench, and FLASK bench-
+---
+3 Evaluation
+This section presents a comprehensive evaluation of our proposed MoA. Our findings show that:
+1. We achieve significant improvements on AlpacaEval 2.0, MT-Bench, and FLASK bench-
+marks. Notably, with open-source models only, our approach outperforms GPT-4o on
+---
+AlpacaEval 2.0 and FLASK.
+2. We conduct extensive experiments to provide better understandings of the internal mecha-
+nism of MoA.
+3. Through a detailed budget analysis, several implementations of MoA can deliver perfor-
+---
+correspond to the 6 proposer with 3 layers and with 2 layer respectively. MoA w/ GPT-4o corresponds
+to using GPT-4o as the final aggregator in MoA. We ran our experiments three times and reported the
+average scores along with the standard deviation. † denotes our replication of the AlpacaEval results.
+We ran all the MT-Bench scores ourselves to get turn-based scores.
+---
+3.1 Setup
+Benchmarks We mainly evaluate models on AlpacaEval 2.0 (Dubois et al., 2024), a leading
+benchmark for assessing the alignment of LLMs with human preferences. It contains 805 instructions
+representative of real use cases. Each model’s response is directly compared against that of the GPT-4
+---
+Benchmarks We mainly evaluate models on AlpacaEval 2.0 (Dubois et al., 2024), a leading
+benchmark for assessing the alignment of LLMs with human preferences. It contains 805 instructions
+representative of real use cases. Each model’s response is directly compared against that of the GPT-4
+(gpt-4-1106-preview), with a GPT-4-based evaluator determining the likelihood of preferring the
+---
+(gpt-4-1106-preview), with a GPT-4-based evaluator determining the likelihood of preferring the
+evaluated model’s response. To ensure fairness, the evaluation employs length-controlled (LC) win
+rates, effectively neutralizing length bias.2
+Additionally, we also evaluate on MT-Bench (Zheng et al., 2023) and FLASK (Ye et al., 2023).
+---
+rates, effectively neutralizing length bias.2
+Additionally, we also evaluate on MT-Bench (Zheng et al., 2023) and FLASK (Ye et al., 2023).
+MT-Bench uses GPT-4 to grade and give a score to model’s answer. FLASK, on the other hand, offers
+a more granular evaluation with 12 skill-specific scores.
+---
+MT-Bench uses GPT-4 to grade and give a score to model’s answer. FLASK, on the other hand, offers
+a more granular evaluation with 12 skill-specific scores.
+Models In our study, we constructed our default MoA by using only open-source models to achieve
+competitive performance. The models included are: Qwen1.5-110B-Chat (Bai et al., 2023), Qwen1.5-
+---
+models, all inferences were ran through Together Inference Endpoint.3
+3.2 Benchmark Results
+In this subsection, we present our evaluation results on three standard benchmarks: AlpacaEval 2.0,
+MT-Bench, and FLASK. These benchmarks were chosen to comprehensively assess the performance
+
+======================================================================
+PAPER: 2024\Multiagent Finetuning Self Improvement with Diverse Reasoning Chains.pdf
+======================================================================
+Total Pages: 23
+Key benchmark mentions found:
+---
+multiagent finetuning procedure enables models to improve across multiple iterations of finetuing. Results
+reported on the MATH dataset.
+run for two or three rounds (Lu et al., 2023; Song et al., 2024). This limits the applicability of
+self-improvement to autonomously improve language models, as models can only be improved a
+---
+MATH. Hendrycks et al. (2021) consists of competition-level math problems categorized into five
+difficulty levels. For our experiments, we sample problems from the first three levels.
+For each dataset, we randomly select 500 examples for finetuning the language model. Additionally,
+we select 500 held-out problems for evaluation. We parse the generated answers and evaluate their
+---
+on 500 examples and still shows significant improvement over the baselines, particularly on more
+challenging datasets such as GSM and MATH. Additional evaluations on a larger set of problems and
+datasets can be found in Appendix Section H.
+3.4 M ULTIPLE ITERATIONS OF FINETUNING
+---
+challenging datasets such as GSM and MATH. Additional evaluations on a larger set of problems and
+datasets can be found in Appendix Section H.
+3.4 M ULTIPLE ITERATIONS OF FINETUNING
+To verify the effectiveness of multiple iterations of finetuning, as described in Section 2.4, we present
+---
+Figure 1. We tested this method on two open-source models, Mistral and Phi-3, using the MATH
+dataset. The results demonstrate that “Multiagent FT (Ours)” consistently improves performance
+over time. For example, the accuracy of Phi-3 increased from 58.8% to 66.0%, and the accuracy of
+Mistral improved from 22.5% to 28.2%. Our method with five rounds of finetuning is 12.6% and
+---
+Figure 3: Diversity is preserved and can improve across iterations of finetuning. We measure the response
+diversity of our method and the single-agent finetuning method on the MATH dataset using two diversity
+measures. The diversity of our method remains consistent over finetuning iterations for one metric and improves
+for another metric, whereas the diversity of the single-agent method drops significantly.
+---
+method demonstrates zero-shot generalization capabilities. When trained
+on the MATH dataset, it can effectively generalize to the GSM dataset. It
+outperforms all the baselines that are trained on the GSM dataset.
+We investigate the zero-shot
+---
+on the MATH dataset, it can effectively generalize to the GSM dataset. It
+outperforms all the baselines that are trained on the GSM dataset.
+We investigate the zero-shot
+generalization of the proposed
+---
+and critic agents finetuned on
+the MATH dataset and evaluate
+their performance on 100 ran-
+domly sampled examples from
+
+======================================================================
+PAPER: 2025\Benchmark Self-Evolving A Multi-Agent Framework for Dynamic LLM Evaluation.pdf
+======================================================================
+Total Pages: 19
+Key benchmark mentions found:
+---
+NanshineLoong/Self-Evolving-Benchmark.git.
+Benchmarks ManualEvolving
+Benchmarks Self-Evolving
+GSM8K
+---
+Benchmarks ManualEvolving
+Benchmarks Self-Evolving
+GSM8K
+CSQA
+---
+increasingly challenging instances.
+We dynamically extend benchmark datasets cov-
+ering both general and specific tasks, including
+GSM8K, CLUTRR, StrategyQA, BoolQ, MedQA,
+---
+We dynamically extend benchmark datasets cov-
+ering both general and specific tasks, including
+GSM8K, CLUTRR, StrategyQA, BoolQ, MedQA,
+HotpotQA, SPARTQA. Besides, we iteratively
+---
+evolving framework, we dynamically extend bench-
+mark datasets of five tasks covering both gen-
+eral and specific domains: mathematical reasoning
+(GSM8K (Cobbe et al., 2021)), logical reasoning
+---
+3314
+Datasets Models Scalable Evaluation Robust Evaluation Overall
+(Evolving←Original) (Evolving ←Original) (Evolving ←Original)
+GSM8K
+---
+them into our multi-agent system to generate new
+evaluation instances of various reframing types.
+For GSM8K, CLUTRR, BoolQ and MedQA, we
+generate new instances across all six types as in
+---
+tions. Specifically for sub-abilities, we focus on
+task planning ability for GSM8K and BoolQ, both
+task planning and implicit knowledge identifica-
+tion for StrategyQA, and all three sub-abilities for
+---
+task planning ability for GSM8K and BoolQ, both
+task planning and implicit knowledge identifica-
+tion for StrategyQA, and all three sub-abilities for
+CLUTRR and MedQA. Detailed descriptions and
+---
+CLUTRR and MedQA. Detailed descriptions and
+statistics of generated datasets using various opera-
+tions are summarized in Appendix B.1.
+Examined LLMs We evaluate both closed-source
+---
+LLMs, Qwen2-7B-Instruct (Yang et al., 2024) and
+Yi-34B-Chat (Young et al., 2024) and two datasets:
+HotpotQA (Yang et al., 2018) for reading compre-
+hension and SPARTQA (Mirzaee et al., 2021) for
+---
+while this gap increasing to 20-30% under our
+scalable evaluation. On the BoolQ where all
+models consistently perform well, our scalable
+evaluation further highlights their disparities.
+---
+example, while ChatGPT consistently achieves
+80∼90% accuracy on five tasks, its proficiency
+diverges under our evolved evaluation, remain-
+ing stable only on BoolQ. Similarly, GPT-4
+---
+80∼90% accuracy on five tasks, its proficiency
+diverges under our evolved evaluation, remain-
+ing stable only on BoolQ. Similarly, GPT-4
+maintains effectiveness on most datasets while
+---
+ing stable only on BoolQ. Similarly, GPT-4
+maintains effectiveness on most datasets while
+showing declines on CLUTRR and MedQA.
+3.3 Analysis of Varied Reframing Operations
+
+======================================================================
+PAPER: 2025\Confidence Calibration for Multimodal LLMs An Empirical Study through Medical VQA.pdf
+======================================================================
+Total Pages: 10
+Key benchmark mentions found:
+---
+to improve confidence calibration in Medical Visual Question Answering
+(VQA). Experiments demonstrate that our method reduces the Expected
+Calibration Error (ECE) by an average of 40% across three Medical
+VQA datasets, significantly enhancing MLLMs’ reliability. The findings
+---
+Calibration Error (ECE) by an average of 40% across three Medical
+VQA datasets, significantly enhancing MLLMs’ reliability. The findings
+highlight the importance of domain-specific calibration for MLLMs in
+healthcare,offeringamoretrustworthysolutionforAI-assisteddiagnosis.
+---
+to overlook correct advice. Therefore, calibrating the confidence of MLLMs in
+Medical Visual Question Answering (Medical VQA) [7,9,11] tasks to ensure their
+reliability has become an urgent need in the practical application of AI-assisted
+diagnosis.
+---
+on the relationship between the accuracy of MLLMs and their self-assessed
+confidence in Medical VQA tasks, providing important insights into the cal-
+ibration needs of multimodal LLMs in high-risk application scenarios.
+• New Calibration Method:We proposed a new calibration method that
+---
+fidence scores with actual accuracy.
+• Experimental Validation:We applied this method alongside various LLM
+baseline methods to a Medical VQA dataset, and the results show that our
+method significantly outperforms existing technologies, with an average im-
+---
+• Experimental Validation:We applied this method alongside various LLM
+baseline methods to a Medical VQA dataset, and the results show that our
+method significantly outperforms existing technologies, with an average im-
+provement of 40% in Expected Calibration Error (ECE), demonstrating the
+---
+3 Experiments and Results
+3.1 Experimental Setup
+Datasets.Weextensivelyevaluateourproposedmethodonthreepublicmedical
+VQA datasets:
+---
+3.1 Experimental Setup
+Datasets.Weextensivelyevaluateourproposedmethodonthreepublicmedical
+VQA datasets:
+• Med-VQA [7]: contains over 4,000 medical images and 50,000 question-
+---
+Datasets.Weextensivelyevaluateourproposedmethodonthreepublicmedical
+VQA datasets:
+• Med-VQA [7]: contains over 4,000 medical images and 50,000 question-
+answer pairs.
+---
+• SLAKE [11]: a semantically annotated knowledge-enhanced medical VQA
+dataset with 642 images and 14,000 bilingual question-answer pairs.
+Ultimately, we select 1,179 closed-ended questions from the test sets of the
+three datasets as a benchmark for evaluating MLLMs’ capabilities and self-
+---
+awareness.
+MLLM Backbones.We test three MLLMs to evaluate their performance on
+medical VQA tasks under various calibration methods (including ours):
+• LLaVA-1.5-Med-Mistral-7b [10]: a multimodal large model specifically
+---
+MLLM Backbones.We test three MLLMs to evaluate their performance on
+medical VQA tasks under various calibration methods (including ours):
+• LLaVA-1.5-Med-Mistral-7b [10]: a multimodal large model specifically
+designed for the biomedical field, demonstrates excellent cross-modal under-
+---
+in medical VQA.
+Metrics. We evaluate MLLM calibration using two core metrics. Expected Cal-
+ibration Error(ECE) [6] quantifies the deviation between model confidence and
+predictive accuracy by partitioning confidence scores intoM equally spaced bins
+---
+T able 1.Performance comparison of different calibration methods across MLLMs and
+medical VQA datasets (Values are converted to percentages, and the optimal and
+suboptimal results in each column are highlighted in bold and underlined, respectively.
+The same applies to Table 2.)
+---
+3.2 Main Results
+As shown in Table 1, we evaluate four confidence calibration methods for the
+medical VQA task through comparative experiments. Notably, our proposed
+method outperforms the baseline methods across all the medical VQA datasets
+
+======================================================================
+PAPER: 2025\When Debate Fails Bias Reinforcement in Large Language Models.pdf
+======================================================================
+Total Pages: 30
+Key benchmark mentions found:
+
+======================================================================
+PAPER: 2025\Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf
+======================================================================
+Total Pages: 17
+Key benchmark mentions found:
+---
+port this initiative, we introduce the Who&When
+dataset, comprising extensive failure logs from
+127 LLM multi-agent systems with fine-grained
+annotations linking failures to specific agents and
+---
+decisive error steps. Using the Who&When, we
+develop and evaluate three automated failure attri-
+bution methods, summarizing their corresponding
+pros and cons. The best method achieves 53.5%
+---
+To advance the research in this area, we introduce the
+Who&When benchmark, comprising extensive failure logs
+annotated with fine-grained failure details for addressing
+real-world tasks, where these logs are collected from 127
+---
+automated failure attribution research.
+Additionally, we construct and evaluate several automated
+failure attribution approaches on the Who&When. Our find-
+ings reveal the strengths and limitations of each method,
+---
+the (i∗, t∗) in LLMs-powered multiple agent systems.
+3. The Who&When Dataset
+To advance research in this area, we introduce a dataset
+called Who&When. This dataset comprises extensive fail-
+---
+3. The Who&When Dataset
+To advance research in this area, we introduce a dataset
+called Who&When. This dataset comprises extensive fail-
+ure logs from 127 LLM multi-agent systems including both
+---
+To advance research in this area, we introduce a dataset
+called Who&When. This dataset comprises extensive fail-
+ure logs from 127 LLM multi-agent systems including both
+algorithm-generated and human-crafted systems. These logs
+---
+hand-crafted agentic systems, totaling 127 agentic systems
+equipped with diverse tools for evaluation.
+Algorithm-Generated Agentic Systems. To ensure an
+adequate number of agentic systems for the Who&When
+---
+adequate number of agentic systems for the Who&When
+datasets, we first employ the CaptainAgent algorithm (Song
+et al., 2024) from the AG2 library 1 to automatically gen-
+erate agentic systems for each data instance sourced from
+---
+the validation sets of the GAIA (Mialon et al., 2023) and
+AssistantBench (Yoran et al., 2024) benchmarks. Specifi-
+cally, it constructs a team of agents tailored to a given task,
+assigning appropriate agent names, prompts, and necessary
+---
+tools. The system iteratively optimizes the agents’ con-
+figuration until the task is successfully completed. In the
+Who&When, we select only the final multi-agent config-
+urations, along with the corresponding execution history,
+---
+agentic systems that fail to successfully address the queries
+associated with each data instance from these benchmarks.
+Hand-Crafted Agentic Systems. In addition to algorithm-
+generated systems, Who&When also includes a meticu-
+---
+GAIA (Mialon et al., 2023), incorporating the correspond-
+ing execution failure logs into the dataset. We exclude the
+rest of the GAIA dataset due to the complexity of annotating
+the long context logs produced by Magentic-One.
+---
+ing execution failure logs into the dataset. We exclude the
+rest of the GAIA dataset due to the complexity of annotating
+the long context logs produced by Magentic-One.
+3.2. Decisive Error Annotation
+---
+4.3. Overall Performance
+We first perform experiments to compare the performance
+of three failure attribution methods on Who&When dataset
+with GPT-4o model. The results are reported on Table 1.
+
+======================================================================
+PAPER: 2026\AGENTIC CONFIDENCE CALIBRATION.pdf
+======================================================================
+Total Pages: 38
+Key benchmark mentions found:
+---
+General Agent Calibrator( GAC) that achieves the best calibration (lowest ECE)
+on the out-of-domain GAIA benchmark. Together, these contributions establish a
+new process-centric paradigm for confidence calibration, providing a framework
+for diagnosing and enhancing the reliability of AI agents.
+---
+reducing dependence on costly, task-specific tuning.
+• Generalization: Pre-training aGeneral Agent Calibrator (GAC)on diverse datasets yields a uni-
+versal reliability layer that achieves the best calibration (lowest ECE) on out-of-domain challenges
+such as GAIA, pointing toward a scalable foundation for trustworthy agentic AI.
+---
+such as GAIA, pointing toward a scalable foundation for trustworthy agentic AI.
+Across eight benchmarks, multiple agent frameworks, and both closed- and open-source LLMs, we
+show that HTC reliably outperforms strong baselines. Beyond empirical gains, HTC establishes a
+process-centric paradigm for agentic confidence calibration, uniting interpretability, transferability,
+---
+Datasets and Benchmarks.To comprehensively evaluate the effectiveness and generality of our
+HTC framework, we select 8 representative public benchmarks. These datasets are categorized into
+three groups to test distinct agent capabilities: (1)Knowledge-intensive QA(SimpleQA (Bordes
+et al., 2015), HotpotQA (Yang et al., 2018), StrategyQA (Geva et al., 2021)) for factual retrieval and
+---
+et al., 2023), MMLU-Pro (Zhang et al., 2024), HLE (Zhang et al., 2025c)) for formal logic and deep
+domain knowledge; and (3)Frontier Agentic Tasks(GAIA (Mialon et al., 2023)) for planning and
+tool-use in difficult, open-ended scenarios. Detailed descriptions and references for all datasets are
+provided in Appendix A.2.1.
+---
+domain knowledge; and (3)Frontier Agentic Tasks(GAIA (Mialon et al., 2023)) for planning and
+tool-use in difficult, open-ended scenarios. Detailed descriptions and references for all datasets are
+provided in Appendix A.2.1.
+Models & Agent Frameworks.Our experiments are conducted using smolagents (Roucher
+---
+dataset and apply itwithout further trainingto multiple target datasets.
+Knowledge Domain Transfer: From Knowledge to Reasoning.We first evaluate transferability
+within the knowledge-intensive domain by training a calibrator on SimpleQA. As shown in Table 2, the
+transferred model performs remarkably well on other QA tasks: on HotpotQA, it evenoutperforms
+---
+within the knowledge-intensive domain by training a calibrator on SimpleQA. As shown in Table 2, the
+transferred model performs remarkably well on other QA tasks: on HotpotQA, it evenoutperforms
+direct trainingacross all metrics, with similar gains on StrategyQA. Figure 5 explains this effect—the
+feature distributions of SimpleQA and HotpotQA are closely aligned, indicating shared uncertainty
+---
+separation in feature space. These results suggest HTC can capture a robust “uncertainty patterns”
+that generalizes across related tasks while revealing the boundaries of cross-domain transfer.
+Reasoning Domain Transfer: The Challenge of Distribution Shift.We next examine transfer from
+MMLU-Pro. As shown in Table 2, transfer to other reasoning tasks (MATH500, HLE) underperforms
+---
+Reasoning Domain Transfer: The Challenge of Distribution Shift.We next examine transfer from
+MMLU-Pro. As shown in Table 2, transfer to other reasoning tasks (MATH500, HLE) underperforms
+direct training, despite their proximity in feature space (Figure 5). We attribute this to adistribution
+shift in reasoning patterns: MMLU-Pro induces multiple-choice reasoning, producing a different
+---
+agent reasons about, but also how it organizes its final decision.
+Table 2: Cross-domain transfer performance. A calibrator is trained on a single source dataset,
+evaluated on multiple target datasets, comparing against a model trained directly on the target dataset.
+Source: SimpleQA(Knowledge) HotpotQA (ID) StrategyQA (ID) GPQA (OOD)
+---
+Table 2: Cross-domain transfer performance. A calibrator is trained on a single source dataset,
+evaluated on multiple target datasets, comparing against a model trained directly on the target dataset.
+Source: SimpleQA(Knowledge) HotpotQA (ID) StrategyQA (ID) GPQA (OOD)
+ECE↓Brier Score↓AUROC↑ECE↓Brier Score↓AUROC↑ECE↓Brier Score↓AUROC↑
+---
+underlying patterns. This motivates our final and most ambitious experiment:can we train a single,
+general agent calibrator ( GAC) on a diverse corpus of tasks and have it successfully generalize
+to a complex, completely held-out agentic benchmark?To test this, we pooled all seven datasets
+(SimpleQA, HotpotQA, StrategyQA, GPQA, MATH500, HLE, MMLU-Pro) for pre-training and
+---
+general agent calibrator ( GAC) on a diverse corpus of tasks and have it successfully generalize
+to a complex, completely held-out agentic benchmark?To test this, we pooled all seven datasets
+(SimpleQA, HotpotQA, StrategyQA, GPQA, MATH500, HLE, MMLU-Pro) for pre-training and
+held out GAIA as a challenging out-of-domain target. As visualized in Figure 5, GAIA lies dispersed
+---
+across and beyond the pre-training feature space, making it an ideal stress test for generalization. We
+trained two versions of GAC (full vs. reduced features) on the combined corpus and evaluated them
+directly on GAIA, with results presented in Table 3 and Figure 6. Note that while HTC refers to our
+proposed methodological framework, GAC refers to the specific pre-trained model artifact released
+
+======================================================================
+PAPER: 2026\AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf
+======================================================================
+Total Pages: 23
+Key benchmark mentions found:
+---
+trained with multi-granular reinforcement learning, capable of efficiently diag-
+nosing errors in verbose multi-agent interactions. On Who&When benchmark,
+AgenTracer-8B outperforms giant proprietary LLMs like Gemini-2.5-Pro and
+Claude-4-Sonnet by up 18.18%, setting a new standard in LLM agentic failure
+---
+R1 (DeepSeek-AI et al., 2024) to perform failure attribution over trajectories from GAIA (Mialon
+et al., 2023), yet achieved accuracy below 10%. More critically, existing benchmarks for agentic
+failure attribution remain notably constrained. To the best of our knowledge, MAST (Cemri et al.,
+2025) and Who&When (Zhang et al., 2025c) contain only 200 and 127 manually annotated multi-
+---
+2025) and Who&When (Zhang et al., 2025c) contain only 200 and 127 manually annotated multi-
+agent failure trajectories, respectively, offering limited scale for systematic evaluation. Accordingly,
+substantial research gaps remain along two critical axes: ❶ training resources, concerning the
+automated construction of large-scale annotated multi-agent trajectories; and ❷ methodology, on
+---
+tion at both the step and agent levels, facilitating automatic agentic system debugging.
+❸ Empirical Evaluation. Experiments show that AgenTracer-8B facilitates (I) accurate attri-
+bution, outperforming giant LLMs like D EEP SEEK -R1 by ∼ 12.21% and G EMINI -2.5-P RO
+by ∼ 18.18% on Who&When benchmark; and (II) self-evolution, enabling off-the-shelf agen-
+---
+bution, outperforming giant LLMs like D EEP SEEK -R1 by ∼ 12.21% and G EMINI -2.5-P RO
+by ∼ 18.18% on Who&When benchmark; and (II) self-evolution, enabling off-the-shelf agen-
+tic systems to improve performance by 4.8 ∼ 14.2%.
+2
+---
+to alarmingly characterize this issue, identifying fourteen prevalent failure patterns ranging from
+task disobedience to reasoning-action mismatches. Building upon this, Who&When (Zhang et al.,
+2025c) explored the feasibility of automating failure attribution, only to reveal that even giant reason-
+ing models like DeepSeek-R1 fail catastrophically. AgenTracer advances the field by introducing
+---
+Agent
+Tasks
+GAIA
+HotpotQA
+---
+Published as a conference paper at ICLR 2026
+Table 1: Performance comparison on the Who&When benchmark. For each subset, evaluation is
+conducted at both the agent and step levels. Each cell reports two values: the left corresponds to the
+setting w/ G (the failure tracer has access to ground truth trajectory), and the right corresponds to
+---
+including AgentPrune (Zhang et al., 2024a); ■ fully automated, including AFlow (Zhang et al.,
+2024c) and OWL-Workforce (Hu et al., 2025). Seven benchmarks include ■ coding, MBPP+ (Liu
+et al., 2023), KodCode (Xu et al., 2025) and Blackjack (Hong et al., 2023); ■ general agentic
+tasks, GAIA (Mialon et al., 2023) and HotpotQA (Yang et al., 2018); ■ mathematical reasoning,
+---
+et al., 2023), KodCode (Xu et al., 2025) and Blackjack (Hong et al., 2023); ■ general agentic
+tasks, GAIA (Mialon et al., 2023) and HotpotQA (Yang et al., 2018); ■ mathematical reasoning,
+MATH (Hendrycks et al., 2021) and GSM8K (Cobbe et al., 2021).
+Environment. All experimental results are obtained on one server with 8 NVIDIA H100 (80 GB)
+---
+MATH (Hendrycks et al., 2021) and GSM8K (Cobbe et al., 2021).
+Environment. All experimental results are obtained on one server with 8 NVIDIA H100 (80 GB)
+GPUs. For RL training in Section 4.2, we use the verl2 training platform.
+Model & Parameter Configuration. The analyzer agent πanalyzer in Equation (7) and perturbation
+---
+RL traning in Section 4.2, we set batch size to 32, rollout number 8, and learning rate 1 × 10−6.
+Benchmarks & Evaluation. To evaluate the failure attribution capability of AgenTracer-8B,
+we adopt the Who&When benchmark (Zhang et al., 2025c), which comprises two subsets: a hand-
+crafted set derived from Magnetic-One (Fourney et al., 2024), and an automated set constructed from
+---
+Benchmarks & Evaluation. To evaluate the failure attribution capability of AgenTracer-8B,
+we adopt the Who&When benchmark (Zhang et al., 2025c), which comprises two subsets: a hand-
+crafted set derived from Magnetic-One (Fourney et al., 2024), and an automated set constructed from
+AG2 (Microsoft, 2024). Both subsets provide unseen trajectories with respect to AgenTracer-8B.
+---
+bine AgenTracer with three representative agentic systems (MaAS (Zhang et al., 2025b), OWL
+Workforce, MetaGPT) and three benchmarks (GAIA, HumanEval+ (Liu et al., 2023), MATH-500).
+As shown in Figure 3, conventional reflection-based methods provide little insight for complex tra-
+jectories; even with GPT-4.1, CRITIC often degrades performance (e.g., CRITIC+MaAS+GAIA
+---
+ation demonstrates that AgenTracer-8B not only surpasses state-of-the-art proprietary LLMs like
+GEMENI -2.5-P RO and CLAUDE -4-S ONNET on the Who&When benchmark but also yields consis-
+tent performance gains when deployed within real-world multi-agent frameworks. Beyond advanc-
+9
+
+======================================================================
+PAPER: 2026\Demystifying Multi-Agent Debate The Role of Confidence and Diversity.pdf
+======================================================================
+Total Pages: 22
+Key benchmark mentions found:
+---
+using multiple language models.
+Datasets.We cover a series of QA datasets with
+varying levels of difficulty. Our in-domain datasets
+include GSM8K (Cobbe et al., 2021), Common-
+---
+Datasets.We cover a series of QA datasets with
+varying levels of difficulty. Our in-domain datasets
+include GSM8K (Cobbe et al., 2021), Common-
+senseQA (Talmor et al., 2019), HellaSwag (Zellers
+---
+et al., 2019), and MMLU (Hendrycks et al., 2021),
+which contains 57 sub-tasks across diverse knowl-
+edge domains. We perform confidence-modulated
+debate training on these datasets. To assess the
+---
+edge domains. We perform confidence-modulated
+debate training on these datasets. To assess the
+--- Page 7 ---
+Model Strategy GSM8K CSQA HellaSwag MMLU-FL MMLU-PM MMLU-All GPQA ARC-C
+---
+generalization capabilities of our methods, we addi-
+tionally evaluate on GPQA-Main (Rein et al., 2024)
+and ARC-Challenge (Clark et al., 2018), which we
+treat as out-of-domain (OOD) benchmarks.
+---
+and ARC-Challenge (Clark et al., 2018), which we
+treat as out-of-domain (OOD) benchmarks.
+Language Models and Prompts.We evalu-
+ate Llama-3.1-8B-Instruct (Dubey et al., 2024)
+---
+Figure 3:(a)Correlation between initial answer diver-
+sity and dataset difficulty (measured by model accuracy)
+over 62 datasets (including 57 MMLU sub-tasks).(b)
+Relationship between dataset difficulty and debate per-
+---
+sity and dataset difficulty (measured by model accuracy)
+over 62 datasets (including 57 MMLU sub-tasks).(b)
+Relationship between dataset difficulty and debate per-
+formance gain. MAD tends to yield larger gains on
+---
+over 62 datasets (including 57 MMLU sub-tasks).(b)
+Relationship between dataset difficulty and debate per-
+formance gain. MAD tends to yield larger gains on
+more difficult datasets.
+
+======================================================================
+PAPER: 2026\MASPrism Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals.pdf
+======================================================================
+Total Pages: 12
+Key benchmark mentions found:
+---
+Qwen3-0.6B as the SLM,MASPrismachieves the best performance
+on three of the four evaluated subsets across Who&When and
+TRAIL, improving Top-1 accuracy on Who&When-HC by 33.41%
+over the best baseline. On TRAIL,MASPrismoutperforms strong
+---
+than decoded explanations or diagnostic judgments.
+We evaluateMASPrismin an oracle-free setting on two com-
+plementary benchmarks, Who&When and TRAIL. Who&When
+evaluates single-step root-cause identification, while TRAIL evalu-
+---
+We evaluateMASPrismin an oracle-free setting on two com-
+plementary benchmarks, Who&When and TRAIL. Who&When
+evaluates single-step root-cause identification, while TRAIL evalu-
+ates localization over multiple annotated error spans in long agent
+---
+plementary benchmarks, Who&When and TRAIL. Who&When
+evaluates single-step root-cause identification, while TRAIL evalu-
+ates localization over multiple annotated error spans in long agent
+traces. Using Qwen3-0.6B as the SLM,MASPrismachieves the best
+---
+traces. Using Qwen3-0.6B as the SLM,MASPrismachieves the best
+performance on three of the four evaluated subsets, improving
+Top-1 accuracy on Who&When-HC from 20.68% to 27.59% over the
+best baseline. On TRAIL,MASPrismachieves higher Location Ac-
+---
+alternatives beyond a single top prediction.
+• We evaluateMASPrismon Who&When and TRAIL, covering
+both single-step root-cause identification and multi-span
+error localization. Compared with existing state-of-the-art
+---
+MASPrism Conference acronym ’XX, June 03–05, 2026, Woodstock, NY
+4.1 Experiment Settings
+4.1.1 Datasets.We evaluateMASPrismon two complementary
+benchmarks, Who&When [49] and TRAIL [9], to assess its diag-
+---
+4.1 Experiment Settings
+4.1.1 Datasets.We evaluateMASPrismon two complementary
+benchmarks, Who&When [49] and TRAIL [9], to assess its diag-
+nostic capability across different trace lengths, task domains, and
+---
+4.1.1 Datasets.We evaluateMASPrismon two complementary
+benchmarks, Who&When [49] and TRAIL [9], to assess its diag-
+nostic capability across different trace lengths, task domains, and
+annotation structures. The Who&When benchmark comprises a
+---
+benchmarks, Who&When [49] and TRAIL [9], to assess its diag-
+nostic capability across different trace lengths, task domains, and
+annotation structures. The Who&When benchmark comprises a
+handcrafted subset derived from Magentic-One [12] and an auto-
+---
+nostic capability across different trace lengths, task domains, and
+annotation structures. The Who&When benchmark comprises a
+handcrafted subset derived from Magentic-One [12] and an auto-
+mated subset generated with CaptainAgent [34]. It provides anno-
+---
+including hierarchical and single-agent systems. Therefore, TRAIL
+evaluates whether a method can recover multiple failure-relevant
+locations from long traces that often exceed the context limits of
+standard models. This setting complements Who&When and tests
+---
+valuable for realistic debugging [48].
+4.1.2 Evaluation Metrics.We utilize benchmark-specific metrics
+to align with the distinct annotation structures of each dataset. For
+the Who&When benchmark, where each failed trace is mapped to
+---
+4.1.2 Evaluation Metrics.We utilize benchmark-specific metrics
+to align with the distinct annotation structures of each dataset. For
+the Who&When benchmark, where each failed trace is mapped to
+a unique root-cause step, we report Top-1 root-cause identification
+---
+to align with the distinct annotation structures of each dataset. For
+the Who&When benchmark, where each failed trace is mapped to
+a unique root-cause step, we report Top-1 root-cause identification
+accuracy. This metric represents the percentage of traces where the
+
+======================================================================
+PAPER: 2026\Rethinking Failure Attribution in Multi-Agent Systems A Multi-Perspective Benchmark and Evaluation.pdf
+======================================================================
+Total Pages: 14
+Key benchmark mentions found:
+---
+plored automating failure attribution in MAS [11, 13, 25, 31, 32, 34].
+A pioneering effort is Who&When [34], the first benchmark for fail-
+ure attribution in MAS, which labels each execution with a single,
+deterministic failure-inducing step for the task failure. Subsequent
+---
+Figure 1(a), where agents collaborate to address the user query. The
+Who&When dataset and subsequent works implicitly assume that
+the oracle of failure-inducing steps is deterministic, thereby only
+one failure step are decided during annotation process (Figure 1(b)).
+---
+tably, these findings contrast sharply with prior results reported in
+deterministic benchmarks such as Who&When, where LLM-based
+step-level failure attribution was shown to perform near random.
+Together, our results demonstrate that the limitations of LLMs in
+---
+causal failure patterns. Who&When [ 34] addresses these limita-
+tions by employing expert annotators to construct the benchmark
+dataset. Nevertheless, these benchmarks adopt a single-perspective
+formulation that assumes a deterministic oracle failure-inducing
+---
+tions. Specifically, we collect 289 logs from a total of 121 distinct
+MAS configurations and various tasks. For hand-crafted MAS, we
+use MAgenticOne [7]. For fully-automated MAS, we use CaptainA-
+gent [22]. For tasks, we use GAIA [ 14] and AssistantBench [30],
+---
+use MAgenticOne [7]. For fully-automated MAS, we use CaptainA-
+gent [22]. For tasks, we use GAIA [ 14] and AssistantBench [30],
+which are widely utilized to evaluate the agentic capabilities of
+LLM-based MAS.
+---
+gent [22]. For tasks, we use GAIA [ 14] and AssistantBench [30],
+which are widely utilized to evaluate the agentic capabilities of
+LLM-based MAS.
+As the first benchmark to address multi-perspective failure attri-
+---
+random baseline. These results stand in contrast to prior findings
+from deterministic benchmarks such as Who&When [34], which
+suggested that LLMs struggle with step-level failure attribution by
+exhibiting near-random performance.
+
+======================================================================
+PAPER: 2026\Trust-Aware Multi-Agent Traceability Confidence-Calibrated Knowledge Graphs for Consistent Software Artifact Management.pdf
+======================================================================
+Total Pages: 8
+Key benchmark mentions found:

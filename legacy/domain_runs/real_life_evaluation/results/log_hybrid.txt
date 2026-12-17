@@ -1,0 +1,8 @@
+# Benchmark Log — Mode: HYBRID
+# Timestamp: 2026-07-07T13:09:41.248582
+# Seeds: 3
+# Qualified Configurations: ['Config 3', 'Config 6', 'Config 7']
+
+[Config 3] success=1.000 ece=0.2844 latency=2.88s cost=$0.00064
+[Config 6] success=1.000 ece=0.2844 latency=2.81s cost=$0.00064
+[Config 7] success=1.000 ece=0.2844 latency=2.72s cost=$0.00064

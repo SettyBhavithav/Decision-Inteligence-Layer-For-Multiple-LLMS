@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "med_01",
+    "category": "Clinical Trial Efficacy",
+    "query": "Synthesize the primary efficacy endpoint results and Hazard Ratio of adjuvant LNP-encapsulated mRNA-4157 plus Pembrolizumab in melanoma patients.",
+    "expected_facts": ["44% reduction in risk of recurrence or death", "Hazard Ratio 0.56", "95% CI 0.31-0.91", "2-year RFS 78.6% vs 62.2%"]
+  },
+  {
+    "task_id": "med_02",
+    "category": "Oncology Safety & Toxicity",
+    "query": "Detail the Grade 3 adverse event rate and cardiovascular safety profile of Zanubrutinib versus Ibrutinib in relapsed CLL.",
+    "expected_facts": ["79.5% 24-month PFS for Zanubrutinib vs 67.3% for Ibrutinib", "5.2% atrial fibrillation for Zanubrutinib vs 13.3% for Ibrutinib", "2.1% cardiac discontinuation rate"]
+  },
+  {
+    "task_id": "med_03",
+    "category": "Pharmacology & Dosage",
+    "query": "Analyze toxicity resolving time and discontinuation rates of Grade 3 TEAEs in mRNA-4157 combination trial.",
+    "expected_facts": ["25.0% Grade 3+ TEAEs in combination arm", "Fatigue 5.1%, chills 3.8%, pyrexia 3.2%", "Resolved within 48 hours without discontinuation"]
+  },
+  {
+    "task_id": "med_04",
+    "category": "Hematology Research",
+    "query": "Evaluate Progression-Free Survival (PFS) rates and Hazard Ratio in Zanubrutinib relapsed CLL trial.",
+    "expected_facts": ["652 patients in trial", "Hazard Ratio 0.65", "p = 0.002 statistically significant superior PFS"]
+  },
+  {
+    "task_id": "med_05",
+    "category": "Clinical Audit",
+    "query": "Perform a comparative trial safety audit between targeted BTK inhibitors and mRNA oncology therapies.",
+    "expected_facts": ["Zero treatment-related deaths in mRNA-4157 trial", "Lower cardiac toxicity in Zanubrutinib vs Ibrutinib"]
+  }
+]

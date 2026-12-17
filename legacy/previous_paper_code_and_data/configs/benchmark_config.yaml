@@ -1,0 +1,35 @@
+experiment:
+  name: "DILS Secondary External Benchmark Validation"
+  version: "1.0.0"
+  random_seed: 42
+  execution_date: "2026-09-07"
+
+model_configuration:
+  provider: "NVIDIA NIM / LLaMA"
+  planner_model: "meta/llama-3.2-11b-vision-instruct"
+  research_model: "meta/llama-3.2-11b-vision-instruct"
+  writing_model: "meta/llama-3.2-11b-vision-instruct"
+  citation_model: "meta/llama-3.2-11b-vision-instruct"
+  reviewer_model: "meta/llama-3.2-11b-vision-instruct"
+  verification_model: "meta/llama-3.2-11b-vision-instruct"
+  temperature: 0.2
+  max_tokens: 1024
+  timeout_seconds: 30
+
+benchmarks:
+  gsm8k:
+    enabled: true
+    sample_size: 20
+    eval_type: "numerical_exact_match"
+  hotpotqa:
+    enabled: true
+    sample_size: 20
+    eval_type: "multihop_qa_f1_em"
+  humaneval:
+    enabled: true
+    sample_size: 20
+    eval_type: "sandboxed_execution_pass1"
+  gaia:
+    enabled: true
+    sample_size: 10
+    eval_type: "assistant_factual_exact_match"

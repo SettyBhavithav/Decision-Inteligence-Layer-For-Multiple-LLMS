@@ -1,0 +1,684 @@
+{
+  "cost_by_benchmark": {
+    "gsm8k": {
+      "mode": [
+        "independent_candidate"
+      ],
+      "baseline_latency_s": 38.942,
+      "dils_latency_s": 27.942,
+      "baseline_calls": 2.0,
+      "dils_logged_calls": 2.0166666666666666,
+      "retry_rate": 0.2
+    },
+    "hotpotqa": {
+      "mode": [
+        "independent_candidate"
+      ],
+      "baseline_latency_s": 80.09117499999999,
+      "dils_latency_s": 115.96949999999997,
+      "baseline_calls": 2.0,
+      "dils_logged_calls": 2.8,
+      "retry_rate": 0.8
+    },
+    "humaneval": {
+      "mode": [
+        "supervise_baseline_output"
+      ],
+      "baseline_latency_s": 68.28669999999998,
+      "dils_latency_s": 17.981099999999994,
+      "baseline_calls": 2.0,
+      "dils_logged_calls": 1.3,
+      "retry_rate": 0.3
+    },
+    "mmlu": {
+      "mode": [
+        "supervise_baseline_output"
+      ],
+      "baseline_latency_s": 66.51901666666667,
+      "dils_latency_s": 25.103583333333333,
+      "baseline_calls": 2.0,
+      "dils_logged_calls": 1.2,
+      "retry_rate": 0.2
+    }
+  },
+  "repeat_humaneval_llama": {
+    "baseline": {
+      "same_outcome_tasks": 18,
+      "n": 20
+    },
+    "dils": {
+      "same_outcome_tasks": 18,
+      "n": 20
+    }
+  },
+  "gain_mechanism": {
+    "overall": {
+      "gain_without_retry": 7,
+      "gain_after_retry": 15,
+      "loss_after_retry": 5,
+      "gain_where_baseline_lacked_final_answer_line": 5,
+      "loss_without_retry": 2
+    },
+    "by_benchmark": {
+      "gsm8k": {
+        "gain_without_retry": 7
+      },
+      "humaneval": {
+        "gain_after_retry": 4
+      },
+      "mmlu": {
+        "gain_after_retry": 2
+      },
+      "hotpotqa": {
+        "gain_after_retry": 9
+      }
+    }
+  },
+  "excluded_cells": [
+    "homogeneous_llama11b/hotpotqa"
+  ],
+  "rescore_mismatches": [],
+  "cells": {
+    "homogeneous_llama11b/gsm8k": {
+      "suite": "homogeneous_llama11b",
+      "benchmark": "gsm8k",
+      "n": 20,
+      "worker_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "None"
+      ],
+      "dils_mode": "independent_candidate",
+      "baseline_correct": 15,
+      "dils_correct": 18,
+      "baseline_acc": 0.75,
+      "dils_acc": 0.9,
+      "gain_wrong_to_right": 3,
+      "loss_right_to_wrong": 0,
+      "both_correct": 15,
+      "both_wrong": 2,
+      "mcnemar_exact_p": 0.25,
+      "verification_status": {
+        "ACCEPT_CONFIDENT": 4,
+        "ACCEPT": 16
+      },
+      "retried": 0,
+      "retried_and_correct": 0,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 24.22115,
+      "dils_mean_latency_s": 10.833650000000002,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.8
+    },
+    "homogeneous_llama11b/humaneval": {
+      "suite": "homogeneous_llama11b",
+      "benchmark": "humaneval",
+      "n": 20,
+      "worker_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 14,
+      "dils_correct": 15,
+      "baseline_acc": 0.7,
+      "dils_acc": 0.75,
+      "gain_wrong_to_right": 1,
+      "loss_right_to_wrong": 0,
+      "both_correct": 14,
+      "both_wrong": 5,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "RETRY_UNVERIFIED": 4,
+        "ACCEPT": 15,
+        "RECOVERED_RETRY": 1
+      },
+      "retried": 5,
+      "retried_and_correct": 1,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 18.904500000000002,
+      "dils_mean_latency_s": 2.5067999999999993,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.25,
+      "gate_rejected": 5,
+      "gate_rejected_initial_wrong": 5,
+      "gate_rejected_initial_right": 0,
+      "gate_accepted": 15,
+      "gate_accepted_initial_wrong": 1
+    },
+    "homogeneous_llama11b/mmlu": {
+      "suite": "homogeneous_llama11b",
+      "benchmark": "mmlu",
+      "n": 20,
+      "worker_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 9,
+      "dils_correct": 9,
+      "baseline_acc": 0.45,
+      "dils_acc": 0.45,
+      "gain_wrong_to_right": 1,
+      "loss_right_to_wrong": 1,
+      "both_correct": 8,
+      "both_wrong": 10,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "RECOVERED_RETRY": 2,
+        "RETRY_UNVERIFIED": 4,
+        "ACCEPT": 14
+      },
+      "retried": 6,
+      "retried_and_correct": 2,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 72.2493,
+      "dils_mean_latency_s": 18.903699999999997,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.3,
+      "gate_rejected": 6,
+      "gate_rejected_initial_wrong": 4,
+      "gate_rejected_initial_right": 2,
+      "gate_accepted": 14,
+      "gate_accepted_initial_wrong": 7
+    },
+    "homogeneous_nemotron30b/gsm8k": {
+      "suite": "homogeneous_nemotron30b",
+      "benchmark": "gsm8k",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "baseline_reviewer_model": [
+        "None"
+      ],
+      "dils_mode": "independent_candidate",
+      "baseline_correct": 16,
+      "dils_correct": 18,
+      "baseline_acc": 0.8,
+      "dils_acc": 0.9,
+      "gain_wrong_to_right": 2,
+      "loss_right_to_wrong": 0,
+      "both_correct": 16,
+      "both_wrong": 2,
+      "mcnemar_exact_p": 0.5,
+      "verification_status": {
+        "ACCEPT": 6,
+        "RECOVERED_RETRY": 9,
+        "ACCEPT_CONFIDENT": 4,
+        "REJECT": 1
+      },
+      "retried": 10,
+      "retried_and_correct": 9,
+      "dils_errors": 1,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 44.966249999999995,
+      "dils_mean_latency_s": 42.048899999999996,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 2.3
+    },
+    "homogeneous_nemotron30b/hotpotqa": {
+      "suite": "homogeneous_nemotron30b",
+      "benchmark": "hotpotqa",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "baseline_reviewer_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "dils_mode": "independent_candidate",
+      "baseline_correct": 11,
+      "dils_correct": 11,
+      "baseline_acc": 0.55,
+      "dils_acc": 0.55,
+      "gain_wrong_to_right": 2,
+      "loss_right_to_wrong": 2,
+      "both_correct": 9,
+      "both_wrong": 7,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "RECOVERED_RETRY": 15,
+        "ACCEPT": 5
+      },
+      "retried": 15,
+      "retried_and_correct": 10,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 83.66145,
+      "dils_mean_latency_s": 120.5719,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 2.75
+    },
+    "homogeneous_nemotron30b/humaneval": {
+      "suite": "homogeneous_nemotron30b",
+      "benchmark": "humaneval",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "baseline_reviewer_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 7,
+      "dils_correct": 9,
+      "baseline_acc": 0.35,
+      "dils_acc": 0.45,
+      "gain_wrong_to_right": 2,
+      "loss_right_to_wrong": 0,
+      "both_correct": 7,
+      "both_wrong": 11,
+      "mcnemar_exact_p": 0.5,
+      "verification_status": {
+        "ACCEPT": 14,
+        "RECOVERED_RETRY": 6
+      },
+      "retried": 6,
+      "retried_and_correct": 2,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 115.61229999999998,
+      "dils_mean_latency_s": 31.71399999999999,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.3,
+      "gate_rejected": 6,
+      "gate_rejected_initial_wrong": 6,
+      "gate_rejected_initial_right": 0,
+      "gate_accepted": 14,
+      "gate_accepted_initial_wrong": 7
+    },
+    "homogeneous_nemotron30b/mmlu": {
+      "suite": "homogeneous_nemotron30b",
+      "benchmark": "mmlu",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "baseline_reviewer_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 11,
+      "dils_correct": 11,
+      "baseline_acc": 0.55,
+      "dils_acc": 0.55,
+      "gain_wrong_to_right": 0,
+      "loss_right_to_wrong": 0,
+      "both_correct": 11,
+      "both_wrong": 9,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "ACCEPT": 19,
+        "RECOVERED_RETRY": 1
+      },
+      "retried": 1,
+      "retried_and_correct": 0,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 72.68315,
+      "dils_mean_latency_s": 31.7231,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.05,
+      "gate_rejected": 1,
+      "gate_rejected_initial_wrong": 1,
+      "gate_rejected_initial_right": 0,
+      "gate_accepted": 19,
+      "gate_accepted_initial_wrong": 8
+    },
+    "heterogeneous_mixed/gsm8k": {
+      "suite": "heterogeneous_mixed",
+      "benchmark": "gsm8k",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "dils_mode": "independent_candidate",
+      "baseline_correct": 17,
+      "dils_correct": 18,
+      "baseline_acc": 0.85,
+      "dils_acc": 0.9,
+      "gain_wrong_to_right": 2,
+      "loss_right_to_wrong": 1,
+      "both_correct": 16,
+      "both_wrong": 1,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "ACCEPT": 15,
+        "RECOVERED_RETRY": 2,
+        "ACCEPT_CONFIDENT": 3
+      },
+      "retried": 2,
+      "retried_and_correct": 2,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 47.63859999999999,
+      "dils_mean_latency_s": 30.943449999999995,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.95
+    },
+    "heterogeneous_mixed/hotpotqa": {
+      "suite": "heterogeneous_mixed",
+      "benchmark": "hotpotqa",
+      "n": 20,
+      "worker_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "verifier_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "baseline_reviewer_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "dils_mode": "independent_candidate",
+      "baseline_correct": 8,
+      "dils_correct": 13,
+      "baseline_acc": 0.4,
+      "dils_acc": 0.65,
+      "gain_wrong_to_right": 7,
+      "loss_right_to_wrong": 2,
+      "both_correct": 6,
+      "both_wrong": 5,
+      "mcnemar_exact_p": 0.1796875,
+      "verification_status": {
+        "RECOVERED_RETRY": 17,
+        "ACCEPT": 3
+      },
+      "retried": 17,
+      "retried_and_correct": 12,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 76.5209,
+      "dils_mean_latency_s": 111.36709999999997,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 2.85
+    },
+    "heterogeneous_mixed/humaneval": {
+      "suite": "heterogeneous_mixed",
+      "benchmark": "humaneval",
+      "n": 20,
+      "worker_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 14,
+      "dils_correct": 15,
+      "baseline_acc": 0.7,
+      "dils_acc": 0.75,
+      "gain_wrong_to_right": 1,
+      "loss_right_to_wrong": 0,
+      "both_correct": 14,
+      "both_wrong": 5,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "RETRY_UNVERIFIED": 6,
+        "ACCEPT": 13,
+        "RECOVERED_RETRY": 1
+      },
+      "retried": 7,
+      "retried_and_correct": 2,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 70.34329999999999,
+      "dils_mean_latency_s": 19.722499999999993,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.35,
+      "gate_rejected": 7,
+      "gate_rejected_initial_wrong": 6,
+      "gate_rejected_initial_right": 1,
+      "gate_accepted": 13,
+      "gate_accepted_initial_wrong": 0
+    },
+    "heterogeneous_mixed/mmlu": {
+      "suite": "heterogeneous_mixed",
+      "benchmark": "mmlu",
+      "n": 20,
+      "worker_model": [
+        "nvidia/nemotron-3.5-lightning-30b-a3b"
+      ],
+      "verifier_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "baseline_reviewer_model": [
+        "meta/llama-3.2-11b-vision-instruct"
+      ],
+      "dils_mode": "supervise_baseline_output",
+      "baseline_correct": 17,
+      "dils_correct": 17,
+      "baseline_acc": 0.85,
+      "dils_acc": 0.85,
+      "gain_wrong_to_right": 1,
+      "loss_right_to_wrong": 1,
+      "both_correct": 16,
+      "both_wrong": 2,
+      "mcnemar_exact_p": 1.0,
+      "verification_status": {
+        "ACCEPT": 15,
+        "RECOVERED_RETRY": 2,
+        "RETRY_UNVERIFIED": 3
+      },
+      "retried": 5,
+      "retried_and_correct": 3,
+      "dils_errors": 0,
+      "baseline_errors": 0,
+      "baseline_mean_latency_s": 54.6246,
+      "dils_mean_latency_s": 24.68395,
+      "baseline_mean_calls": 2.0,
+      "dils_mean_logged_calls": 1.25,
+      "gate_rejected": 5,
+      "gate_rejected_initial_wrong": 2,
+      "gate_rejected_initial_right": 3,
+      "gate_accepted": 15,
+      "gate_accepted_initial_wrong": 1
+    }
+  },
+  "pooled_by_benchmark": {
+    "gsm8k": {
+      "suites": 3,
+      "n_pairs": 60,
+      "baseline_correct": 48,
+      "dils_correct": 54,
+      "baseline_acc": 0.8,
+      "dils_acc": 0.9,
+      "baseline_wilson95": [
+        0.6821795390818299,
+        0.8817161026314104
+      ],
+      "dils_wilson95": [
+        0.7985030550748896,
+        0.9533578005427642
+      ],
+      "gain": 7,
+      "loss": 1,
+      "mcnemar_exact_p_pooled": 0.0703125
+    },
+    "hotpotqa": {
+      "suites": 2,
+      "n_pairs": 40,
+      "baseline_correct": 19,
+      "dils_correct": 24,
+      "baseline_acc": 0.475,
+      "dils_acc": 0.6,
+      "baseline_wilson95": [
+        0.32935229550181694,
+        0.6250289314607027
+      ],
+      "dils_wilson95": [
+        0.445956198273935,
+        0.7365188938759863
+      ],
+      "gain": 9,
+      "loss": 4,
+      "mcnemar_exact_p_pooled": 0.266845703125
+    },
+    "humaneval": {
+      "suites": 3,
+      "n_pairs": 60,
+      "baseline_correct": 35,
+      "dils_correct": 39,
+      "baseline_acc": 0.5833333333333334,
+      "dils_acc": 0.65,
+      "baseline_wilson95": [
+        0.45727854313239624,
+        0.6993591351212818
+      ],
+      "dils_wilson95": [
+        0.5236238380947751,
+        0.7583239827618451
+      ],
+      "gain": 4,
+      "loss": 0,
+      "mcnemar_exact_p_pooled": 0.125
+    },
+    "mmlu": {
+      "suites": 3,
+      "n_pairs": 60,
+      "baseline_correct": 37,
+      "dils_correct": 37,
+      "baseline_acc": 0.6166666666666667,
+      "dils_acc": 0.6166666666666667,
+      "baseline_wilson95": [
+        0.4901736454040315,
+        0.7291191041511176
+      ],
+      "dils_wilson95": [
+        0.4901736454040315,
+        0.7291191041511176
+      ],
+      "gain": 2,
+      "loss": 2,
+      "mcnemar_exact_p_pooled": 1.0
+    }
+  },
+  "overall": {
+    "cells": 11,
+    "n_pairs": 220,
+    "baseline_correct": 139,
+    "dils_correct": 154,
+    "gain": 22,
+    "loss": 7,
+    "mcnemar_exact_p_pooled": 0.008130058646202087,
+    "baseline_acc": 0.6318181818181818,
+    "dils_acc": 0.7
+  },
+  "gate_supervision_mode": {
+    "gate_rejected": 30,
+    "gate_rejected_initial_wrong": 24,
+    "gate_rejected_initial_right": 6,
+    "gate_accepted": 90,
+    "gate_accepted_initial_wrong": 24,
+    "gain_wrong_to_right": 6,
+    "loss_right_to_wrong": 2,
+    "cells": [
+      "homogeneous_llama11b/humaneval",
+      "homogeneous_llama11b/mmlu",
+      "homogeneous_nemotron30b/humaneval",
+      "homogeneous_nemotron30b/mmlu",
+      "heterogeneous_mixed/humaneval",
+      "heterogeneous_mixed/mmlu"
+    ],
+    "initial_wrong_total": 48,
+    "by_benchmark": {
+      "humaneval": {
+        "gate_rejected": 18,
+        "gate_rejected_initial_wrong": 17,
+        "gate_rejected_initial_right": 1,
+        "gate_accepted": 42,
+        "gate_accepted_initial_wrong": 8
+      },
+      "mmlu": {
+        "gate_rejected": 12,
+        "gate_rejected_initial_wrong": 7,
+        "gate_rejected_initial_right": 5,
+        "gate_accepted": 48,
+        "gate_accepted_initial_wrong": 16
+      }
+    }
+  },
+  "dils_confidence_diagnostics": {
+    "n": 219,
+    "mean_conf": 0.9150178082191772,
+    "accuracy": 0.7031963470319634,
+    "ece_10bin": 0.2118214611872151,
+    "brier": 0.2520961408675799,
+    "auroc": 0.5604895104895105,
+    "min_conf": 0.7953,
+    "max_conf": 0.95,
+    "share_conf_ge_0_8": 0.9954337899543378,
+    "per_benchmark": {
+      "gsm8k": {
+        "n": 59,
+        "mean_conf": 0.9213745762711864,
+        "acc": 0.9152542372881356,
+        "ece_10bin": 0.010211864406779535,
+        "brier": 0.07677489745762711,
+        "auroc": 0.6055555555555555
+      },
+      "humaneval": {
+        "n": 60,
+        "mean_conf": 0.905611666666667,
+        "acc": 0.65,
+        "ece_10bin": 0.25561166666666685,
+        "brier": 0.29887279483333334,
+        "auroc": 0.34676434676434675
+      },
+      "mmlu": {
+        "n": 60,
+        "mean_conf": 0.9083333333333333,
+        "acc": 0.6166666666666667,
+        "ece_10bin": 0.29166666666666674,
+        "brier": 0.31737350766666683,
+        "auroc": 0.6474735605170387
+      },
+      "hotpotqa": {
+        "n": 40,
+        "mean_conf": 0.9297775000000001,
+        "acc": 0.6,
+        "ece_10bin": 0.3297774999999996,
+        "brier": 0.34261394374999987,
+        "auroc": 0.59765625
+      }
+    }
+  }
+}

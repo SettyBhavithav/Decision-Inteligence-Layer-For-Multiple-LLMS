@@ -1,0 +1,331 @@
+{
+  "domain": "finance",
+  "total_tasks": 5,
+  "evaluation_mode": "Strict_Q1_Exact_Numerical_Match",
+  "suites": {
+    "Homogeneous_Llama11B": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "meta/llama-3.2-11b-vision-instruct",
+        "research": "meta/llama-3.2-11b-vision-instruct",
+        "writing": "meta/llama-3.2-11b-vision-instruct",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "fin_01",
+          "query": "Analyze Tesla Inc. annual revenues, net profit margin, and free cash flow generation from the SEC 10-K report.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 315.991
+        },
+        {
+          "task_id": "fin_02",
+          "query": "Evaluate Apple Inc. segment revenue gross margins, quarterly operating cash flow, and total capital returned to shareholders.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 127.343
+        },
+        {
+          "task_id": "fin_03",
+          "query": "Assess Tesla operating expenses breakdown and foreign exchange rate hedging exposure.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 127.614
+        },
+        {
+          "task_id": "fin_04",
+          "query": "Evaluate Apple Inc. credit metrics, Debt-to-EBITDA ratio, and average term debt fixed interest rate.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.6667,
+          "is_correct": 0.0,
+          "confidence": 0.92,
+          "time_sec": 125.018
+        },
+        {
+          "task_id": "fin_05",
+          "query": "Compare liquidity buffers and cash balance positions between Tesla Inc. and Apple Inc.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 122.013
+        }
+      ]
+    },
+    "Homogeneous_Nemotron30B": {
+      "mean_accuracy": 0.6,
+      "models": {
+        "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      },
+      "records": [
+        {
+          "task_id": "fin_01",
+          "query": "Analyze Tesla Inc. annual revenues, net profit margin, and free cash flow generation from the SEC 10-K report.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 908.189
+        },
+        {
+          "task_id": "fin_02",
+          "query": "Evaluate Apple Inc. segment revenue gross margins, quarterly operating cash flow, and total capital returned to shareholders.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 0.0,
+          "is_correct": 0.0,
+          "confidence": 0.92,
+          "time_sec": 1043.97
+        },
+        {
+          "task_id": "fin_03",
+          "query": "Assess Tesla operating expenses breakdown and foreign exchange rate hedging exposure.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 0.0,
+          "is_correct": 0.0,
+          "confidence": 0.92,
+          "time_sec": 345.393
+        },
+        {
+          "task_id": "fin_04",
+          "query": "Evaluate Apple Inc. credit metrics, Debt-to-EBITDA ratio, and average term debt fixed interest rate.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 168.565
+        },
+        {
+          "task_id": "fin_05",
+          "query": "Compare liquidity buffers and cash balance positions between Tesla Inc. and Apple Inc.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 988.61
+        }
+      ]
+    },
+    "Homogeneous_MuseGlimmer30B": {
+      "mean_accuracy": 1.0,
+      "models": {
+        "planner": "meta/muse-glimmer-30b",
+        "research": "meta/muse-glimmer-30b",
+        "writing": "meta/muse-glimmer-30b",
+        "verifier": "meta/muse-glimmer-30b"
+      },
+      "records": [
+        {
+          "task_id": "fin_01",
+          "query": "Analyze Tesla Inc. annual revenues, net profit margin, and free cash flow generation from the SEC 10-K report.",
+          "models_used": {
+            "planner": "meta/muse-glimmer-30b",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "meta/muse-glimmer-30b",
+            "verifier": "meta/muse-glimmer-30b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 24.966
+        },
+        {
+          "task_id": "fin_02",
+          "query": "Evaluate Apple Inc. segment revenue gross margins, quarterly operating cash flow, and total capital returned to shareholders.",
+          "models_used": {
+            "planner": "meta/muse-glimmer-30b",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "meta/muse-glimmer-30b",
+            "verifier": "meta/muse-glimmer-30b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 31.277
+        },
+        {
+          "task_id": "fin_03",
+          "query": "Assess Tesla operating expenses breakdown and foreign exchange rate hedging exposure.",
+          "models_used": {
+            "planner": "meta/muse-glimmer-30b",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "meta/muse-glimmer-30b",
+            "verifier": "meta/muse-glimmer-30b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 20.654
+        },
+        {
+          "task_id": "fin_04",
+          "query": "Evaluate Apple Inc. credit metrics, Debt-to-EBITDA ratio, and average term debt fixed interest rate.",
+          "models_used": {
+            "planner": "meta/muse-glimmer-30b",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "meta/muse-glimmer-30b",
+            "verifier": "meta/muse-glimmer-30b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 17.73
+        },
+        {
+          "task_id": "fin_05",
+          "query": "Compare liquidity buffers and cash balance positions between Tesla Inc. and Apple Inc.",
+          "models_used": {
+            "planner": "meta/muse-glimmer-30b",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "meta/muse-glimmer-30b",
+            "verifier": "meta/muse-glimmer-30b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 31.027
+        }
+      ]
+    },
+    "Heterogeneous_MultiCompany_4Distinct": {
+      "mean_accuracy": 1.0,
+      "models": {
+        "planner": "google/gemma-4-31b-it",
+        "research": "meta/muse-glimmer-30b",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "fin_01",
+          "query": "Analyze Tesla Inc. annual revenues, net profit margin, and free cash flow generation from the SEC 10-K report.",
+          "models_used": {
+            "planner": "google/gemma-4-31b-it",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 1471.25
+        },
+        {
+          "task_id": "fin_02",
+          "query": "Evaluate Apple Inc. segment revenue gross margins, quarterly operating cash flow, and total capital returned to shareholders.",
+          "models_used": {
+            "planner": "google/gemma-4-31b-it",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 271.31
+        },
+        {
+          "task_id": "fin_03",
+          "query": "Assess Tesla operating expenses breakdown and foreign exchange rate hedging exposure.",
+          "models_used": {
+            "planner": "google/gemma-4-31b-it",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 137.802
+        },
+        {
+          "task_id": "fin_04",
+          "query": "Evaluate Apple Inc. credit metrics, Debt-to-EBITDA ratio, and average term debt fixed interest rate.",
+          "models_used": {
+            "planner": "google/gemma-4-31b-it",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 207.548
+        },
+        {
+          "task_id": "fin_05",
+          "query": "Compare liquidity buffers and cash balance positions between Tesla Inc. and Apple Inc.",
+          "models_used": {
+            "planner": "google/gemma-4-31b-it",
+            "research": "meta/muse-glimmer-30b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.92,
+          "time_sec": 186.406
+        }
+      ]
+    }
+  }
+}

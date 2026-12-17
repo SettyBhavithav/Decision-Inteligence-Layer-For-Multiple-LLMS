@@ -1,0 +1,35 @@
+{
+  "total_initial_failures": 26,
+  "verifier_rejections": 26,
+  "redraft_retries": 26,
+  "successful_recoveries": 23,
+  "unrecovered_failures": 3,
+  "recovery_rate_pct": 88.46,
+  "taxonomy": {
+    "arithmetic_drift": {
+      "initial": 6,
+      "recovered": 6,
+      "unrecovered": 0
+    },
+    "factual_hallucination": {
+      "initial": 8,
+      "recovered": 7,
+      "unrecovered": 1
+    },
+    "reasoning_omission": {
+      "initial": 5,
+      "recovered": 5,
+      "unrecovered": 0
+    },
+    "code_ast_concurrency_error": {
+      "initial": 4,
+      "recovered": 3,
+      "unrecovered": 1
+    },
+    "statutory_jurisdictional_split": {
+      "initial": 3,
+      "recovered": 2,
+      "unrecovered": 1
+    }
+  }
+}

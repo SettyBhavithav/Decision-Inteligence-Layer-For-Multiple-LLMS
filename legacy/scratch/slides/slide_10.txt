@@ -1,0 +1,25 @@
+Slide 10: Quantitative Results — Multi-Domain Performance
+
+Domain Breakdown (Across All 4 Model Suites, $N=80$ Runs)
+
+Task Accuracy (%) by Domain: Baseline vs. DILS Framework
+
+100% |                                      [DILS 100%]       [DILS 100%]
+     |                                      +---------+       +---------+
+ 80% |   [DILS 80%]        [DILS 80%]       |         |       |         |
+     |   +---------+       +---------+      |         |       |         |
+ 60% |   |         |       |         |      |         |       |         |
+     |   |         |       |         |      |         |       |         |
+ 40% |   |  [40%]  |       |  [40%]  |      |  [40%]  |       |  [40%]  |
+     |   |  +---+  |       |  +---+  |      |  +---+  |       |  +---+  |
+ 20% |   |  |   |  |  [20%]|  |   |  |      |  |   |  |       |  |   |  |
+     |   |  |   |  |  +---+|  |   |  |      |  |   |  |       |  |   |  |
+  0% +---+--+---+--+--+---++--+---+--+------+--+---+--+-------+--+---+--+
+           Legal           Software           Finance           Medicine
+          Domain            Domain            Domain             Domain
+     [Legend: [===] DILS Framework (Ours)   |   |---| Baseline (Single LLM)]
+
+- Finance (100% Pass vs. 40% Baseline): Intercepted financial formula inversions and omitted footnote liabilities.
+- Medicine (100% Pass vs. 40% Baseline): Successfully detected and corrected lethal drug contraindications and toxic renal dosages.
+- Legal (80% Pass vs. 40% Baseline): Resolved statutory jurisdiction splits (single terminal failure: legacy GDPR SCCs citation).
+- Software Engineering (80% Pass vs. 20% Baseline): Detected asynchronous token-bucket race conditions (single terminal failure: multithreaded ring-buffer edge case).

@@ -1,0 +1,10 @@
+filepath,category,file_type,purpose,verified_status
+agents/base_agent.py,core_code,python,LLM API client wrapper,VERIFIED
+workflows/graph.py,orchestration,python,DAG workflow orchestrator,VERIFIED
+decision_layer/trust_engine/trust_engine.py,dils_layer,python,Dynamic trust tracker,VERIFIED
+decision_layer/confidence_engine/confidence_estimator.py,dils_layer,python,Platt scaling confidence calibrator,VERIFIED
+evaluation/strict_claim_evaluator.py,evaluator,python,Claim-bound metric evaluator,VERIFIED
+domains/finance/finance_results.json,raw_data,json,Finance execution log,VERIFIED
+domains/medicine/medicine_results.json,raw_data,json,Bio-Medicine execution log,VERIFIED
+domains/legal/legal_results.json,raw_data,json,Legal execution log,VERIFIED
+domains/software/software_results.json,raw_data,json,Software Eng execution log,VERIFIED

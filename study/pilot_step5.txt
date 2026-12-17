@@ -1,0 +1,5 @@
+12 (model, item) pairs x 11 calls = 132 API calls
+started 09:40:05, 4 NVIDIA keys, limit 35 requests/min per key
+  10/12 items done  09:43:02  elapsed 3 min, about 1 min left
+  12/12 items done  09:43:28  elapsed 3 min, about 0 min left
+done. failed calls (scored as wrong): 0

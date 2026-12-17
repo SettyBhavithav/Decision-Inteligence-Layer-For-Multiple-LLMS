@@ -1,0 +1,28 @@
+Slide 8: Experimental Setup & Benchmark Protocol
+
+Rigorous, Publication-Standard Design
+
+Primary Domain Benchmark ($N=20$ Complex Tasks, 65 Atomic Claims):
+
+Finance (5 tasks): Multi-year DCF valuation, balance sheet audits, Black-Scholes Greeks, SEC 10-K impairment, CDS spreads.
+
+Medicine (5 tasks): Warfarin-Fluconazole contraindication, Stage 4 CKD renal dosing, ACS dual-antiplatelet protocol, extravasation emergency, Fabry disease biomarkers.
+
+Legal (5 tasks): ADA state vs. federal statutory conflict, Force Majeure doctrines, Sherman Act antitrust power, GDPR Cross-Border SCCs, Patent equivalents doctrine.
+
+Software Engineering (5 tasks): Redis Redlock distributed lease, thread-safe ring buffer, SQL AST parameterization, WebSocket token bucket rate limiting, graph cycle deadlocks.
+
+Canonical External Benchmarks ($N=180$ Runs across 3 Ensembles):
+
+GSM8K ($N=60$): Multi-step grade school mathematical reasoning.
+
+HotpotQA ($N=60$): Multi-hop reasoning with adversarial distractor rejection.
+
+HumanEval ($N=60$): Functional Python algorithmic code generation.
+
+Model Ensembles Evaluated ($N=80$ Domain Executions):
+
+Homogeneous Llama-3.2-11B ($N=20$), Homogeneous Nemotron-30B ($N=20$), Homogeneous Suite 3 ($N=20$), Heterogeneous Multi-Company ($N=20$).
+
+Data Authenticity Standard: 100% Real API executions, zero mock data, fixed seeds ($S \in {42, 123}$), temperature $T=0.2$.
+

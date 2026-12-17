@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "5abdf12255429976d4830a2f",
+    "question": "The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?",
+    "answer": "Bob Seger",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Against the Wind (album)",
+        "Bob Seger"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Ride Out (album)",
+        "10 Hronia Mazi",
+        "Bob Seger",
+        "Against the Wind (album)",
+        "Gary Cherone",
+        "Mark Britten",
+        "Freudiana",
+        "Anggun discography",
+        "Stranger in Town (album)",
+        "Heaven Knows (Robert Plant song)"
+      ],
+      "sentences": [
+        [
+          "Ride Out is the seventeenth studio album by American rock singer\u2013songwriter Bob Seger.",
+          " The album was released on October 14, 2014.",
+          " Although Seger had previously stated that this may be his final album, a followup album entitled \"I Knew You When\" will be released on November 17, 2017."
+        ],
+        [
+          "10 H.M. (Short for 10 Hronia Mazi, Greek: \"10 \u03a7\u03c1\u03cc\u03bd\u03b9\u03b1 \u039c\u03b1\u03b6\u03af\"; English: \"10 Years Together\") is an album released by Greek singer Despina Vandi starting on December 6, 2007.",
+          " It is her 12th album from the beginning of her career, and her 10th album with Phoebus.",
+          " It is also her first studio album of new material since her 2004 release of \"Stin Avli Tou Paradisou\".",
+          " The album is dedicated to the 10-year collaboration with Phoebus and features a track of the same name.",
+          " The album is a triple CD, with the first CD containing pop/rock songs, the second CD containing Modern Laika songs and third CD containing new remixes of older songs.",
+          " The album is completely written and produced by Phoebus and released by Heaven Music.",
+          " The main sponsor is WIND Hellas."
+        ],
+        [
+          "Robert Clark Seger ( , born May 6, 1945) is an American singer-songwriter, guitarist and pianist.",
+          " As a locally successful Detroit-area artist, he performed and recorded as Bob Seger and the Last Heard and Bob Seger System throughout the 1960s.",
+          " By the early 1970s, he had dropped the 'System' from his recordings and continued to strive for broader success with various other bands.",
+          " In 1973, he put together the Silver Bullet Band, with a group of Detroit-area musicians, with whom he became most successful on the national level with the album \"Live Bullet\" (1976), recorded live with the Silver Bullet Band in 1975 at Cobo Hall in Detroit, Michigan.",
+          " In 1976, he achieved a national breakout with the studio album \"Night Moves\".",
+          " On his studio albums, he also worked extensively with the Alabama-based Muscle Shoals Rhythm Section, which appeared on several of Seger's best-selling singles and albums."
+        ],
+        [
+          "Against the Wind is the eleventh album by American rock singer Bob Seger and his fourth with the Silver Bullet Band.",
+          " It was released in February 1980.",
+          " It is Seger's only number-one album to date, spending six weeks at the top of the \"Billboard\" Top LPs chart, knocking Pink Floyd's \"The Wall\" from the top spot."
+        ],
+        [
+          "Gary Francis Caine Cherone ( ; born July 26, 1961) is an American rock singer and songwriter.",
+          " He is best known for his work as the lead vocalist of the Boston rock group Extreme, as well as his short stint as the lead vocalist for Van Halen on their 11th album \"Van Halen III\" and subsequent tour.",
+          " In recent years he has released solo recordings.",
+          " In 2007, he reunited with Extreme."
+        ],
+        [
+          "Mark Britten is an American comedian from Arlington, Texas, whose chosen stage name is \"The Chinaman\".",
+          " Born of a Chinese-American mother and a Caucasian father, his act employs material from his \"dysfunctional background\" and skews ethnic stereotypes of all kinds.",
+          " He has been a performing stand-up comic for ten years, and is known for his voice impersonations, parodies of rock singers and other vocalists and biting anecdotes about the foibles of ethnic and cultural stereotypes. \"",
+          "The Austin Chronicle\" describes him as \"a rock star trapped in a comic\u2019s body.\"",
+          " He is a member of the American Federation of Television and Radio Artists."
+        ],
+        [
+          "Freudiana was to be the 11th album by The Alan Parsons Project, but during its development, Eric Woolfson had creative differences with Alan Parsons, and decided to turn the album into a rock opera.",
+          " It was released as simply \"Freudiana,\" and is known as the \"unofficial\" Alan Parsons Project album, and considered by APP fans to really be their 11th album.",
+          " Alan Parsons later continued as a solo artist with his 1993 album \"Try Anything Once\", which was musically in a direction more or less continued from that of 1987's \"Gaudi\"."
+        ],
+        [
+          "The discography of Anggun consists of ten studio albums, two soundtrack albums, three greatest hits albums, seven single compilations, thirty-eight singles and twenty music videos.",
+          " Anggun began performing at the age of seven and recorded a children's album two years later.",
+          " Her debut studio album, \"Dunia Aku Punya\", was released in 1986 under Billboard Indonesia, but did not achieve commercial success.",
+          " Anggun's popularity was later established after the success of the single \"Mimpi\", which was listed as one of the 150 Greatest Indonesian Songs of All Time.",
+          " With the release of subsequent singles and three more studio albums\u2014 \"Anak Putih Abu Abu\", \"Nocturno\" and \"Anggun C. Sasmi... Lah!!!",
+          "\"\u2014Anggun became one of the most successful Indonesian rock singers in the early 1990s.",
+          " In 1993, she became the youngest Indonesian singer to found her own record company, Bali Cipta Records.",
+          " By the age of nineteen, Anggun had sold over four million albums in Indonesia."
+        ],
+        [
+          "Stranger in Town is the tenth studio album by American rock singer Bob Seger and his second with the Silver Bullet Band, released by Capitol Records in May 1978 (see 1978 in music).",
+          " Like its predecessor, the Silver Bullet Band backed Seger on about half of the songs and the Muscle Shoals Rhythm Section backed Seger on the other half."
+        ],
+        [
+          "\"Heaven Knows\" is a rock song performed by English rock singer Robert Plant.",
+          " It was the first single to be released from his 1988 album \"Now and Zen\".",
+          " It reached number 33 on the UK singles chart and number 1 on the \"Billboard\" Album Rock Tracks chart.",
+          " It was Plant's third number-one rock song, following 1983's \"Other Arms\" and 1985's \"Little by Little.\""
+        ]
+      ]
+    },
+    "task_id": "5abdf12255429976d4830a2f"
+  },
+  {
+    "id": "5ab6d09255429954757d337d",
+    "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "answer": "from 1986 to 2013",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "1995\u201396 Manchester United F.C. season",
+        "1995\u201396 Manchester United F.C. season",
+        "Alex Ferguson"
+      ],
+      "sent_id": [
+        2,
+        3,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Joshua Parlby",
+        "1996 FA Charity Shield",
+        "Sir Matt Busby Sports Complex",
+        "Ernest Mangnall",
+        "David Beckham Academy",
+        "1995\u201396 Manchester United F.C. season",
+        "The Class of '92",
+        "David Beckham's Soccer USA",
+        "Matt Busby",
+        "Alex Ferguson"
+      ],
+      "sentences": [
+        [
+          "Joshua Parlby (born 1855 in Longton, Staffordshire) was an English football manager who managed Manchester City in the 1890s."
+        ],
+        [
+          "The 1996 FA Charity Shield (also known as the Littlewoods FA Charity Shield for sponsorship reasons) was the 74th FA Charity Shield, an annual football match played between the winners of the previous season's Premier League and FA Cup competitions.",
+          " The match was played on 11 August 1996 at Wembley Stadium and contested by Manchester United, who had won the Double of Premier League and FA Cup in 1995\u201396, and Newcastle United, who had finished as runners-up in the Premier League.",
+          " Manchester United won the match 4\u20130 with goals from Eric Cantona, Nicky Butt, David Beckham and Roy Keane."
+        ],
+        [
+          "The Sir Matt Busby Sports Complex is a public leisure centre located in Bellshill, North Lanarkshire, Scotland.",
+          " It is named in honour of Sir Matt Busby, the football manager who was born in Bellshill in 1909, managed Manchester United from 1945 to 1969 and died in 1994."
+        ],
+        [
+          "James Ernest Mangnall (4 January 1866 \u2013 13 January 1932) was an English football manager who started his career with Burnley and managed Manchester United between 1903\u20131912 and then went on to manage Manchester City from 1912\u20131924, and is the only man to date to have managed both clubs."
+        ],
+        [
+          "The David Beckham Academy was a football school founded by England international David Beckham in 2005.",
+          " In 2009 it operated in two locations: in London, United Kingdom, and in Los Angeles, California, United States.",
+          " The academy pulled out of the London site at the end of the lease in October 2009, and the California branch closed soon after."
+        ],
+        [
+          "The 1995\u201396 season was Manchester United's fourth season in the Premier League, and their 21st consecutive season in the top division of English football.",
+          " United finished the season by becoming the first English team to win the Double (league title and FA Cup) twice.",
+          " Their triumph was made all the more remarkable by the fact that Alex Ferguson had sold experienced players Paul Ince, Mark Hughes and Andrei Kanchelskis before the start of the season, and not made any major signings.",
+          " Instead, he had drafted in young players like Nicky Butt, David Beckham, Paul Scholes and the Neville brothers, Gary and Phil."
+        ],
+        [
+          "The Class of '92 is a 2013 British documentary film, released on 1 December 2013.",
+          " The film centres on the rise of six young Manchester United footballers \u2013 David Beckham, Nicky Butt, Ryan Giggs, Gary Neville, Phil Neville and Paul Scholes \u2013 and details their careers for Manchester United starting in 1992."
+        ],
+        [
+          "David Beckham's Soccer USA was a football highlights and general discussion show presented by Tim Lovejoy and produced and broadcast in the United Kingdom by Five.",
+          " The show began following David Beckham's move to Los Angeles Galaxy, and Beckham often contributes to the show in the form of Interviews. Each week there was a special guest in the studio, usually a British sports personality, to whom Lovejoy chatted about their career and their views on Major League Soccer.",
+          " A slightly different version of the show hosted by Natalie Pinkham and completely devoid of any content derived from British studio footage was broadcast in the USA on Fox Soccer Channel."
+        ],
+        [
+          "Sir Alexander Matthew Busby, CBE, KCSG (26 May 1909 \u2013 20 January 1994) was a Scottish football player and manager, who managed Manchester United between 1945 and 1969 and again for the second half of the 1970\u201371 season.",
+          " He is widely regarded as one of the greatest managers of all time.",
+          " His managerial records and longevity at the helm of Manchester United are surpassed only by Sir Alex Ferguson."
+        ],
+        [
+          "Sir Alexander Chapman Ferguson, CBE (born 31 December 1941) is a Scottish former football manager and player who managed Manchester United from 1986 to 2013.",
+          " He is regarded by many players, managers and analysts to be one of the greatest and most successful managers of all time."
+        ]
+      ]
+    },
+    "task_id": "5ab6d09255429954757d337d"
+  },
+  {
+    "id": "5adbf0a255429947ff17385a",
+    "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Laleli Mosque",
+        "Esma Sultan Mansion"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Esma Sultan (daughter of Abd\u00fclaziz)",
+        "Djama\u00e2 el Kebir",
+        "K\u00fc\u00e7\u00fck H\u00fcseyin Pasha",
+        "Esma Sultan (daughter of Abdul Hamid I)",
+        "Sultan Ahmed Mosque",
+        "Laleli Mosque",
+        "Esma Sultan Mansion",
+        "Esma Sultan",
+        "Gevheri Kad\u0131n",
+        "Esma Sultan (daughter of Ahmed III)"
+      ],
+      "sentences": [
+        [
+          "Esma Sultan (21 March 1873 \u2013 7 May 1899) was an Ottoman princess, the daughter of Sultan Abd\u00fclaziz and his wife Gevheri Kad\u0131n, herself the daughter of Salih Bey Svatnba.",
+          " She was the half-sister of Abd\u00fclmecid II, the last Caliph of the Muslim world."
+        ],
+        [
+          "The Great Mosque of Algiers (Arabic: \u0627\u0644\u062c\u0627\u0645\u0639 \u0627\u0644\u0643\u0628\u064a\u0631\u200e \u200e , \"Jemaa Kebir\") or \u201cDjama\u2019a al-Kebir\u201d (meaning Great Mosque) is a mosque in Algiers, Algeria, located very close to Algiers Harbor.",
+          " An inscription on the minbar (\u0645\u0646\u0628\u0631) or the pulpit testifies to fact that the mosque was built in 1097.",
+          " It is also known by several other names such as Grand Mosque d'Alger, Djamaa al-Kebir, El Kebir Mosque and Jami Masjid.",
+          " It is one of the few remaining examples of Almoravid architecture.",
+          " It is the oldest mosque in Algiers and is said to be the oldest mosque in Algeria after Sidi Okba Mosque.",
+          " It was built under sultan Ali ibn Yusuf.",
+          " Its minaret dates from 1332 (1324 in some sources) and was built by the Ziyyanid Sultan of Tlemcen.",
+          " The gallery at the outside of the mosque was built in 1840.",
+          " Its construction was a consequence of a complete reconstruction of the street by the French."
+        ],
+        [
+          "K\u00fc\u00e7\u00fck H\u00fcseyin Pasha (1757 \u2013 7 December 1803), also known as Tayazade Damat K\u00fc\u00e7\u00fck H\u00fcseyin Pasha, was an Ottoman statesman and admiral who was Kapudan Pasha (Grand Admiral of the Ottoman Navy) from 11 March 1792 to 7 December 1803.",
+          " He was a \"damat\" (\"bridegroom\") to the Ottoman dynasty after he married an Ottoman princess, Esma Sultan."
+        ],
+        [
+          "Esma Sultan (17 July 1778 \u2013 4 June 1848) was an Ottoman princess, daughter of Sultan Abdul Hamid I, sister of Sultan Mustafa IV and Sultan Mahmud II.",
+          " She was the adoptive mother of Bezmi\u00e2lem Sultan and Rahime Perestu Sultan."
+        ],
+        [
+          "The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: \"Sultan Ahmet Camii\" ) is a historic mosque located in Istanbul, Turkey.",
+          " A popular tourist site, the Sultan Ahmed Mosque continues to function as a mosque today; men still kneel in prayer on the mosque's lush red carpet after the call to prayer.",
+          " The Blue Mosque, as it is popularly known, was constructed between 1609 and 1616 during the rule of Ahmed I.",
+          " Its K\u00fclliye contains Ahmed's tomb, a madrasah and a hospice.",
+          " Hand-painted blue tiles adorn the mosque\u2019s interior walls, and at night the mosque is bathed in blue as lights frame the mosque\u2019s five main domes, six minarets and eight secondary domes.",
+          " It sits next to the Hagia Sophia, another popular tourist site."
+        ],
+        [
+          "The Laleli Mosque (Turkish: \"Laleli Camii, or Tulip Mosque\" ) is an 18th-century Ottoman imperial mosque located in Laleli, Fatih, Istanbul, Turkey."
+        ],
+        [
+          "The Esma Sultan Mansion (Turkish: \"Esma Sultan Yal\u0131s\u0131\" ), a historical yal\u0131 (English: waterside mansion ) located at Bosphorus in Ortak\u00f6y neighborhood of Istanbul, Turkey and named after its original owner Esma Sultan, is used today as a cultural center after being redeveloped."
+        ],
+        [
+          "Esma Sultan is the name of three daughters of three Ottoman Sultans:"
+        ],
+        [
+          "Gevheri Kad\u0131n (8 July 1856\u00a0\u2013 6 September 1884) was the fifth wife of 32nd Ottoman Sultan Abd\u00fclaziz.",
+          " She was the mother of \u015eehzade Mehmed Seyfeddin and Esma Sultan of the Ottoman Empire."
+        ],
+        [
+          "Esma Sultan (14 March 1726 \u2013 13 August 1788) was an Ottoman princess, daughter of Sultan Ahmed III and his consort Zeynep Kad\u0131n.",
+          " She was the half-sister of Sultan Mustafa III and Abdul Hamid I."
+        ]
+      ]
+    },
+    "task_id": "5adbf0a255429947ff17385a"
+  },
+  {
+    "id": "5ae2b770554299495565db0f",
+    "question": "In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",
+    "answer": "March and April",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "London International Documentary Festival",
+        "London International Documentary Festival",
+        "London Review of Books",
+        "London Review of Books"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "context": {
+      "title": [
+        "London International Documentary Festival",
+        "Docville",
+        "Chagrin Documentary Film Festival",
+        "British Journal",
+        "London Review of Books",
+        "FreedomFilmFest",
+        "Doc NYC",
+        "British Journal of Social Psychology",
+        "Thomas Gordon (writer)",
+        "New Haven Documentary Film Festival"
+      ],
+      "sentences": [
+        [
+          "The London International Documentary Festival (or LIDF) is an annual documentary film festival that takes place in the months of March and April every year.",
+          " The event is presented in association with the London Review of Books."
+        ],
+        [
+          "The International Documentary Film Festival Docville is an annual documentary film festival set in Leuven, Belgium."
+        ],
+        [
+          "Chagrin Documentary Film Festival is an annual documentary film festival based in Chagrin Falls, Ohio.",
+          " The festival debuted in 2010, with 93 films showing in venues throughout the village.",
+          " That year, the festival had an attendance of 1,800.",
+          " By the 2015 festival, that number had grown to almost 7,000, while the number of films shrank to less than 70."
+        ],
+        [
+          "The British Journal was an English newspaper published from 22 September 1722 until 13 January 1728.",
+          " The paper was then published as the British Journal or The Censor from 20 January 1728 until 23 November 1730, and then as the British Journal or The Traveller from 30 November 1730 until 20 March 1731."
+        ],
+        [
+          "The London Review of Books (LRB) is a British journal of literary essays.",
+          " It is published fortnightly."
+        ],
+        [
+          "FreedomFilmFest, also known as The KOMAS Freedom Film Festival (FFF), is the first annual documentary film festival in Malaysia.",
+          " Established in 2003, it adopts the themes encompassed in the Universal Declaration of Human Rights (UDHR), pioneering a documentary film competition method in Malaysia which encourages first-time film makers to turn their winning proposals into films."
+        ],
+        [
+          "Doc NYC (stylized as DOC NYC) is an annual documentary film festival in New York City.",
+          " Co-founded by Thom Powers and his wife Raphaela Neihausen, the festival is the country's largest documentary film festival with over 300 films and events and 200 special guests.",
+          " The festival takes place over eight days in November at the West Village's IFC Center and Chelsea's Cin\u00e9polis and SVA Theater."
+        ],
+        [
+          "The British Journal of Social Psychology is a peer-reviewed academic journal published by Wiley-Blackwell on behalf of the British Psychological Society.",
+          " It publishes original papers on subjects like social cognition, attitudes, group processes, social influence, intergroup relations, self and identity, nonverbal communication, and social psychological aspects of affect and emotion, and of language and discourse.",
+          " The journal was established in 1962 as the \"British Journal of Social and Clinical Psychology\" and obtained its current title in 1981.",
+          " According to the \"Journal Citation Reports\", the journal has a 2010 impact factor of 2.056."
+        ],
+        [
+          "Thomas Gordon (c. 1691\u20131750) was a Scottish writer and Commonwealthman.",
+          " Along with John Trenchard, he published \"The Independent Whig\", which was a weekly periodical.",
+          " From 1720 to 1723, Trenchard and Gordon wrote a series of 144 essays entitled \"Cato's Letters\", condemning corruption and lack of morality within the British political system and warning against tyranny.",
+          " The essays were published as \"Essays on Liberty, Civil and Religious\", at first in the \"London Journal\" and then in the \"British Journal\".",
+          " These essays became a cornerstone of the Commonwealth man tradition and were influential in shaping the ideas of the Country Party.",
+          " His ideas played an important role in shaping republicanism in Britain and especially in the American colonies leading up to the American revolution.",
+          " Zuckert argues, \"The writers who, more than any others, put together the new synthesis that is the new republicanism were John Trenchard and Thomas Gordon, writing in the early eighteenth century as \"Cato.\""
+        ],
+        [
+          "New Haven Documentary Film Festival (also known as NHdocs) is an annual documentary film festival held in New Haven, Connecticut, over a weekend in the month of June.",
+          " Screenings take place at Yale University\u2019s Whitney Humanities Center Auditorium and the New Haven Free Public Library.",
+          " NHdocs is a regional festival that showcases documentaries by filmmakers from the greater New Haven area and beyond.",
+          " NHdocs was launched in 2014 when the film festival\u2019s co-founders Charles Musser, Gorman Bechard, Jacob Bricca, and Lisa Molomot came together at the Big Sky Documentary Film Festival and decided to create a documentary film festival in New Haven that would \u201cbuild a sense of community among documentary filmmakers from the greater New Haven area.\u201d",
+          " In 2014, the four filmmakers each showed one of their recently completed documentaries, three of which had just played at the Big Sky."
+        ]
+      ]
+    },
+    "task_id": "5ae2b770554299495565db0f"
+  },
+  {
+    "id": "5abf63f15542997ec76fd3ea",
+    "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+    "answer": "October 1922",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Socialist Revolutionary Party",
+        "Russian Civil War"
+      ],
+      "sent_id": [
+        5,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Socialist Revolutionary Party",
+        "Communism in Russia",
+        "Lavr Kornilov",
+        "Left-wing uprisings against the Bolsheviks",
+        "Louise Bryant",
+        "Battle of Romanovka",
+        "Kerensky\u2013Krasnov uprising",
+        "Russian Civil War",
+        "Timofey Samsonov",
+        "Alexander Kerensky"
+      ],
+      "sentences": [
+        [
+          "The Socialist Revolutionary Party, or Party of Socialists-Revolutionaries (the SRs; Russian: \u041f\u0430\u0440\u0442\u0438\u044f \u0441\u043e\u0446\u0438\u0430\u043b\u0438\u0441\u0442\u043e\u0432-\u0440\u0435\u0432\u043e\u043b\u044e\u0446\u0438\u043e\u043d\u0435\u0440\u043e\u0432 (\u041f\u0421\u0420), \u044d\u0441\u0435\u0440\u044b , \"esery\") was a major political party in early 20th century Russia and a key player in the Russian Revolution.",
+          " Its general ideology was revolutionary socialism of democratic socialist and agrarian socialist forms.",
+          " After the February Revolution of 1917, it shared power with other liberal and democratic socialist forces within the Russian Provisional Government.",
+          " In November 1917, it won a plurality of the national vote in Russia's first-ever democratic elections (to the Russian Constituent Assembly), but the October Revolution had changed the political landscape and the Bolsheviks disbanded the Constituent Assembly in January 1918.",
+          " The SRs soon split into pro-Bolshevik and anti-Bolshevik factions.",
+          " The anti-Bolshevik faction of this party, known as the Right SRs, which remained loyal to the Provisional Government leader Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of the Russian Civil War and subsequent persecution."
+        ],
+        [
+          "Communism in Russia began after Tsar Nicholas II lost his power during the February Revolution.",
+          " The Provisional Government was established under Prince Lvov, however, the Bolsheviks refused to accept the government and revolted in October 1917, taking control of Russia.",
+          " Vladmir Lenin, their leader, rose to power and governed between 1917 and 1924.",
+          " The Bolsheviks formed the Russian Soviet Federative Socialist Republic, marking the beginning of the Russian Civil War between the revolutionary Reds and the counter-revolutionary Whites.",
+          " In 1922 the Communist Reds were victorious, and formed the Soviet Union.",
+          " Lenin died in 1924, starting a power struggle which ended with Joseph Stalin seizing power.",
+          " He was the leader of the Communist Party until 1953.",
+          " He encouraged political paranoia and conducted the Great Purge to remove opponents of his dominance."
+        ],
+        [
+          "Lavr Georgiyevich Kornilov (Russian: \u041b\u0430\u0432\u0440 \u0413\u0435\u043e\u0301\u0440\u0433\u0438\u0435\u0432\u0438\u0447 \u041a\u043e\u0440\u043d\u0438\u0301\u043b\u043e\u0432 , ] ; 18 August 1870 \u2013 13 April 1918) was a military intelligence officer, explorer, and general in the Imperial Russian Army during World War I and the ensuing Russian Civil War.",
+          " He is today best remembered for the Kornilov Affair, an unsuccessful endeavor in August/September 1917 that purported to strengthen Alexander Kerensky's Provisional Government, but which led to Kerensky eventually having Kornilov arrested and charged with attempting a coup d'\u00e9tat, and ultimately undermined the rule of Kerensky; strengthening the claims and power of the soviets, and the Bolshevik party."
+        ],
+        [
+          "The left-wing uprisings against the Bolsheviks were a series of rebellions and uprisings against the Bolsheviks by rival left-wing parties that started soon after the October Revolution, continued through the Russian Civil War, and lasted into the first few years of Soviet rule.",
+          " They were led or supported by left-wing groups such as some factions of the Socialist Revolutionary Party, Left Socialist Revolutionaries, Mensheviks, and anarchists.",
+          " The uprisings started in 1918 and continued during and after the Civil War until around 1924.",
+          " The Bolsheviks increasingly abandoned attempts to invite these groups to join the government and instead suppressed them with force."
+        ],
+        [
+          "Louise Bryant (December 5, 1885 \u2013 January 6, 1936) was an American feminist, political activist, and journalist best known for her sympathetic coverage of Russia and the Bolsheviks during the Russian Revolution.",
+          " Bryant, who married writer John Reed, her second husband, in 1916, wrote about Russian leaders such as Katherine Breshkovsky, Maria Spiridonova, Alexander Kerensky, Vladimir Lenin, and Leon Trotsky.",
+          " Her news stories, distributed by Hearst during and after her trips to Petrograd and Moscow, appeared in newspapers across the United States and Canada in the years immediately following World War I.",
+          " A collection of articles from her first trip was published in book form as \"Six Red Months in Russia\" in 1918.",
+          " During the next year, she defended the revolution in testimony before the Overman Committee, a Senate subcommittee established to investigate Bolshevik influence in the United States.",
+          " Later in 1919, she undertook a nationwide speaking tour to encourage public support of the Bolsheviks and to denounce armed U.S. intervention in Russia."
+        ],
+        [
+          "The Battle of Romanovka was fought in June 1919 during the Russian Civil War.",
+          " Russian Bolsheviks of Yakov Triapitsyn launched a surprise attack on an American army camp at Romanovka, Siberia near Vladivostok.",
+          " As a result of the engagement, the attacks were repelled.",
+          " Romanovka and the Suchan Valley Campaign that followed were the final major engagements of the Russian Civil War involving the United States.",
+          " Battles would later break out again between the Americans and Bolsheviks, as well as the Cossacks, on much smaller scales.",
+          " Likewise, the Americans were invariably victorious."
+        ],
+        [
+          "Kerensky\u2013Krasnov uprising was an attempt by Alexander Kerensky to regain power after the Bolsheviks overthrew his Provisional Government in Petrograd."
+        ],
+        [
+          "The Russian Civil War (Russian: \u0413\u0440\u0430\u0436\u0434\u0430\u0301\u043d\u0441\u043a\u0430\u044f \u0432\u043e\u0439\u043d\u0430\u0301 \u0432 \u0420\u043e\u0441\u0441\u0438\u0301\u0438 , \"Grazhdanskaya voyna v Rossiyi\" ; November 1917 \u2013 October 1922) was a multi-party war in the former Russian Empire immediately after the Russian Revolutions of 1917, as many factions vied to determine Russia's political future.",
+          " The two largest combatant groups were the Red Army, fighting for the Bolshevik form of socialism led by Vladimir Lenin, and the loosely allied forces known as the White Army, which included diverse interests favoring monarchism, capitalism and alternative forms of socialism, each with democratic and antidemocratic variants.",
+          " In addition, rival militant socialists and nonideological Green armies fought against both the Bolsheviks and the Whites.",
+          " Eight foreign nations intervened against the Red Army, notably the Allied Forces and the pro-German armies.",
+          " The Red Army defeated the White Armed Forces of South Russia in Ukraine and the army led by Admiral Aleksandr Kolchak in Siberia in 1919.",
+          " The remains of the White forces commanded by Pyotr Nikolayevich Wrangel were beaten in Crimea and evacuated in late 1920.",
+          " Lesser battles of the war continued on the periphery for two more years, and minor skirmishes with the remnants of the White forces in the Far East continued well into 1923.",
+          " The war ended in 1923 in the sense that Red control of the newly formed Soviet Union was now assured, although armed national resistance in Central Asia was not completely crushed until 1934.",
+          " There were an estimated 7,000,000\u201312,000,000 casualties during the war, mostly civilians.",
+          " The Russian Civil War has been described by some as the greatest national catastrophe that Europe had yet seen."
+        ],
+        [
+          "Timofey Petrovich Samsonov (Russian: \u0422\u0438\u043c\u043e\u0444\u0435\u0439 \u041f\u0435\u0442\u0440\u043e\u0432\u0438\u0447 \u0421\u0430\u043c\u0441\u043e\u043d\u043e\u0432 ) (9 May 1888 \u2013 28 October 1955) was a Soviet politician and veteran of the Russian Civil War.",
+          " He was a member of the Central Committee elected by the 15th Congress of the All-Union Communist Party (Bolsheviks),the Central Committee elected by the 16th Congress of the All-Union Communist Party (Bolsheviks) and the Central Committee elected by the 17th Congress of the All-Union Communist Party (Bolsheviks).",
+          " He was Chief Administrator (1927\u20131935), head of the Accounting Department (1932\u20131934).",
+          " He died in Moscow."
+        ],
+        [
+          "Alexander Fyodorovich Kerensky (Russian: \u0410\u043b\u0435\u043a\u0441\u0430\u0301\u043d\u0434\u0440 \u0424\u0451\u0434\u043e\u0440\u043e\u0432\u0438\u0447 \u041a\u0435\u0301\u0440\u0435\u043d\u0441\u043a\u0438\u0439 , ] ; 4 May 1881 \u2013 11 June 1970) was a Russian lawyer and key political figure in the Russian Revolution of 1917.",
+          " After the February Revolution of 1917 he joined the newly formed Russian Provisional Government, first as Minister of Justice, then as Minister of War, and after July 1917 as the government's second Minister-Chairman.",
+          " A leader of the moderate-socialist Trudoviks faction of the Socialist Revolutionary Party, he was also vice-chairman of the powerful Petrograd Soviet.",
+          " On 7 November, his government was overthrown by the Lenin-led Bolsheviks in the October Revolution.",
+          " He spent the remainder of his life in exile, in Paris and New York City, and worked for the Hoover Institution."
+        ]
+      ]
+    },
+    "task_id": "5abf63f15542997ec76fd3ea"
+  },
+  {
+    "id": "5ae4a3265542995ad6573de5",
+    "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+    "answer": "Fujioka, Gunma",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Hayden (musician)",
+        "Buck-Tick"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Atsushi Sakurai",
+        "Hayden (musician)",
+        "Alberta Hail Project",
+        "Mild and Hazy",
+        "Masami Tsuchiya",
+        "Buck-Tick",
+        "Hailstorm Alley",
+        "Dewey Beard",
+        "Kyo (musician)",
+        "Skyscraper National Park"
+      ],
+      "sentences": [
+        [
+          "Atsushi Sakurai (\u6afb\u4e95 \u6566\u53f8 , Sakurai Atsushi , born March 7, 1966 in Fujioka, Gunma) is a Japanese musician and singer-songwriter.",
+          " He has been the vocalist of the rock band Buck-Tick since 1985, previously being their drummer from 1983.",
+          " He released the solo album \"Ai no Wakusei\" in 2004 and was also a member of Schwein alongside Hisashi Imai (Buck-Tick), Sascha Konietzko (KMFDM) and Raymond Watts.",
+          " In 2015, he formed a solo project called The Mortal."
+        ],
+        [
+          "Paul Hayden Desser (born February 12, 1971) who records as Hayden, is a Canadian singer-songwriter from Thornhill, Ontario."
+        ],
+        [
+          "The Alberta Hail Project was a research project sponsored by the Alberta Research Council and Environment Canada to study hailstorm physics and dynamics in order to design and test means for suppressing hail.",
+          " It ran from 1956 until 1985.",
+          " The main instrument in this research was an S-band circularly polarized weather radar located at the Red Deer Industrial Airport in central Alberta, Canada."
+        ],
+        [
+          "Mild and Hazy is a 7\" vinyl single by Canadian singer-songwriter Hayden.",
+          " It was released in 1996 on Hayden's own label, Hardwood Records as well as on Lunamoth.",
+          " The cover is a photograph of Hayden as a toddler.",
+          " The song \"Gouge Away\" is a cover of the Pixies, from their album \"Doolittle\"."
+        ],
+        [
+          "Masami Tsuchiya is a Japanese singer-songwriter and musician, coming to prominence in the late 1970s as the lead vocalist and guitarist in the group Ippu-Do.",
+          " His subsequent output includes solo work and collaborations.",
+          " Tsuchiya has worked with artists as diverse as English new wave rockers Japan and Bill Nelson, Japanese electronica composer Ryuichi Sakamoto, Duran Duran side-project Arcadia, and Japanese rock band Buck-Tick."
+        ],
+        [
+          "Buck-Tick (stylized as BUCK-TICK) is a Japanese rock band, formed in Fujioka, Gunma in 1983.",
+          " The group has consisted of Atsushi Sakurai (lead vocals), Hisashi Imai (guitar), Hidehiko Hoshino (guitar), Yutaka Higuchi (bass) and Toll Yagami (drums) since 1985.",
+          " In their three decade career, the band has released 20 studio albums, nearly all reaching the top ten on the charts, of which three in the late eighties and early nineties topped them.",
+          " They are commonly credited as one of the founders of the visual kei movement."
+        ],
+        [
+          "Hailstorm Alley is a colloquial term referring to an area of south and central Alberta, Canada where hail storms are frequently produced.",
+          " These storms frequently produce hail that is damaging to property.",
+          " This area stretches from High River in southern Alberta, northward through Calgary, through Red Deer to Lacombe and then westward to Rocky Mountain House.",
+          " It is known to be one of the worst areas in the world for damaging hail produced by thunderstorms.",
+          " These are regarded as loose boundaries.",
+          " While this area is common for damaging hailstorms, the reality is damaging hailstorms occur over much of central and southern Alberta every summer.",
+          " The City of Calgary is regarded as the hailstorm capital of Canada."
+        ],
+        [
+          "Dewey Beard or Was\u00fa M\u00e1za (\"Iron Hail\", 1858\u20131955) was a Minneconjou Lakota who fought in the Battle of Little Bighorn as a teenager.",
+          " After George Armstrong Custer's defeat, Wasu Maza followed Sitting Bull into exile in Canada and then back to South Dakota where he lived on the Cheyenne River Indian Reservation.",
+          " Chief Iron Hail is often mistaken by historians for Chief Iron Tail, being Lakota contemporaries with similar-sounding names.",
+          " Most biographies incorrectly report that Chief Iron Tail fought in the Battle of the Little Bighorn and that his family was killed in 1890 at Wounded Knee, when in truth it was Chief Iron Hail who suffered the loss."
+        ],
+        [
+          "Kyo (\u4eac , Ky\u014d ) is a Japanese musician, poet and singer-songwriter.",
+          " He is best known as the vocalist of the metal band Dir en grey.",
+          " He has been with the band since its inception in 1997 and was formerly in La:Sadie's.",
+          " Kyo was inspired to become a musician when he saw a picture of Buck-Tick vocalist Atsushi Sakurai on the desk of a junior high school classmate.",
+          " His vocals span a tenor range."
+        ],
+        [
+          "Skyscraper National Park is the third album by Canadian singer-songwriter Hayden.",
+          " It was released on Hardwood Records in Canada, on Badman Recording Co. in the U.S., on Loose Music in the U.K., and on Massive!",
+          " in the Japan.",
+          " There were two limited-edition pressings of this album.",
+          " The first, comprising only 100 copies, was mainly for Hayden's friends and family.",
+          " The second, comprising 1,500 copies, was sold on Hayden's cross-Canada tour."
+        ]
+      ]
+    },
+    "task_id": "5ae4a3265542995ad6573de5"
+  },
+  {
+    "id": "5a828c8355429966c78a6a50",
+    "question": "Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?",
+    "answer": "Henry J. Kaiser",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Kaiser Ventures",
+        "Kaiser Ventures",
+        "Henry J. Kaiser"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Edgar Kaiser Jr.",
+        "Nutri Ventures \u2013 The Quest for the 7 Kingdoms",
+        "Eagle Mountain Railroad",
+        "Neafie &amp; Levy",
+        "Kaiser Shipyards",
+        "Kaiser Ventures",
+        "Henry J. Kaiser",
+        "John Roach &amp; Sons",
+        "New York Shipbuilding Corporation",
+        "Edgar Kaiser Sr."
+      ],
+      "sentences": [
+        [
+          "Edgar Fosburgh Kaiser Jr. (July 5, 1942 \u2013 January 11, 2012) was an American-Canadian financier and a former owner of the Denver Broncos American football team.",
+          " He was born in Portland, Oregon on July 5, 1942 and is the grandson of shipbuilding industrialist Henry J. Kaiser.",
+          " He earned a BA degree from Stanford University and an MBA degree from Harvard University.",
+          " Kaiser served as a White House Fellow and as a Special Assistant to President Lyndon B. Johnson, President Richard M. Nixon, and as a Special Assistant to U.S. Secretary of the Interior Walter J. Hickel.",
+          " He became a Canadian citizen in 1980.",
+          " He died on January 11, 2012."
+        ],
+        [
+          "Nutri Ventures (also known as Nutri Ventures \u2013 The Quest for the 7 Kingdoms) (Portuguese: Nutri Ventures - Em Busca dos 7 Reinos) is a Portuguese TV series produced by the Nutri Ventures Corporation that is distributed through Hulu Kids."
+        ],
+        [
+          "The Eagle Mountain Railroad (EMRR) was a private railroad in California, owned by the Kaiser Steel Corporation, and is owned today by Kaiser Steel's successor, Kaiser Ventures, Inc. of Ontario, California."
+        ],
+        [
+          "Neafie, Levy & Co., commonly known as Neafie & Levy, was a Philadelphia shipbuilding and engineering firm that existed from the middle of the 19th to the beginning of the 20th century.",
+          " Described as America's \"first specialist marine engineers\", Neafie & Levy was probably the first company in the United States to combine the building of iron ships with the manufacture of steam engines to power them.",
+          " The company was also the largest supplier of screw propellers to other North American shipbuilding firms in its early years, and at its peak in the early 1870s was Philadelphia's busiest and most heavily capitalized shipbuilder."
+        ],
+        [
+          "The Kaiser Shipyards were seven major shipbuilding yards located on the United States west coast during World War II.",
+          " Kaiser ranked 20th among U.S. corporations in the value of wartime production contracts.",
+          " The shipyards were owned by the Kaiser Shipbuilding Company, a creation of American industrialist Henry J. Kaiser, (1882-1967), who established the shipbuilding company around 1939 in order to help meet the construction goals set by the United States Maritime Commission for merchant shipping."
+        ],
+        [
+          "Kaiser Ventures (formerly Kaiser Steel) corporation, headquartered in Ontario, California.",
+          " It was founded by Henry J. Kaiser to provide steel plate for the Pacific Coast shipbuilding industry, which expanded during World War II, then shrank, then expanded again during the Korean War.",
+          " California Shipbuilding Corporation on Terminal Island, California, was one of these shipyards which built hundreds of Liberty ships and Victory ships in World War II, and was also a project of Henry Kaiser.",
+          " Kaiser Steel was noted for making the most of its costly steelmaking inputs, and it captured, along with the U.S. Steel plant in Utah, much of the Pacific Coast steel market by the late 1950s.",
+          " Its assets included steelmaking plants in Napa, California (that it acquired from Basalt Rock Company in 1955) and Fontana, California (now operated by California Steel Industries), and a former open-pit iron ore mine at Eagle Mountain, California.",
+          " Steel manufactured was also used in Kaiser Motors."
+        ],
+        [
+          "Henry John Kaiser (May 9, 1882 \u2013 August 24, 1967) was an American industrialist who became known as the father of modern American shipbuilding.",
+          " He established the Kaiser Shipyards, which built Liberty ships during World War II, after which he formed Kaiser Aluminum and Kaiser Steel.",
+          " Kaiser organized Kaiser Permanente health care for his workers and their families.",
+          " He led Kaiser-Frazer followed by Kaiser Motors, automobile companies known for the safety of their designs.",
+          " Kaiser was involved in large construction projects such as civic centers and dams, and invested in real estate.",
+          " With his wealth, he established the Kaiser Family Foundation, a nonprofit, non-partisan, charitable organization."
+        ],
+        [
+          "John Roach & Sons was a major 19th-century American shipbuilding and manufacturing firm founded in 1864 by Irish-American immigrant John Roach.",
+          " Between 1871 and 1885, the company was the largest shipbuilding firm in the United States, building more iron ships than its next two major competitors combined.",
+          " It was also by far the largest contractor to the U.S. Navy during this period, and at its peak is said to have been the nation's largest employer behind the railroads."
+        ],
+        [
+          "The New York Shipbuilding Corporation (or New York Ship for short) was an American shipbuilding company that operated from 1899 to 1968, ultimately completing more than 500 vessels for the U.S. Navy, the United States Merchant Marine, the United States Coast Guard, and other maritime concerns.",
+          " At its peak during World War II, NYSB was the largest and most productive shipyard in the world.",
+          " Its best-known vessels include the destroyer  , the cruiser  , the aircraft carrier  , the nuclear-powered cargo ship NS \"Savannah\", and a quartet of cargo-passenger liners nicknamed the \"Four Aces\"."
+        ],
+        [
+          "Edgar Fosburgh Kaiser Sr. (July 29, 1908 \u2013 December 7, 1981) was an American industrialist, who was Chairman of Kaiser Aluminum and Chemical Corporation, the Kaiser Cement Corporation and the Kaiser Steel Corporation."
+        ]
+      ]
+    },
+    "task_id": "5a828c8355429966c78a6a50"
+  },
+  {
+    "id": "5ab29c24554299449642c932",
+    "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Giuseppe Verdi",
+        "Ambroise Thomas"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Bernhard B\u00f6tel",
+        "Giuseppe Verdi (film)",
+        "Parma Airport",
+        "Giuseppe Verdi",
+        "Teatro Giuseppe Verdi",
+        "Ambroise Thomas",
+        "Armand Castelmary",
+        "Ferdinando Provesi",
+        "List of major opera composers",
+        "Verdi, the King of Melody"
+      ],
+      "sentences": [
+        [
+          "Bernhard B\u00f6tel (1883\u20131953) was a German operatic tenor and actor who had an active career in Germany and Austria during the first half of the 20th century.",
+          " He made recordings for several record labels during the early years of the recording industry, including His Master's Voice, Odeon Records, Polydor Records, Tri-Ergon, and Vox Records.",
+          " On the stage he sang a variety of roles in operas and operettas from leading parts to comprimario roles.",
+          " His stage repertoire included Belmonte in Wolfgang Amadeus Mozart's \"Die Entf\u00fchrung aus dem Serail\", Chapelou in Adolphe Adam's \"Le postillon de Lonjumeau\", Count Almaviva in Gioachino Rossini's \"The Barber of Seville\", Daniel in Franz Leh\u00e1r's \"The Merry Widow\", the Duke of Mantua in Giuseppe Verdi's \"Rigoletto\", Gabriel von Eisenstein in Johann Strauss II's \"Die Fledermaus\", Indigo in Strauss' \"Indigo und die vierzig R\u00e4uber\", Jen\u00edk in Bed\u0159ich Smetana's \"The Bartered Bride\", Paolino in Domenico Cimarosa's \"Il matrimonio segreto\", P\u00e2ris in Jacques Offenbach's \"La belle H\u00e9l\u00e8ne\", Pietro in Franz von Supp\u00e9's \"Boccaccio\", and Wilhelm Meister in Ambroise Thomas' \"Mignon\"."
+        ],
+        [
+          "Giuseppe Verdi is a 1938 Italian biographical film directed by Carmine Gallone and starring Fosco Giachetti, Gaby Morlay and Germana Paolieri.",
+          " The film portrays the life of the composer Giuseppe Verdi (1813-1901).",
+          " The casting of Giachetti as Verdi was intended to emphasise the composer's patriotism, as he had recently played patriotic roles in films such as \"The White Squadron\".",
+          " The film was made at the Cinecitt\u00e0 Studios in Rome.",
+          " The film is also known by the alternative title The Life of Giuseppe Verdi."
+        ],
+        [
+          "Parma Airport (Italian: \"Aeroporto di Parma\" , IATA: PMF,\u00a0ICAO: LIMP ) is located 1.3 NM northwest of Parma, a city in the Emilia-Romagna region of Italy.",
+          " The airport was opened on 5 May 1991.",
+          " It is also known as Giuseppe Verdi Airport or Parma \"Giuseppe Verdi\" Airport, named after Giuseppe Verdi."
+        ],
+        [
+          "Giuseppe Fortunino Francesco Verdi (] ; 9 or 10 October 1813 \u2013 27 January 1901) was an Italian opera composer."
+        ],
+        [
+          "Teatro Giuseppe Verdi (the Giuseppe Verdi Theatre) is a small opera house located in a wing of the Rocca dei Marchesi Pallavicino on the Piazza Giuseppe Verdi in Busseto, Italy, a town closely associated with the life of the opera composer, Giuseppe Verdi.",
+          " From the 13th century, the \u201crocca\u201d or \u201cfortress\u201d was the family\u2019s palace; it is now the city hall after being acquired by the municipality in 1856.",
+          " The theatre opened on 15 August 1868 and seats 300."
+        ],
+        [
+          "Charles Louis Ambroise Thomas (5 August 1811 \u2013 12 February 1896) was a French composer, best known for his operas \"Mignon\" (1866) and \"Hamlet\" (1868, after Shakespeare) and as Director of the Conservatoire de Paris from 1871 till his death."
+        ],
+        [
+          "Armand Castelmary, real name Comte Armand de Castan, born Toulouse 16 August 1834, died New York City 10 February 1897, was a French operatic bass.",
+          " He created roles in three major premieres at the Paris Opera \u2013 Don Diego in \"L'Africaine\" by Meyerbeer (1865), the Monk in Verdi's \"Don Carlos\" (1867), and Horatio in Ambroise Thomas's \"Hamlet\" (1868).",
+          " Castelmary also appeared at opera houses in England and the United States, and died onstage at the Metropolitan Opera House, New York, during a performance of \"Martha\" by Friedrich von Flotow."
+        ],
+        [
+          "Ferdinando Angelo Maria Provesi (1770 \u2013 1833) was a native of Parma, Italy.",
+          " He was regarded as one of the greatest Italian opera composers of the era .",
+          " Provesi is best known as being an early tutor of Giuseppe Verdi when he was the \"Maestro di cappella\" (master of music) at the St. Bartolomeo cathedral in Busseto (the town very close to Le Roncole, the village where Verdi was born.)",
+          " Provesi was also director of the municipal music school and local Philharmonic Society.",
+          " He began teaching Verdi in 1824 when the future composer was 11 years old."
+        ],
+        [
+          "This list provides a guide to opera composers, as determined by their presence on a majority of compiled lists of significant opera composers.",
+          " (See the \"Lists Consulted\" section for full details.)",
+          " The composers run from Jacopo Peri, who wrote the first ever opera in late 16th century Italy, to John Adams, one of the leading figures in the contemporary operatic world.",
+          " The brief accompanying notes offer an explanation as to why each composer has been considered major.",
+          " Also included is a section about major women opera composers, compiled from the same lists.",
+          " For an introduction to operatic history, see opera.",
+          " The organisation of the list is by birthdate."
+        ],
+        [
+          "Giuseppe Verdi, released theatrically in the USA as The Life and Music of Giuseppe Verdi and on video as Verdi, the King of Melody, is a 1953 Italian biographical film starring Pierre Cressoy and directed by Raffaello Matarazzo.",
+          " It is based on adult life events of the composer Giuseppe Verdi.",
+          " The film was a commercial success, grossing over 957 million lire at the Italian box office."
+        ]
+      ]
+    },
+    "task_id": "5ab29c24554299449642c932"
+  },
+  {
+    "id": "5ab56e32554299637185c594",
+    "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+    "answer": "no",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Random House Tower",
+        "888 7th Avenue"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    },
+    "context": {
+      "title": [
+        "Real estate benchmarking",
+        "Hounsfield Heights/Briar Hill, Calgary",
+        "Villard (imprint)",
+        "888 7th Avenue",
+        "Random House Tower",
+        "Pershing Square Capital Management",
+        "Carl B. Stokes United States Courthouse",
+        "Real estate technology",
+        "Loan modification in the United States",
+        "South Phoenix"
+      ],
+      "sentences": [
+        [
+          "Real estate benchmarking is the standard of measurement used to analyze the financial characteristics of a real estate investment property.",
+          " In the general sense, real estate benchmarking refers to the comparison of potential real estate investment properties against a predetermined framework of measurement.",
+          " In a narrow sense, the term real estate benchmarking refers to the specific real estate indicators used to measure the real estate properties."
+        ],
+        [
+          "Hounsfield Heights/Briar Hill is an inner suburban neighbourhood in northwest Calgary, Alberta, Canada.",
+          " Located north of the Hillhurst and West Hillhurst communities, the boundaries of the district are 16th Avenue N (Trans-Canada Highway)to the north; 14th Street W to the east; Lane north of 7th Avenue N to 19th Street W and 8th Avenue N to the south; and Crowchild Trail, 12th Avenue N, Juniper Road, and 22nd Street W to the west.",
+          " Lions Park C-Train station is located within the community.",
+          " The community is built on an escarpment and is popular for its views of downtown to the south and the Rocky Mountains to the west."
+        ],
+        [
+          "Villard, also known as Villard Books, is a publishing imprint of Random House, one of the largest publishing companies in the world.",
+          " It was founded in 1983.",
+          " Villard began as an independent imprint of Random House and is currently a sub-imprint of Ballantine Books, itself an imprint of Random House.",
+          " It was named after a Stanford White brownstone mansion on Madison Avenue that was the home of Random House for twenty years."
+        ],
+        [
+          "888 7th Avenue is a 628 ft (191m) tall modern-style office skyscraper in Midtown Manhattan which was completed in 1969 and has 46 floors.",
+          " Emery Roth & Sons designed the building, which is tied with Central Park Place for the 65th tallest building in New York City.",
+          " It currently carries the Vornado Realty Trust corporate headquarters.",
+          " Previously known as the Arlen Building, its namesake being the company responsible for its construction, Arlen Realty & Development Corporation.",
+          " The Red Eye Grill is located in the building at street level."
+        ],
+        [
+          "The Random House Tower, also known as the Park Imperial Apartments, is a 52-story mixed-use tower in New York City, United States, that is used as the headquarters of book publisher Random House and a luxury apartment complex.",
+          " The book publisher entrance is on Broadway and goes up to 27 floors, while the apartment complex entrance is on West 56th Street."
+        ],
+        [
+          "Pershing Square Capital Management is an American hedge fund management company founded and run by Bill Ackman, located at 888 7th Avenue in New York."
+        ],
+        [
+          "The Carl B. Stokes Federal Court House Building is a skyscraper located in downtown Cleveland, Ohio.",
+          " It is also known as the Carl B. Stokes Federal Court House Tower, Federal Court House Tower, and the Stokes Tower.",
+          " The 23-story building is 430 ft tall and is located at the corner of Huron Road and Superior Avenue.",
+          " It is currently the fourth tallest United States courthouse in the country."
+        ],
+        [
+          "Real Estate Technology or Property Technology, often referred to as (\"RE Tech\") or (\"Proptech\"), is an economic industry composed of companies which use technology to make real estate transactions more efficient.",
+          " Real estate technology is a sub-category under financial technology as real estate is an asset class which represents a significant investment.",
+          " Besides for own stay, there are investors who generate income and capital gains by investing in different categories of Real Estate properties over time - They are broadly residential, commercial and industrial.",
+          " Historically used as a more tactical investment or for providing portfolio alpha, real estate has been used as part of a long-term core strategy due to increased market efficiency and increasing concerns about the future long-term variability of stock and bond returns.",
+          " In fact, real estate is known for its ability to serve as a portfolio diversifier and inflation hedge."
+        ],
+        [
+          "Loan modification is the systematic alteration of mortgage loan agreements that help those having problems making the payments by reducing interest rates, monthly payments or principal balances.",
+          " Lending institutions could make one or more of these changes to relieve financial pressure on borrowers to prevent the condition of foreclosure.",
+          " Loan modifications have been practiced in the United States since The 2008 Crash Of The Housing Market from Washington Mutual, Chase Home Finance, Chase, JP Morgan & Chase, other contributors like MER's.",
+          " Crimes of Mortgage ad Real Estate Staff had long assisted nd finally the squeaky will could not continue as their deviant practices broke the state and crashed.",
+          " Modification owners either ordered by The United States Department of Housing, The United States IRS or President Obamas letters from Note Holders came to those various departments asking for the Democratic process to help them keep their homes and protection them from explosion.",
+          " Thus the birth of Modifications.",
+          " It is yet to date for clarity how theses enforcements came into existence and except b whom, but t is certain that note holders form the Midwest reached out in the Democratic Process for assistance.",
+          " FBI Mortgage Fraud Department came into existence.",
+          " Modifications HMAP HARP were also birthed to help note holders get Justice through reduced mortgage by making terms legal.",
+          " Modification of mortgage terms was introduced by IRS staff addressing the crisis called the HAMP TEAMS that went across the United States desiring the new products to assist homeowners that were victims of predatory lending practices, unethical staff, brokers, attorneys and lenders that contributed to the crash.",
+          " Modification were a fix to the crash as litigation has ensued as the lenders reorganized and renamed the lending institutions and government agencies are to closely monitor them.",
+          " Prior to modifications loan holders that experiences crisis would use Loan assumptions and Loan transfers to keep the note in the 1930s.",
+          " During the Great Depression, loan transfers, loan assumption, and loan bail out programs took place at the state level in an effort to reduce levels of loan foreclosures while the Federal Bureau of Investigation, Federal Trade Commission, Comptroller, the United States Government and State Government responded to lending institution violations of law in these arenas by setting public court records that are legal precedence of such illegal actions.",
+          " The legal precedents and reporting agencies were created to address the violations of laws to consumers while the Modifications were created to assist the consumers that are victims of predatory lending practices.",
+          " During the so-called \"Great Recession\" of the early 21st century, loan modification became a matter of national policy, with various actions taken to alter mortgage loan terms to prevent further economic destabilization.",
+          " Due to absorbent personal profits nothing has been done to educate Homeowners or Creditors that this money from equity, escrow is truly theirs the Loan Note Holder and it is their monetary rights as the real prize and reason for the Housing Crash was the profit n obtaining the mortgage holders Escrow.",
+          " The Escrow and Equity that is accursed form the Note Holders payments various staff through the United States claimed as recorded and cashed by all staff in real-estate from local residential Tax Assessing Staff, Real Estate Staff, Ordinance Staff, Police Staff, Brokers, attorneys, lending institutional staff but typically Attorneys who are also typically the owners or Rental properties that are trained through Bankruptcies'.",
+          " that collect the Escrow that is rightfully the Homeowners but because most Homeowners are unaware of what money is due them and how they can loose their escrow.",
+          " Most Creditors are unaware that as the note holder that the Note Holder are due a annual or semi annual equity check and again bank or other lending and or legal intuitions staff claim this monies instead.",
+          " This money Note Holders were unaware of is the prize of real estate and the cause of the Real Estate Crash of 2008 where Lending Institutions provided mortgages to people years prior they know they would eventually loose with Loan holders purchasing Balloon Mortgages lending product that is designed to make fast money off the note holder whom is always typically unaware of their escrow, equity and that are further victimized by conferences and books on HOW TO MAKE MONEY IN REAL STATE - when in fact the money is the Note Holder.",
+          " The key of the crash was not the House, but the loan product used and the interest and money that was accrued form the note holders that staff too immorally.",
+          " The immoral and illegal actions of predatory lending station and their staff began with the inception of balloon mortgages although illegal activity has always existed in the arena, yet the crash created \"Watch Dog\" like HAMP TEAM, IRS, COMPTROLLER< Federal Trade Commission Consumer Protection Bureau, FBI, CIA, Local Police Department, ICE ( The FBI online Computer crime division receives and investigates computer crimes that record keeping staff from title companies, lending institutional staff, legal staff and others created fraudulent documents to change payments and billing of note holders to obtain the money note holders are typically unaware of) and other watch dog agencies came into existence to examine if houses were purchased through a processed check at Government Debited office as many obtained free homes illegally.",
+          " Many were incarcerated for such illegal actions.",
+          " Modifications fixed the Notes to proper lower interest, escrow, tax fees that staff typically raised for no reason.",
+          " Many people from various arenas involved in reals estate have been incarcerated for these actions as well as other illegal actions like charging for a modification.",
+          " Additionally Modifications were also made to address the falsifications such as inappropriate mortgage charges, filing of fraudulently deeds, reporting of and at times filing of fraudulent mortgages that were already paid off that were fraudulently continued by lenders staff and attorneys or brokers or anyone in the Real Estate Chain through the issues of real estate terms to continue to violate United States Laws, contract law and legal precedence where collusion was often done again to defraud and steal from the Note Holder was such a common practice that was evidence as to why the Mortgage Crash in 2008 occurred for the purpose of wining the prize of stealing form Homeowners and those that foreclosed was actually often purposefully for these monies note holders were unaware of to be obtained which was why Balloon mortgages and loans were given to the staff in the Real Estate Market with the hoper and the expectation that the loan holders would default as it offered opportunity to commit illegal transactions of obtaining the homeowners funds.",
+          " While such scams were addressed through modifications in 2008.",
+          " The Market relied heavily on Consumers ignorance to prosper, ignorance of real estate terms, ignorance on what they were to be charged properly for unethical financial gain and while staff in real estates lending arenas mingled terms to deceive y deliberate confusion consumers out of cash and homes while the USA Government provided Justice through President Obamas Inception and IRS Inception of Modifications which addressed these unethical profits in Reals Estate.",
+          " It was in 2009 that HARP, HAMP and Modifications were introduced to stop the victimization of Note Holders.",
+          " Taking on the Banks that ran USA Government was a great and dangerous undertaking that made America Great Again as Justice for Consumers reigned.",
+          " Legal action taken against institutions that have such business practices can be viewed in State Code of Law and Federal Law on precedent cases that are available to the public.",
+          " Finally, It had been unlawful to be charged by an attorney to modify as well as fro banking staff to modify terms to increase a mortgage and or change lending product to a balloon in an concerted effort to make homeowner foreclose which is also illegal, computer fraud and not the governments intended purpose or definition of a modification."
+        ],
+        [
+          "South Phoenix is a region of Phoenix, Arizona, with the boundaries of the Gila River Indian Community to the south and west, 48th Street or Interstate-10 (Phoenix/Tempe and Phoenix/Chandler borders) to the east, and the Salt River to the north.",
+          " This area includes Phoenix's following Urban Villages: South Mountain Village (aka South Mountain District) along with Laveen Village and Ahwatukee Village.",
+          " The area is sometimes simply referred to as \"the Southside\" by its residents.",
+          " Major arterial east-west streets include Broadway Road, Southern Avenue, Baseline Road, Dobbins Road, Elliott Road, Warner Road, Chandler Boulevard, and Pecos Road, most of which connect South Phoenix with the suburbs of Tempe and Chandler.",
+          " Major arterial south-north streets include 24th Street, 16th Street, 7th Street, Central Avenue, 7th Avenue, and 19th Avenue connecting South Mountain Village to Central and North Phoenix; 27th Avenue, 35th Avenue, 43rd Avenue, 51st Avenue, 59th Avenue, 67th Avenue, and 75th Avenue connecting Laveen to west Phoenix; and 32nd Street, 40th Street, and 48th Street connecting South Mountain Village to east Phoenix and Tempe."
+        ]
+      ]
+    },
+    "task_id": "5ab56e32554299637185c594"
+  },
+  {
+    "id": "5ae005b555429942ec259bec",
+    "question": "In what year was the novel that Louren\u00e7o Mutarelli based \"Nina\" on based first published?",
+    "answer": "1866",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Louren\u00e7o Mutarelli",
+        "Crime and Punishment"
+      ],
+      "sent_id": [
+        0,
+        1
+      ]
+    },
+    "context": {
+      "title": [
+        "The Golden Hour (novel)",
+        "Crime and Punishment",
+        "Quando Eu Era Vivo",
+        "Spirit of the Border",
+        "Before We Say Goodbye",
+        "4 a.m. (novel)",
+        "Three Comrades (novel)",
+        "Drained",
+        "Louren\u00e7o Mutarelli",
+        "The Birds on the Trees"
+      ],
+      "sentences": [
+        [
+          "The Golden Hour is a children's novel by Maiya Williams.",
+          " It was first published in 2004 and is the first of the Golden Hour time travel series.",
+          " It tells the story of Rowan Popplewell and his sister, Nina, who, while emotionally disturbed by the death of their mother, travel back in time to the French Revolution."
+        ],
+        [
+          "Crime and Punishment (Russian: \u041f\u0440\u0435\u0441\u0442\u0443\u043f\u043b\u00e9\u043d\u0438\u0435 \u0438 \u043d\u0430\u043a\u0430\u0437\u00e1\u043d\u0438\u0435 , \"Prestupleniye i nakazaniye\"; ] ) is a novel by the Russian author Fyodor Dostoyevsky.",
+          " It was first published in the literary journal \"The Russian Messenger\" in twelve monthly installments during 1866.",
+          " Later, it was published in a single volume.",
+          " It is the second of Dostoyevsky's full-length novels following his return from 5 years of exile in Siberia.",
+          " \"Crime and Punishment\" is considered the first great novel of his \"mature\" period of writing."
+        ],
+        [
+          "Quando Eu Era Vivo (English: When I Was Alive ) is a 2014 Brazilian drama-thriller film directed by Marco Dutra, based on the novel \"A Arte de Produzir Efeito Sem Causa\" by Louren\u00e7o Mutarelli."
+        ],
+        [
+          "Spirit of the Border is an historical novel written by Zane Grey, first published in 1906.",
+          " The novel is based on events occurring in the Ohio River Valley in the late eighteenth century.",
+          " It features the exploits of Lewis Wetzel, a historical personage who had dedicated his life to the destruction of Native Americans and to the protection of nascent white settlements in that region.",
+          " The story deals with the attempt by Moravian Church missionaries to Christianize Indians and how two brothers' lives take different paths upon their arrival on the border.",
+          " A highly romanticized account, the novel is the second in a trilogy, the first of which is \"Betty Zane\", Grey's first published work, and \"The Last Trail\", which focuses on the life of Jonathan Zane, Grey's ancestor."
+        ],
+        [
+          "Before We Say Goodbye, first published as Prima di Lasciarsi, is a 2004 novel by Gabriella Ambrosio.",
+          " The work is based on the 2002 Kiryat HaYovel supermarket bombing and narrates the final hours in the lives of the suicide bomber and her victims.",
+          " It was first published in Italy in 2004 through Nutrimenti, and was later published in English on 2 August 2010 through Walker Books.",
+          " The novel has been published in multiple languages, including Arabic and Hebrew, and has been endorsed by Amnesty International."
+        ],
+        [
+          "4 a.m. is the debut novel of Scottish author Nina de la Mer.",
+          " It was first published in the UK on 26 August 2011 by Brighton-based publishing house Myriad Editions.",
+          " The novel draws on the author's personal experiences and research, covering rave culture of the 90s and peacetime life in the British Army."
+        ],
+        [
+          "Three Comrades (German: \"Drei Kameraden\" ) is a novel first published in 1936 by the German author Erich Maria Remarque.",
+          " It is written in first person by the main character Robert Lohkamp, whose somewhat disillusioned outlook on life is due to his horrifying experiences in the trenches of the First World War's French-German front.",
+          " He shares these experiences with Otto K\u00f6ster and Gottfried Lenz, his two comrades with whom he runs an auto-repair shop in late 1920s Berlin (probably).",
+          " Remarque wrote the novel in exile and it was first published in Dutch translation as \"Drie kameraden\", with English translation following soon in \"Good Housekeeping\" from January to March 1937 and in the book form in the same year.",
+          " First German language edition was published in 1938 by exile publisher \"Querido\" in Amsterdam, but the novel was published in Germany only in 1951."
+        ],
+        [
+          "Drained, (Portuguese: O Cheiro do Ralo_ is a 2006 Brazilian dark comedy film based on a novel by Louren\u00e7o Mutarelli.",
+          " It was directed by Heitor Dhalia, and stars Selton Mello.",
+          " The film was produced by Gera\u00e7\u00e3o Conte\u00fado, Primo Filmes & RT Features."
+        ],
+        [
+          "In addition to comic books, Mutarelli has also created plays, books, and all the illustration and animated sequences of the 2004 motion picture \"Nina\", which was based on the novel \"Crime and Punishment\" by Dostoyevsky."
+        ],
+        [
+          "The Birds on the Trees is a novel by Nina Bawden first published in 1970 about a middle-class English family whose 19-year-old son does not live up to his parents' expectations."
+        ]
+      ]
+    },
+    "task_id": "5ae005b555429942ec259bec"
+  },
+  {
+    "id": "5aba7cfe554299232ef4a2fd",
+    "question": "The 2017\u201318 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?",
+    "answer": "Carabao Cup",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "2017\u201318 Wigan Athletic F.C. season",
+        "EFL Cup"
+      ],
+      "sent_id": [
+        1,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "2017\u201318 Wigan Athletic F.C. season",
+        "2007\u201308 Wigan Athletic F.C. season",
+        "EFL Cup",
+        "Springfield Park (Wigan)",
+        "Trinidad and Tobago League Cup",
+        "1979\u201380 Wigan Athletic F.C. season",
+        "Nick Powell",
+        "2006\u201307 Wigan Athletic F.C. season",
+        "1978\u201379 Wigan Athletic F.C. season",
+        "List of Wigan Borough F.C. players"
+      ],
+      "sentences": [
+        [
+          "The 2017\u201318 season is Wigan Athletic's 86th year in existence and their first back in League One, after being relegated the previous season.",
+          " Along with competing in the league, the club will also participate in the FA Cup, EFL Cup and EFL Trophy.",
+          " Paul Cook was appointed as manager on 31 May 2017, signing a 3 year deal, following the departure of much of the previous coaching staff the day before."
+        ],
+        [
+          "The 2007\u201308 Wigan Athletic F.C. season was the club's 30th season in the Football League and their third season in the Premier League."
+        ],
+        [
+          "The EFL Cup (referred to historically, and colloquially, as simply the League Cup), currently known as the Carabao Cup for sponsorship reasons, is an annual knockout football competition in men's domestic English football.",
+          " Organised by the English Football League (EFL), it is open to any club within the top four levels of the English football league system \u2013 92 clubs in total \u2013 comprising the top level Premier League, and the three divisions of the English Football League's own league competition (Championship, League One and League Two)."
+        ],
+        [
+          "Springfield Park was a multi-purpose stadium in Wigan, Greater Manchester.",
+          " It was the home ground of Wigan Athletic F.C. until the club moved to the new JJB Stadium (now DW Stadium) after the 1998\u201399 season.",
+          " At its largest, the stadium held 40,000.",
+          " In its 102-year existence the ground only saw 32 years as a Football League venue, 11 years for Wigan Borough F.C. and 21 years for Wigan Athletic FC, before it was demolished to make way for a housing estate in 1999."
+        ],
+        [
+          "The Trinidad and Tobago League Cup, or commonly known as the First Citizens Cup for sponsorship reasons, is the league cup style football competition open for Trinidad and Tobago teams competing in the country's TT Pro League.",
+          " Similar to the FA Trophy, it is played on a knockout (single elimination) basis in September and October towards the beginning of each Pro League season.",
+          " Unlike the FA Trophy, where 36 teams enter each season from the top three tiers of the Trinidad and Tobago football league system and the Secondary Schools Football League, only teams from the TT Pro League compete in the league cup.",
+          " The knockout tournament was inaugurated in 2000 and is currently sponsored by First Citizens Bank.",
+          " Although the league cup is one of the three major domestic trophies attainable by Trinidad and Tobago league teams, it is perceived as a lower priority than the league championship and the FA Trophy.",
+          " The current theme is \"Where Winners Reign\", with TT$110,000 to the winner, TT$20,000 to the runners-up, semifinal winners receive TT$7,000, quaterfinal winners receive TT$5,000 and Play-off round winners receive TT$3,000."
+        ],
+        [
+          "The 1979\u201380 season was the 42nd season in the history of Wigan Athletic F.C. and their second as a professional club in the Football League."
+        ],
+        [
+          "Nicholas Edward \"Nick\" Powell (born 23 March 1994) is an English professional footballer who plays for Wigan Athletic as a midfielder.",
+          " He began his career at Crewe Alexandra, initially as a forward, making his debut at the age of 16.",
+          " After impressing for Crewe Alexandra during the 2011\u201312 season, including scoring in their 2\u20130 victory in the League Two play-off Final, he moved to Manchester United in July 2012.",
+          " Unable to break into the Manchester United first team, however, he went on loan to Wigan Athletic, Leicester City and Hull City before being released in June 2016.",
+          " He joined Wigan Athletic in July 2016.",
+          " He has represented England at under-16, under-17, under-18, under-19 and under-21 levels."
+        ],
+        [
+          "The 2006\u201307 Wigan Athletic F.C. season was the club's 29th season in the Football League and their second season in the Premier League."
+        ],
+        [
+          "The 1978\u201379 season was the 41st season in the history of Wigan Athletic F.C. and their first as a professional club in the Football League.",
+          " After finishing 2nd in the Northern Premier League during the previous season, the club was nominated to apply for Football League status, and were elected into the league to replace Southport.",
+          " After a poor start, the club exceeded expectations in the league, and towards the end of the season, a second consecutive promotion seemed possible.",
+          " The club eventually fell short, finishing the season in 6th place with a total of 55 points."
+        ],
+        [
+          "Wigan Borough F.C. was an English football club based in the town of Wigan.",
+          " The club was founded in 1920 and joined the Lancashire Combination.",
+          " In 1921, Borough turned professional when their application was accepted to play in the inaugural season of the newly formed Football League Third Division North.",
+          " The team played in the Football League for ten seasons, with their most successful season coming in 1928\u201329, finishing fourth in the league and reaching the third round of the FA Cup.",
+          " Wigan Borough folded during the 1931\u201332 season due to financial problems, and League football did not return to the town until Wigan Athletic F.C. were elected into the Football League in 1978."
+        ]
+      ]
+    },
+    "task_id": "5aba7cfe554299232ef4a2fd"
+  },
+  {
+    "id": "5a877e5d5542993e715abf7d",
+    "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and T\u00e9a Leoni?",
+    "answer": "David Weissman",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "David Weissman",
+        "David Weissman",
+        "The Family Man"
+      ],
+      "sent_id": [
+        0,
+        1,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Ungod",
+        "Season of the Witch (2011 film)",
+        "Time to Kill (1989 film)",
+        "David Weissman",
+        "Deadfall (1993 film)",
+        "Gone in 60 Seconds (2000 film)",
+        "Drive Angry",
+        "It Could Happen to You (1994 film)",
+        "City of Angels (film)",
+        "The Family Man"
+      ],
+      "sentences": [
+        [
+          "Ungod is the debut album released in 1994 on Columbia Records by the American industrial rock band Stabbing Westward.",
+          " The album was recorded in six weeks of 1993 in Chiswick, England, and released on February 15, 1994.",
+          " With adequate album sales and touring with the likes of Depeche Mode a second album was warranted, \"Wither Blister Burn & Peel\".",
+          " The guitar line in the chorus of the song \"Ungod\" was later used in Filter's song \"Hey Man, Nice Shot.\"",
+          " Stuart Zechman, who was also playing guitar for Filter at the time, took the riff and showed it to Stabbing Westward who ended up using it as well.",
+          " The song \"Nothing\" appeared in the \"Bad Boys\" movie starring Will Smith, Martin Lawrence and T\u00e9a Leoni, but was not featured on the official soundtrack album.",
+          " The song also accompanied the credits of the film \"Johnny Mnemonic\" and was included on the film's soundtrack, along with the song \"Lost\".",
+          " \"Lost\", \"Lies\" and \"Can't Happen Here\" were used in the film \"Mortal Kombat\", but Stabbing Westward refused to include it in the official soundtrack.",
+          " The \"Thread Mix\" of \"Violent Mood Swings\" was included in the Clerks soundtrack."
+        ],
+        [
+          "Season of the Witch is a 2011 American historical fantasy adventure film starring Nicolas Cage and Ron Perlman and directed by Dominic Sena with extensive uncredited reshoots by Brett Ratner.",
+          " Cage and Perlman star as Teutonic Knights, who return from the Crusades to find their fatherland ruined by the Black Death.",
+          " Two church elders accuse a girl (Claire Foy) of being a witch responsible for the destruction; they command the two knights to transport the girl to a monastery so the monks can lift her curse from the land.",
+          " The film draws inspiration from the 1957 film \"The Seventh Seal\".",
+          " It reunited Sena and Cage who had previously worked together on \"Gone in 60 Seconds\"."
+        ],
+        [
+          "Time to Kill (Italian: Tempo di uccidere ) is a 1989 Italian drama film starring Nicolas Cage and Italian actors Ricky Tognazzi and Giancarlo Giannini .",
+          " It is directed by Giuliano Montaldo.",
+          " The film is set in 1936, when Ethiopia was an Italian colony, and was filmed in Zimbabwe.",
+          " It is based on the novel with the same name written by Ennio Flaiano."
+        ],
+        [
+          "David Weissman is a screenwriter and director.",
+          " His film credits include \"The Family Man\" (2000), \"Evolution\" (2001), and \"\"When in Rome\"\" (2010)."
+        ],
+        [
+          "Deadfall is a 1993 crime drama film directed by Christopher Coppola.",
+          " Coppola co-wrote the script with Nick Vallelonga.",
+          " The film stars Michael Biehn, Nicolas Cage, Charlie Sheen, James Coburn, and Peter Fonda.",
+          " It is also the prime influence on the song 'Deadfall', written by the American hardcore punk band Snot.",
+          " A prequel/sequel, \"Arsenal\", starring Nicolas Cage as his character Eddie King, was released in 2017."
+        ],
+        [
+          "Gone in 60 Seconds is a 2000 American action heist film, starring Nicolas Cage, Angelina Jolie, Giovanni Ribisi, Christopher Eccleston, Robert Duvall, Vinnie Jones, and Will Patton.",
+          " The film was directed by Dominic Sena, written by Scott Rosenberg, and produced by Jerry Bruckheimer, producer of \"The Rock\" and \"Con Air\" (both of which starred Cage) and \"Armageddon\" (which starred Patton), and is a loose remake of the 1974 H.B. Halicki film of the same name."
+        ],
+        [
+          "Drive Angry is a 2011 American fantasy action film starring Nicolas Cage and Amber Heard, and directed by Patrick Lussier.",
+          " It was released on February 25, 2011.",
+          " Shot in 3-D, the film was met with a mixed reception and grossed almost $29 million."
+        ],
+        [
+          "It Could Happen to You is a 1994 American romantic comedy-drama film starring Nicolas Cage and Bridget Fonda.",
+          " It is the story of New York City police officer (Cage) who wins the lottery and splits his winnings with a waitress (Fonda).",
+          " This basic premise was inspired by a real-life incident."
+        ],
+        [
+          "City of Angels is a 1998 American romantic fantasy film directed by Brad Silberling and starring Nicolas Cage and Meg Ryan.",
+          " Set in Los Angeles, California, the film is a loose remake of Wim Wenders' 1987 film \"Wings of Desire\" (\"Der Himmel \u00fcber Berlin\"), which was set in Berlin.",
+          " As with the original, \"City of Angels\" tells the story of an angel (Cage) who falls in love with a mortal woman (Ryan), and wishes to become human in order to be with her.",
+          " With the guidance of a man (Dennis Franz) who has already made the transition from immortality, the angel falls and discovers the human experience."
+        ],
+        [
+          "The Family Man is a 2000 American romantic comedy-drama film directed by Brett Ratner, written by David Diamond and David Weissman, and starring Nicolas Cage and T\u00e9a Leoni.",
+          " Cage's production company, Saturn Films, helped produce the film.",
+          " The film centers on a man who sees what could have been had he made a different decision 13 years prior."
+        ]
+      ]
+    },
+    "task_id": "5a877e5d5542993e715abf7d"
+  },
+  {
+    "id": "5a77cb335542997042120b3a",
+    "question": "What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?",
+    "answer": "John John Florence",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "MEO Rip Curl Pro Portugal",
+        "MEO Rip Curl Pro Portugal",
+        "John John Florence",
+        "John John Florence"
+      ],
+      "sent_id": [
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    "context": {
+      "title": [
+        "Coco Ho",
+        "Moche Rip Curl Pro Portugal 2015",
+        "John John Florence",
+        "Moche Rip Curl Pro Portugal 2014",
+        "MEO Rip Curl Pro Portugal 2017",
+        "Supertubos",
+        "Andy Irons",
+        "MEO Rip Curl Pro Portugal 2016",
+        "Barton Lynch",
+        "MEO Rip Curl Pro Portugal"
+      ],
+      "sentences": [
+        [
+          "Coco Malia Camille Hapaikekoa Ho (born April 28, 1991) is a professional Hawaiian surfer born in Honolulu, Hawaii.",
+          " She began surfing at 7 years old, following in the footsteps of her family.",
+          " Today, Coco has won over 25 surfing awards and has been voted a top three fan favorite in Surfer magazine\u2019s Surfer Poll."
+        ],
+        [
+          "The Moche Rip Curl Pro Portugal 2015 was an event of the Association of Surfing Professionals for 2015 ASP World Tour."
+        ],
+        [
+          "John \"John\" Alexander Florence (born 18 October 1992) is an American professional surfer.",
+          " He is known as \"one of the most dominant Pipe surfers of his era\" and has most recently won the title of 2016 World Surf League Men's Champion, thus naming him the best surfer in the world.",
+          " He is the first Hawaiian champion since 3 times world champion Andy Irons."
+        ],
+        [
+          "The Moche Rip Curl Pro Portugal 2014 is an event of the Association of Surfing Professionals for 2014 ASP World Tour."
+        ],
+        [
+          "The MEO Rip Curl Pro Portugal 2017 is an event of the World Surf League for the 2017 World Surf League Men's Championship Tour."
+        ],
+        [
+          "The Supertubos (Portuguese for \"Supertubes\") is a beach located in Peniche, Portugal, which due to its great conditions of surfing and its curvy waves and tubes helds every year the MEO Rip Curl Pro Portugal, one of the World Surf League Men's Championship Tour events."
+        ],
+        [
+          "Philip Andrew Irons (July 24, 1978November 2, 2010) was an American professional surfer.",
+          " Irons learned to surf on the dangerous and shallow reefs of the North Shore in Kauai, Hawaii.",
+          " Over the course of his professional career, he won three world titles (2002, 2003, 2004), three Quiksilver Pro France titles (2003, 2004, 2005), two Rip Curl Pro Search titles (2006 and 2007) and 20 elite tour victories including the Vans Triple Crown of Surfing four times from 2002-2006.",
+          " On September 3, 2010 he won the Billabong Pro Teahupoo in Tahiti.",
+          " He and his family hosted the Annual Irons Brothers Pinetrees Classic, a contest for youngsters.",
+          " The Governor of Hawaii declared February 13 forever \"Andy Irons Day\".",
+          " He is the only surfer to have won a title at every venue on the ASP calendar."
+        ],
+        [
+          "The MEO Rip Curl Pro Portugal 2016 was an event of the World Surf League for 2016 World Surf League Men's Championship Tour."
+        ],
+        [
+          "Barton Lynch (born August 9, 1963) is an Australian surfer known for his competitive prowess and style.",
+          " In 1988, he was crowned ASP World Tour Champion.",
+          " He also won the 1991 Rip Curl Pro.",
+          " In 1998, he was inducted into the Australian Surfing Hall of Fame, and in 2000, he was inducted into the Australian Sporting Hall of Fame."
+        ],
+        [
+          "MEO Rip Curl Pro Portugal formerly known as \"Moche Rip Curl Pro Portugal\" or \"Rip Curl Pro Portugal\" is a professional surfing competition of the ASP World Tour held every year in October at the Supertubos beach in Peniche, Portugal.",
+          " The event was first founded in 2009 as \"Rip Curl Search Portugal\".",
+          " The defending champion is the 2016 WSL champion, John John Florence who won the event in 2016."
+        ]
+      ]
+    },
+    "task_id": "5a77cb335542997042120b3a"
+  },
+  {
+    "id": "5ab96ab755429970cfb8eacd",
+    "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+    "answer": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Delirium (Ellie Goulding album)",
+        "Delirium (Ellie Goulding album)",
+        "On My Mind (Ellie Goulding song)",
+        "On My Mind (Ellie Goulding song)"
+      ],
+      "sent_id": [
+        0,
+        3,
+        0,
+        2
+      ]
+    },
+    "context": {
+      "title": [
+        "Halcyon (album)",
+        "Love Me like You Do",
+        "Outside (Calvin Harris song)",
+        "On My Mind (Ellie Goulding song)",
+        "Army (Ellie Goulding song)",
+        "Delirium World Tour",
+        "Flashlight (DJ Fresh song)",
+        "Delirium (Ellie Goulding album)",
+        "Something in the Way You Move",
+        "List of songs recorded by Ellie Goulding"
+      ],
+      "sentences": [
+        [
+          "Halcyon is the second studio album by English singer and songwriter Ellie Goulding, released on 5 October 2012 by Polydor Records.",
+          " It was recorded between 2011 and 2012, during promotion of her debut album, \"Lights\" (2010).",
+          " Goulding worked with several producers on the album, including Jim Eliot, Starsmith, Billboard, Justin Parker, MONSTA, Madeon and Mike Spencer, in addition to collaborating with artists such as Tinie Tempah and Calvin Harris."
+        ],
+        [
+          "\"Love Me like You Do\" is a song recorded by English singer Ellie Goulding for the \"Fifty Shades of Grey\" (2015).",
+          " The song was written by Savan Kotecha, Ilya Salmanzadeh, Tove Lo, Max Martin and Ali Payami; the latter two also produced it.",
+          " Goulding was selected to sing the track.",
+          " It was released on 7 January 2015 as the second single from the soundtrack.",
+          " The song was also included on Goulding's third studio album, \"Delirium\" (2015)."
+        ],
+        [
+          "\"Outside\" is a song by Scottish DJ and record producer Calvin Harris from his fourth studio album, \"Motion\" (2014).",
+          " The song features English singer Ellie Goulding and was released on 20 October 2014 as the fourth single from the album.",
+          " It marks the second collaboration between Harris and Goulding, following the single \"I Need Your Love\" (2013).",
+          " \"Outside\" is also included on the deluxe edition of Goulding's third studio album, \"Delirium\"."
+        ],
+        [
+          "\"On My Mind\" is a song by English singer Ellie Goulding from her third studio album \"Delirium\" (2015).",
+          " It was released as the album's lead single on 17 September 2015.",
+          " It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh.",
+          " \"On My Mind\" is an electropop and R&B song whose instrumentation consists of scratchy guitars, trap drums, slapped beats and sharp, syncopated electronica.",
+          " Lyrically, \"On My Mind\" talks about a one-night stand with someone the protagonist shouldn't be with, having a dichotomy between heart and head.",
+          " Though firmly denied by Goulding, many critics considered it an answer song to Ed Sheeran's \"Don't\"."
+        ],
+        [
+          "\"Army\" is a song by English singer and songwriter Ellie Goulding from her third studio album, \"Delirium\" (2015).",
+          " The song was released on 9 January 2016 as the album's second single."
+        ],
+        [
+          "The Delirium World Tour is the third headlining concert tour by British singer and songwriter Ellie Goulding to promote her third studio album, \"Delirium\" (2015).",
+          " The tour consists of 4 legs, European, North American, Summer Festivals and Oceanic.",
+          " Including 89 dates, 88 cities, The tour commenced on 21 January 2016, at Barclaycard Arena in Hamburg, Germany and concluded on 12 May 2017, at OLM Souissi in Rabat, Morocco as a part of the Mawazine Festival."
+        ],
+        [
+          "\"Flashlight\" is a song by English singer and songwriter Ellie Goulding featuring production work from DJ Fresh, released as the fourth single from Fresh's forthcoming fourth studio album.",
+          " It was released on 28 September 2014 in the United Kingdom as a single, although it was previously out on Goulding's album from 2013.",
+          " The song features English singer and songwriter Ellie Goulding and also included as one of the tracks on Goulding's \"Halcyon Days\" (2013), the reissue of her second studio album, \"Halcyon\" (2012).",
+          " The Invisible Men assisted the artists in writing the song."
+        ],
+        [
+          "Delirium is the third studio album by English singer and songwriter Ellie Goulding, released on 6 November 2015 by Polydor Records.",
+          " Music critics were generally impressed by the overall production of the record, although they were ambivalent in regards to its originality.",
+          " It debuted at number three on the UK Albums Chart and the US \"Billboard\" 200, earning Goulding her highest-charting record in the latter country and her highest first-week sales figures in both territories.",
+          " The album spawned three singles: \"On My Mind\", \"Army\" and \"Something in the Way You Move\"."
+        ],
+        [
+          "\"Something in the Way You Move\" is a song by English singer and songwriter Ellie Goulding from her third studio album, \"Delirium\" (2015).",
+          " The song was serviced to contemporary hit radio in the United States on 19 January 2016 as the album's second single in North America, and third overall.",
+          " It reached number 51 on the UK Singles Chart and number 43 on the US \"Billboard\" Hot 100."
+        ],
+        [
+          "English singer and songwriter Ellie Goulding has recorded songs for three studio albums and guest features.",
+          " After signing a contract with record label Polydor Records in July 2009, Goulding began to work on her debut studio album, \"Lights\", which was ultimately released in February 2010.",
+          " The first single released from the album was \"Under the Sheets\", which Goulding wrote in collaboration with Starsmith.",
+          " Starsmith co-wrote four other songs and served as the album's primary producer.",
+          " Goulding also collaborated with Jonny Lattimer on the singles \"Starry Eyed\" and \"The Writer\", and shared writing credits with Fraser T Smith on \"Your Biggest Mistake\".",
+          " In November 2010, the singer re-released \"Lights\" as \"Bright Lights\", which included the standard version of the album and several new songs.",
+          " She collaborated with Richard Stannard and Ash Howes on \"Lights\" and recorded a cover version of Elton John's \"Your Song\".",
+          " At this time, Goulding also contributed guest vocals on the song \"Wonderman\" for Tinie Tempah's debut studio album \"Disc-Overy\" (2010)."
+        ]
+      ]
+    },
+    "task_id": "5ab96ab755429970cfb8eacd"
+  },
+  {
+    "id": "5a8e3ea95542995a26add48d",
+    "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "answer": "Greenwich Village, New York City",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Big Stone Gap (film)",
+        "Adriana Trigiani"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Just Another Romantic Wrestling Comedy",
+        "Kingston Morning",
+        "Nola (film)",
+        "Adriana Trigiani",
+        "Great Eastern Conventions",
+        "New York Society of Model Engineers",
+        "Clinton, Minnesota",
+        "Hamish and Andy's Gap Year",
+        "I Love NY (2015 film)",
+        "Big Stone Gap (film)"
+      ],
+      "sentences": [
+        [
+          "Just Another Romantic Wrestling Comedy is a 2006 film starring April Hunter and Joanie Laurer.",
+          " This Romantic comedy film was premiered at New Jersey and New York City on December 1, 2006 and was released on DVD in the United States and the United Kingdom on April 17, 2007.",
+          " After the film's DVD release \"Just Another Romantic Wrestling Comedy\" won an \"Honorable Mention\" award at the New Jersey International Festival awards.",
+          " The release is being handled by \"Victory Multimedia\"."
+        ],
+        [
+          "Kingston Morning is Dave Eggar's 4th solo release recorded in Brooklyn, New York; Kingston, Jamaica; and Big Stone Gap, Virginia; and released by Domo Records.",
+          " \"Itsbynne Reel\" was nominated at the 53rd Grammy Awards for \"Best Instrumental Arrangement\"."
+        ],
+        [
+          "Nola is a 2003 American romantic comedy film written and directed by Alan Hruska.",
+          " It depicts the struggle of a young woman trying to survive in New York City while looking for her birth father.",
+          " It premiered in New York City on July 23, 2004."
+        ],
+        [
+          "Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, film director, and entrepreneur based in Greenwich Village, New York City.",
+          " Trigiani has published a novel a year since 2000."
+        ],
+        [
+          "Great Eastern Conventions, Inc. was an entertainment company which produced comic book conventions, most actively during the years 1987-1996.",
+          " In New York City, the Great Eastern shows filled the gap between the mid-1980s demise of the annual Comic Art Convention and Creation Conventions, and the establishment of promoter Michael Carbonaro's annual Big Apple Comic Con in 1996.",
+          " From 1993\u20131995, Great Eastern hosted two New York City shows annually at the Jacob K. Javits Convention Center.",
+          " Great Eastern also ran shows in New Jersey, Pennsylvania, Massachusetts, Oregon, Minnesota, and Texas."
+        ],
+        [
+          "The New York Society of Model Engineers (NYSME) was originally incorporated in 1926 in New York City.",
+          " There are published records that show the Society existed as early as 1905.",
+          " In its early years, the organization moved to and from various locations throughout Manhattan.",
+          " AT that time it was basically a gentlemen's club of members who were interested in all types of model building.",
+          " In 1926 the Society was formalized and incorporated under the laws of the State of New York.",
+          " This was done so that the Society could obtain a permit to use a lake in New York City's Central Park for model motor boat races.",
+          " It was also at this time that the Society began construction of its first Model Railroad \" The Union Connecting\".",
+          " Over the next twenty years, the Society moved from its original location to two other locations.",
+          " Each move doubling the size of the previous location and of course doubling the size of the model train layout.",
+          " During WW2 many Society members were called to service in the Armed Forces.",
+          " Regrettably, the largest of the layouts had to be dismantled.",
+          " The location of the layout in the basement of the Astor Building was requested for the war effort.",
+          " The dismantling was done with care, with salvaged usable materials going into scrap drives for the War effort.",
+          " As members returned after the War a new location was searched for.",
+          " This led to an invitation from the Lackawanna Railroad to move into their Passenger Terminal in Hoboken,NJ.",
+          " They had the space for what would become the largest model railroad in the world at that time.",
+          " The space?",
+          " Only the ornate waiting room for the recently discontinued ferry boats to 23rd Street in New York City.",
+          " Here the layout was built.",
+          " It was based on the Lackawanna Railroad from Hoboken to Scranton, Pa.",
+          " It was magnificent; from the scale model of the Hoboken Terminal to the soaring Delaware Water Gap.",
+          " During the early-1950s the organization moved to its current location in Carlstadt, New Jersey."
+        ],
+        [
+          "Clinton is a city in Big Stone County, Minnesota, United States.",
+          " The city was named for New York Governor DeWitt Clinton.",
+          " The population was 449 at the 2010 census."
+        ],
+        [
+          "Hamish & Andy's Gap Year is a Logie Award winning comedy series following Hamish Blake and Andy Lee, a pair of Australian comedians, on their trips to various international locations.",
+          " The first season saw the boys visiting America for ten episodes and broadcast their show weekly from New York City.",
+          " In its second season in 2012, the show was titled \"Hamish & Andy's Euro Gap Year\" and seven episodes were broadcast from The Lord Stanley, a disused pub in East London, England.",
+          " The third season known as \"Hamish and Andy's Gap Year Asia\" in 2013 was broadcast from a bar in Bangkok, Thailand, called 'The Raintree'."
+        ],
+        [
+          "I Love NY, also known as I Love New Year, is an Indian romantic comedy film directed by Radhika Rao and Vinay Sapru starring Sunny Deol and Kangana Ranaut in lead roles.",
+          " The film is produced by Bhushan Kumar and Krishan Kumar under the banner of Super Cassettes Industries Ltd.",
+          " The film was extensively shot in Mumbai, New York City and Bangkok.",
+          " The main plot was taken from the Russian romantic comedy \"The Irony of Fate\" (1976).",
+          " After numerous delays, the film released on 10 July 2015."
+        ],
+        [
+          "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+          " Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.",
+          " The film had its world premiere at the Virginia Film Festival on November 6, 2014."
+        ]
+      ]
+    },
+    "task_id": "5a8e3ea95542995a26add48d"
+  },
+  {
+    "id": "5abd259d55429924427fcf1a",
+    "question": "Are both Dictyosperma, and Huernia described as a genus?",
+    "answer": "yes",
+    "type": "comparison",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Dictyosperma",
+        "Huernia"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "Dictyosperma",
+        "Huernia"
+      ],
+      "sentences": [
+        [
+          "Dictyosperma is a monotypic genus of flowering plant in the palm family found in the Mascarene Islands in the Indian Ocean (Mauritius, R\u00e9union and Rodrigues).",
+          " The sole species, Dictyosperma album, is widely cultivated in the tropics but has been farmed to near extinction in its native habitat.",
+          " It is commonly called princess palm or hurricane palm, the latter owing to its ability to withstand strong winds by easily shedding leaves.",
+          " It is closely related to, and resembles, palms in the \"Archontophoenix\" genus.",
+          " The genus is named from two Greek words meaning \"net\" and \"seed\" and the epithet is Latin for \"white\", the common color of the crownshaft at the top of the trunk."
+        ],
+        [
+          "The genus Huernia (family Apocynaceae, subfamily Asclepiadoideae) consists of stem succulents from Eastern and Southern Africa, first described as a genus in 1810.",
+          " The flowers are five-lobed, usually somewhat more funnel- or bell-shaped than in the closely related genus \"Stapelia\", and often striped vividly in contrasting colours or tones, some glossy, others matt and wrinkled depending on the species concerned.",
+          " To pollinate, the flowers attract flies by emitting a scent similar to that of carrion.",
+          " The genus is considered close to the genera \"Stapelia\" and \"Hoodia\".",
+          " The name is in honour of Justin Heurnius (1587\u20131652) a Dutch missionary who is reputed to have been the first collector of South African Cape plants.",
+          " His name was actually mis-spelt by the collector."
+        ]
+      ]
+    },
+    "task_id": "5abd259d55429924427fcf1a"
+  },
+  {
+    "id": "5a8a3e745542996c9b8d5e70",
+    "question": "What is the name for the adventure in \"Tunnels and Trolls\", a game designed by Ken St. Andre?",
+    "answer": "Arena of Khazan",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Arena of Khazan",
+        "Tunnels &amp; Trolls"
+      ],
+      "sent_id": [
+        0,
+        0
+      ]
+    },
+    "context": {
+      "title": [
+        "St. Andre (Goa Assembly constituency)",
+        "Tunnels &amp; Trolls",
+        "St. Andre's Parish",
+        "Jon St. Andre",
+        "Ken St. Andre",
+        "Mercenaries, Spies and Private Eyes",
+        "Starfaring",
+        "Crank Caverns",
+        "Arena of Khazan",
+        "Tunnels &amp; Trolls: Crusaders of Khazan"
+      ],
+      "sentences": [
+        [
+          "St. Andre Vidhan Sabha Constituency is one of the 40 Goa Legislative Assembly constituencies of the state of Goa in southern India.",
+          " St. Andre is also one of the 20 constituencies falling under the North Goa Lok Sabha constituency."
+        ],
+        [
+          "Tunnels & Trolls (abbreviated \"T&T\") is a fantasy role-playing game designed by Ken St. Andre and first published in 1975 by Flying Buffalo.",
+          " The second modern role-playing game published, it was written by Ken St. Andre to be a more accessible alternative to \"Dungeons & Dragons\" and is suitable for solitaire, group, and play-by-mail gameplay."
+        ],
+        [
+          "St. Andre's Parish is a former parish of the Roman Catholic Diocese of Portland, located Biddeford, Maine.",
+          " The parish was founded in 1860 to serve the city's large French-Canadian and French-American communities.",
+          " On July 1, 2008, St. Andres was merged into the newly formed Good Shepherd Parish, made up of Saint Joseph's Church in Biddeford, Saint Mary's Church in Biddeford, Most Holy Trinity Church in Saco, Notre Dame Church in Saco, Saint Margaret's Church in Old Orchard Beach, Saint Lukes in Old Orchard Beach, Saint Brendan's in Biddeford Pool,and St. Phillip's Church in Lyman.",
+          " Of those 8 Churches, only Saint Joseph, Most Holy Trinity, Saint Margaret, and Saint Philip remain open.",
+          " (St. Brendan's has always, and continues to serve as a summer chapel.)",
+          " The parish complex of four buildings, including the church, rectory, convent, and school, was listed on the National Register of Historic Places in 2015, at which time most of it stood vacant."
+        ],
+        [
+          "Jon St. Andre (born December 8, 1939 in Ishpeming, Michigan) is an American former ski jumper who competed in the 1960 Winter Olympics."
+        ],
+        [
+          "Kenneth Eugene St. Andre (born on April 28, 1947 in Ogden, Utah) is an American fantasy author and game designer, best known for his work with \"Tunnels & Trolls\" and \"Wasteland\".",
+          " He has been an active member of \"The Science Fiction and Fantasy Writers of America\" since 1989."
+        ],
+        [
+          "Mercenaries, Spies and Private Eyes (\"MSPE\") is a tabletop role-playing game designed and written by Michael A. Stackpole and first published in April 1983 by Blade, a division of Flying Buffalo, Inc.",
+          " A second edition was later published by Sleuth Publications, but Flying Buffalo continues to distribute the game.",
+          " \"MSPE\"'s mechanics are based on those of \"Tunnels and Trolls\", with the addition of a skill system for characters.",
+          " A few adventure modules were also released for \"MSPE\".",
+          " The ruleset of 1987 video game \"Wasteland\", on which Michael A. Stackpole worked, is based on \"MSPE\"; as the upcoming 2013 sequel \"Wasteland 2\" will use similar mechanics, so it too can be seen as based on MSPE."
+        ],
+        [
+          "Starfaring is a science fiction role-playing game created by Ken St. Andre and published by Flying Buffalo in August 1976."
+        ],
+        [
+          "Crank Caverns is the common name of the remains of the Rainford Delph Quarry near Crank in St. Helens, Merseyside.",
+          " It is a network of underground tunnels and caverns, as well as an extensive woodland.",
+          " Information in the St. Helens local history archives states that sandstone quarrying began here as early as 1730.",
+          " As the quarry expanded, the cost of purchasing land to open cast mine it increased, so it was decided to opt for a different method.",
+          " Instead of quarrying out the stone, they would mine it out, following a seam of stone until it ran out.",
+          " This resulted in the network of caves, tunnels and shafts we see today.",
+          " Rainford Delph is listed as a Colliery by 1854, under the ownership of Charles Howarth or Yorkshire Charlie as he was known locally by 1880.",
+          " Mining finally ceased and the woods and caverns were used as a game reserve by the Earl of Derby until 1939, when they became a storage facility for ammunition for the anti-aircraft position at Crank.",
+          " After the war, the caverns ceased use as a game reserve.",
+          " Today, Crank Caverns are not officially open to the public and due to their increasing instability, attempts have been made to close access to the caverns and tunnels themselves.",
+          " Despite this, the site is still physically accessible from a nearby public footpath and is still a draw for generations of curious locals who wish to explore, many having heard the numerous local myths and legends from an early age."
+        ],
+        [
+          "Arena of Khazan is a 1979 role-playing game adventure for \"Tunnels & Trolls\" published by Flying Buffalo."
+        ],
+        [
+          "Crusaders of Khazan is a computer adaptation of the tabletop role-playing game \"Tunnels and Trolls\", developed and published by New World Computing in 1990 for the PC, FM Towns, PC-88 and PC-98.",
+          " The game is available from Flying Buffalo and in Fiery Dragon's \"Tunnels and Trolls 30th Anniversary Edition\"."
+        ]
+      ]
+    },
+    "task_id": "5a8a3e745542996c9b8d5e70"
+  },
+  {
+    "id": "5a8f4c8d554299458435d5a3",
+    "question": "Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?",
+    "answer": "more than 70 countries",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Scott Parkin",
+        "Halliburton"
+      ],
+      "sent_id": [
+        1,
+        1
+      ]
+    },
+    "context": {
+      "title": [
+        "Yvonne Ridley",
+        "Mobil Producing Nigeria",
+        "Scott Parkin",
+        "Halliburton",
+        "PRX-07034",
+        "Exxon",
+        "Oregon and Transcontinental Company",
+        "Corporate synergy",
+        "Religious Technology Center",
+        "Dummy corporation"
+      ],
+      "sentences": [
+        [
+          "Yvonne Ridley (born 23 April 1958) is a British journalist who was a chair of the National Council of the now defunct Respect Party.",
+          " She was captured by the Taliban in 2001, and two years later converted to Islam after giving her captors an understanding that she would study Islam if they agreed to release her.",
+          " She is a vocal supporter of Palestine, a cause she took up as a schoolgirl and is also a critic of the political ideology of Zionism and vocal critic of Western media portrayals and foreign policy in the War on Terror, and has undertaken speaking tours throughout the Muslim world as well as America, Europe and Australia.",
+          " She has been called \"something close to a celebrity in the Islamic world\" by the journalist Rachel Cooke, and in 2008 was voted the \"most recognisable woman in the Islamic world\" by Islam Online."
+        ],
+        [
+          "Mobil Producing Nigeria (MPN) \"is one of three\" Nigerian subsidiaries of the petroleum company ExxonMobil.",
+          " It began operations in 1955.",
+          " All of its operations are offshore, where it owns 90 platforms on 3200 km2 of territory.",
+          " MPN is the second largest producer of crude oil in Nigeria after Shell.",
+          " Erha field/vessel is the recent offshore deployment of ExxonMobil FPSO in Nigeria partnering with Nigerian National Petroleum Corporation."
+        ],
+        [
+          "Scott Parkin (born 1969, Garland, Texas is an anti-war, environmental and global justice organizer, former community college history instructor, and a founding member of the Houston Global Awareness Collective.",
+          " He has been a vocal critic of the American invasion of Iraq, and of corporations such as Exxonmobil and Halliburton.",
+          " Since 2006, he has worked as an campaigner for the Rainforest Action Network, organizing campaigns against Bank of America, Citibank, TXU and the Keystone XL Pipeline.",
+          " He also organizes with Rising Tide North America."
+        ],
+        [
+          "The Halliburton Company, an American multinational corporation.",
+          " One of the world's largest oil field service companies, it has operations in more than 70 countries.",
+          " It owns hundreds of subsidiaries, affiliates, branches, brands, and divisions worldwide and employs approximately 50,000 people."
+        ],
+        [
+          "PRX-07034 is a selective 5-HT receptor antagonist.",
+          " It has cognition and memory-enhancing properties and potently decreases food intake and body weight in rodents.",
+          " PRX-07034 was under development by Epix Pharmaceuticals for the treatment of obesity and cognitive impairment associated with Alzheimer's disease and schizophrenia but upon the company collapsing due to lack of funds the compound was auctioned to another corporation."
+        ],
+        [
+          "Exxon was the brand name of oil and natural resources company Exxon Corporation, prior to 1972 known as Standard Oil Company of New Jersey.",
+          " In 1999, Exxon Corporation merged with Mobil to form ExxonMobil.",
+          " The \"Exxon\" brand is still used by ExxonMobil's downstream operations as a brand for certain of its gas stations, motor fuel and related products (the highest concentration of which are located in New Jersey, Pennsylvania, Texas and in the Mid-Atlantic and Southeastern states).",
+          " Standard Oil Company of New Jersey was one of the Seven Sisters that dominated the global petroleum industry from the mid-1940s to the 1970s."
+        ],
+        [
+          "The Oregon and Transcontinental Company was a 19th-century holding company in the United States, organized by Henry Villard in 1881 to control the Northern Pacific Railroad and Oregon Railway and Navigation Company.",
+          " It was incorporated in Oregon.",
+          " New Jersey passed legislation in 1889 to facilitate the control of other companies by another corporation with a goal of encouraging trusts to convert into holding companies and relocate to that state.",
+          " Oregon and Transcontinental in 1890 re-incorporated as a holding company in New Jersey and became the North American Company so that it could take advantage of these expanded corporate powers and invest in a wider range of businesses."
+        ],
+        [
+          "Corporate synergy refers to a financial benefit that a corporation expects to realize when it merges with or acquires another corporation.",
+          " Corporate synergy occurs when corporations interact congruently."
+        ],
+        [
+          "The Religious Technology Center (RTC) is an American non-profit corporation that was founded in 1982 by the Church of Scientology to control and oversee the use of all of the trademarks, symbols and texts of Scientology and Dianetics.",
+          " Although RTC controls their use, those works are owned by another corporation, the Church of Spiritual Technology which is doing business as L. Ron Hubbard Library, registered in Los Angeles County, California."
+        ],
+        [
+          "A dummy corporation or dummy company is an entity created to serve as a front or cover for one or more companies.",
+          " It can have the appearance of being real (logo, website, and sometimes employing actual staff), but lacks the capacity to function independently.",
+          " The dummy corporation's sole purpose is to protect \"an individual or another corporation from liability in either contract or import\"."
+        ]
+      ]
+    },
+    "task_id": "5a8f4c8d554299458435d5a3"
+  },
+  {
+    "id": "5a713ea95542994082a3e6e4",
+    "question": "Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?",
+    "answer": "Apalachees",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "Alvaro Mexia",
+        "Alvaro Mexia",
+        "Indigenous peoples of Florida"
+      ],
+      "sent_id": [
+        0,
+        1,
+        2
+      ]
+    },
+    "context": {
+      "title": [
+        "High Commission of Australia, London",
+        "Diplomatic mission",
+        "Diplomatic bag",
+        "Embassy of China, London",
+        "Alvaro Mexia",
+        "Embassy of the United States, Nairobi",
+        "List of diplomatic missions of Azerbaijan",
+        "Head of mission",
+        "United States Mission to the European Union",
+        "Indigenous peoples of Florida"
+      ],
+      "sentences": [
+        [
+          "The High Commission of Australia in London is the diplomatic mission of Australia in the United Kingdom.",
+          " It is located in Australia House, a Grade II listed building.",
+          " It is both Australia's first diplomatic mission and the longest continuously occupied diplomatic mission in the United Kingdom."
+        ],
+        [
+          "A diplomatic mission or foreign mission is a group of people from one state or an organisation present in another state to represent the sending state/organisation officially in the receiving state.",
+          " In practice, a diplomatic mission usually denotes the resident mission, namely the embassy, which is the office of a country's diplomatic representatives in the capital city of another country, whereas consulates are diplomatic missions which are not performed in the capital of the receiving state.",
+          " As well as being a diplomatic mission to the country in which it is situated, it may also be a non-resident permanent mission to one or more other countries.",
+          " There are thus resident and non-resident embassies."
+        ],
+        [
+          "A diplomatic bag, also known as a diplomatic pouch, is a container with certain legal protections used for carrying official correspondence or other items between a diplomatic mission and its home government or other diplomatic, consular, or otherwise official entities.",
+          " The physical concept of a \"diplomatic bag\" is flexible and therefore can take many forms (e.g., a cardboard box, briefcase, duffel bag, large suitcase, crate or even a shipping container).",
+          " Additionally, a diplomatic bag usually has some form of lock and/or tamper-evident seal attached to it in order to deter or detect interference by unauthorized third parties.",
+          " The most important point is that as long as it is externally marked to show its status, the \"bag\" has diplomatic immunity from search or seizure, as codified in article 27 of the 1961 Vienna Convention on Diplomatic Relations.",
+          " It may only contain articles intended for official use.",
+          " It is often escorted by a diplomatic courier, who is similarly immune from arrest and detention."
+        ],
+        [
+          "The Embassy of China in London is the diplomatic mission of China in the United Kingdom.",
+          " The Embassy in London is China's only embassy in the UK, alongside two Consulates-General in Edinburgh and Manchester.",
+          " Established in 1877 as the Chinese Legation, the London mission was China's first permanent overseas diplomatic mission.",
+          " It has served as the diplomatic mission of the Qing Empire, Republic of China and (since 1950) the People's Republic of China.",
+          " It was the location of the Qing Empire's detention of Sun Yat-sen, an important episode in the Chinese revolution of 1911.",
+          " It remains today the focal point for events relating to China held in the United Kingdom, including celebrations in 2012 to commemorate 40 years of diplomatic relations between the UK and the People's Republic of China."
+        ],
+        [
+          "Alvaro Mexia was a 17th-century Spanish explorer and cartographer of the east coast of Florida.",
+          " Mexia was stationed in St Augustine and was given a diplomatic mission to the native populations living south of St. Augustine and in the Cape Canaveral area.",
+          " This mission resulted in a \"Period of Friendship\" between the Spanish and the Ais native population."
+        ],
+        [
+          "The Embassy of the United States of America to Kenya (also known as Embassy Nairobi by the State Department), located in Nairobi, is home to the diplomatic mission of the United States to the Republic of Kenya.",
+          " The embassy opened in central Nairobi in 1964, when the United States established diplomatic relations with Kenya.",
+          " In 1998, the original embassy was the target of a terrorist attack, after which a new embassy building was constructed in Gigiri, a suburb of Nairobi, in 2003.",
+          " The US diplomatic mission to Somalia is also based at the Nairobi embassy."
+        ],
+        [
+          "Although Azerbaijan initiated diplomatic relations with Western and other countries since the Safavids dynasty in XVI century, the first diplomatic body - the Ministry of Foreign Affairs was established in 1918 when Azerbaijan was formed as a republic for the first time and Mehmet Hasan Hac\u0131nkski became the first minister.",
+          " The parliament sent the diplomatic delegation to the Ottoman State after signing the first international document - the Pact of Peace and Friendship - with this state and on this agreement, the Ottoman State became the first country recognizing independence of the ADR.",
+          " The next step, the \"Friendship and Peace\" treaty with Iran was signed on 20 March 1919.",
+          " And the diplomatic mission of Azerbaijan had started to work as a consulate in Tehran and other cities.",
+          " However, this successful revival continued until the Russian army entered Baku on April 28, 1920.",
+          " The diplomatic delegation of the Republic attended the Paris Peace Conference, 1919.",
+          " As a result of the national democratic movement that started in Azerbaijan in 1988-1990, the country restored its independence on 5 February, 1991.",
+          " Afterwards, Azerbaijan started to create bilateral relations with other countries.",
+          " In this regard, the diplomatic missions have been established in foreign countries.",
+          " Today Azerbaijan has embassies and consulates in more than 70 countries.",
+          " Recent diplomatic missions started to operate in Brasil, Australia and Vietnam."
+        ],
+        [
+          "In diplomatic usage, head of mission (HOM) or chief of mission (COM) from the French \"chef de mission diplomatique\" (CMD) is the head of a diplomatic representation, such as an ambassador, high commissioner, nuncio, charg\u00e9 d'affaires, permanent representative, and to a consul-general or consul.",
+          " Depending on the context, it may also refer to the heads of certain international organizations' representative offices.",
+          " Certain other titles or usages that would qualify as a head of mission or equivalent also exist.",
+          " While they are primarily referred to by the other titles mentioned above, it is common for the diplomatic corps of several countries to use deputy head of mission or deputy chief of mission (DCM) as the primary title for the second in command of a diplomatic mission."
+        ],
+        [
+          "The United States Mission to the European Union (USEU) is the diplomatic mission of the United States to the European Union; it is based in Brussels, Belgium.",
+          " The US has maintained diplomatic relations with the EU and its predecessors since 1953.",
+          " The first predecessor of the current mission was the US diplomatic mission to the European Coal and Steel Community in Luxembourg, which opened in 1956.",
+          " In 1961, the US Mission to the European Communities was established in Brussels, which later became the United States Mission to the European Union, upon the latter's establishment in 1993."
+        ],
+        [
+          "The Indigenous peoples of Florida lived in what is now known as Florida for more than 12,000 years before the time of first contact with Europeans.",
+          " However, the indigenous Floridians had largely died out by the early 18th century.",
+          " Some Apalachees migrated to Louisiana, where their descendants now live, some were taken to Cuba and Mexico by the Spanish in the 18th century, and a few may have been absorbed into the Seminole and Miccosukee tribes."
+        ]
+      ]
+    },
+    "task_id": "5a713ea95542994082a3e6e4"
+  },
+  {
+    "id": "5ae1f4cb554299234fd0436d",
+    "question": "What is the inhabitant of the city where  122nd SS-Standarte was formed in2014",
+    "answer": "276,170 inhabitants",
+    "type": "bridge",
+    "level": "hard",
+    "supporting_facts": {
+      "title": [
+        "122nd SS-Standarte",
+        "Strasbourg"
+      ],
+      "sent_id": [
+        0,
+        2
+      ]
+    },
+    "context": {
+      "title": [
+        "122nd SS-Standarte",
+        "122nd Hydroplane Liaison Squadron",
+        "122nd Fighter Aviation Squadron",
+        "Strasbourg",
+        "122nd Division",
+        "122nd Ohio Infantry",
+        "122nd Infantry Regiment (United States)",
+        "122d Fighter Squadron",
+        "122nd (Muskoka) Battalion, CEF",
+        "122nd Division (Imperial Japanese Army)"
+      ],
+      "sentences": [
+        [
+          "The 122nd SS-Standarte was a regimental command of the Allgemeine-SS that was formed in the city of Strasbourg during World War II.",
+          " The Standarte was activated on November 12, 1940, and reached battalion strength by the end of the year.",
+          " The command was a successor to the previously disbanded 121st SS-Standarte, also situated in Strasbourg."
+        ],
+        [
+          "The 122nd Hydroplane Liaison Squadron (\"Serbo-Croatian: 122.",
+          " hidroavijacijska eskadrila za vezu / 122.",
+          " \u0445\u0438\u0434\u0440\u043e\u0430\u0432\u0438\u0458\u0430\u0446\u0438\u0458\u0441\u043a\u0430 \u0435\u0441\u043a\u0430\u0434\u0440\u0438\u043b\u0430 \u0437\u0430 \u0432\u0435\u0437\u0443\") was an aviation squadron of Yugoslav Air Force formed on July 24, 1949, as 122nd Hydroplane Section (\"Serbo-Croatian: 122.",
+          " hidroavijacijsko odeljenje/ 122.",
+          " \u0445\u0438\u0434\u0440\u043e\u0430\u0432\u0438\u0458\u0430\u0446\u0438\u0458\u0441\u043a\u043e \u043e\u0434\u0435\u0459\u0435\u045a\u0435\") as part of Yugoslav Navy."
+        ],
+        [
+          "The 122nd Fighter Aviation Squadron (\"Serbo-Croatian: 122.",
+          " lova\u010dka avijacijska eskadrila / 122.",
+          " \u043b\u043e\u0432\u0430\u0447\u043a\u0430 \u0430\u0432\u0438\u0458\u0430\u0446\u0438\u0458\u0441\u043a\u0430 \u0435\u0441\u043a\u0430\u0434\u0440\u0438\u043b\u0430\") was an aviation squadron of Yugoslav Air Force established in April 1961 as part of 94th Fighter Aviation Regiment at Skopski Petrovac military airport."
+        ],
+        [
+          "Strasbourg ( , ] ; Alsatian: \"Strossburi\"; German: \"Stra\u00dfburg\" ] ) is the capital and largest city of the Grand Est region of France and is the official seat of the European Parliament.",
+          " Located close to the border with Germany in the historic region of Alsace, it is the capital of the Bas-Rhin d\u00e9partement.",
+          " In 2014, the city proper had 276,170 inhabitants and both the Eurom\u00e9tropole de Strasbourg (Greater Strasbourg) and the Arrondissement of Strasbourg had 484,157 inhabitants.",
+          " Strasbourg's metropolitan area had a population of 773,347 in 2013 (not counting the section across the border in Germany), making it the ninth largest metro area in France and home to 13% of the Grand Est region's inhabitants.",
+          " The transnational Eurodistrict Strasbourg-Ortenau had a population of 915,000 inhabitants in 2014."
+        ],
+        [
+          "In military terms, 122nd Division or 122nd Infantry Division may refer to:"
+        ],
+        [
+          "The 122nd Ohio Volunteer Infantry (or 122nd OVI) was an infantry regiment in the Union Army during the American Civil War."
+        ],
+        [
+          "The 122nd Infantry Regiment is an infantry regiment of the United States Army.",
+          " It is a component of the Georgia Army National Guard and traces its roots back to the year 1857.",
+          " It exists today as the 122nd Regiment\u2013Regional Training Institute."
+        ],
+        [
+          "The 122nd Fighter Squadron (122nd FS) is a unit of the Louisiana Air National Guard 159th Fighter Wing located at Naval Air Station Joint Reserve Base New Orleans, Louisiana.",
+          " The 122nd is equipped with the F-15C/D Eagle."
+        ],
+        [
+          "The 122nd Battalion, CEF was a unit in the Canadian Expeditionary Force during the First World War.",
+          " Based in Huntsville, Ontario, the unit began recruiting in late 1915 in the Muskoka district.",
+          " After sailing to England in June 1917, the battalion was absorbed into the Canadian Forestry Depot on June 9, 1917.",
+          " The 122nd Battalion, CEF had one Officer Commanding: Lieut-Col.",
+          " D. M. Grant."
+        ],
+        [
+          "The 122nd Division (\u7b2c122\u5e2b\u56e3 , Dai-hyakunij\u016bni Shidan ) was an infantry division of the Imperial Japanese Army.",
+          " Its call sign was the Maizuru Division (\u821e\u9db4\u5175\u56e3 , Maizuru Heidan ) .",
+          " It was formed 16 January in Mudanjiang as a triangular division.",
+          " It was a part of a batch of eight simultaneously created divisions comprising the 121st, 122nd, 123rd, 124th, 125th, 126th, 127th and 128th Divisions.",
+          " The nucleus for the formation was the 4th Independent Border Group and the remnants of the 11th Division."
+        ]
+      ]
+    },
+    "task_id": "5ae1f4cb554299234fd0436d"
+  }
+]

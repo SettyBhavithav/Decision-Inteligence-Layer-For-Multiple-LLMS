@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "version": "2.4-SINGLE-SOURCE-OF-TRUTH",
+    "total_runs": 80,
+    "total_unique_tasks": 20,
+    "total_domains": 4
+  },
+  "overall_metrics": {
+    "overall_run_accuracy": 0.875,
+    "overall_run_accuracy_pct": "87.5%",
+    "recalculated_ece_binned": 0.05,
+    "mean_confidence": 0.925,
+    "fallback_rate_pct": "0.0%",
+    "capability_mode": true
+  },
+  "domain_breakdown": {
+    "finance": {
+      "total_runs": 20,
+      "total_correct": 17,
+      "mean_run_accuracy": 0.85,
+      "heterogeneous_task_count": 5,
+      "heterogeneous_correct_count": 5,
+      "heterogeneous_task_accuracy": 1.0
+    },
+    "medicine": {
+      "total_runs": 20,
+      "total_correct": 20,
+      "mean_run_accuracy": 1.0,
+      "heterogeneous_task_count": 5,
+      "heterogeneous_correct_count": 5,
+      "heterogeneous_task_accuracy": 1.0
+    },
+    "legal": {
+      "total_runs": 20,
+      "total_correct": 16,
+      "mean_run_accuracy": 0.8,
+      "heterogeneous_task_count": 5,
+      "heterogeneous_correct_count": 4,
+      "heterogeneous_task_accuracy": 0.8
+    },
+    "software": {
+      "total_runs": 20,
+      "total_correct": 17,
+      "mean_run_accuracy": 0.85,
+      "heterogeneous_task_count": 5,
+      "heterogeneous_correct_count": 4,
+      "heterogeneous_task_accuracy": 0.8
+    }
+  },
+  "suite_breakdown": {
+    "Homogeneous_Llama11B": {
+      "total_runs": 20,
+      "correct_runs": 17,
+      "accuracy": 0.85,
+      "accuracy_pct": "85.0%",
+      "mean_confidence": 0.925,
+      "mean_latency_sec": 135.71
+    },
+    "Homogeneous_Nemotron30B": {
+      "total_runs": 20,
+      "correct_runs": 17,
+      "accuracy": 0.85,
+      "accuracy_pct": "85.0%",
+      "mean_confidence": 0.925,
+      "mean_latency_sec": 519.36
+    },
+    "Homogeneous_Suite3": {
+      "total_runs": 20,
+      "correct_runs": 18,
+      "accuracy": 0.9,
+      "accuracy_pct": "90.0%",
+      "mean_confidence": 0.925,
+      "mean_latency_sec": 49.73
+    },
+    "Heterogeneous_MultiCompany_4Distinct": {
+      "total_runs": 20,
+      "correct_runs": 18,
+      "accuracy": 0.9,
+      "accuracy_pct": "90.0%",
+      "mean_confidence": 0.925,
+      "mean_latency_sec": 312.19
+    }
+  }
+}

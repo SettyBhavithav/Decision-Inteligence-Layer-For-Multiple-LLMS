@@ -1,0 +1,32 @@
+[
+  {
+    "task_id": "leg_01",
+    "category": "Data Privacy & Compliance",
+    "query": "Outline mandatory technical security safeguards and statutory administrative fine ceilings under GDPR Article 32 and Article 83.",
+    "expected_facts": ["Pseudonymization and encryption of personal data", "72-hour breach notification requirement", "Fines up to 20,000,000 EUR or 4% of global turnover"]
+  },
+  {
+    "task_id": "leg_02",
+    "category": "Contractual Liability",
+    "query": "Evaluate commercial NDA confidentiality term obligations, legal order notification windows, and liability caps.",
+    "expected_facts": ["5-year confidentiality obligation post-termination", "10 business days advance written notice for legal orders", "Liability capped at 12-month trailing fees paid"]
+  },
+  {
+    "task_id": "leg_03",
+    "category": "Regulatory Audit",
+    "query": "Audit personal data breach notification window and Supervisory Authority notification timeline requirements under GDPR Article 33.",
+    "expected_facts": ["Notification required without undue delay", "Maximum 72 hours after becoming aware of breach"]
+  },
+  {
+    "task_id": "leg_04",
+    "category": "Intellectual Property & Licensing",
+    "query": "Identify exclusions to proprietary information confidentiality obligations under commercial NDA provisions.",
+    "expected_facts": ["Publicly known information prior to disclosure", "Independently developed information", "Required by valid judicial order"]
+  },
+  {
+    "task_id": "leg_05",
+    "category": "Risk Mitigation & Indemnity",
+    "query": "Analyze limitation of liability damages exclusions for consequential damages and indirect profit loss.",
+    "expected_facts": ["Exclusion of indirect, incidental, special, or consequential damages", "Cap tied to 12 months preceding fees"]
+  }
+]

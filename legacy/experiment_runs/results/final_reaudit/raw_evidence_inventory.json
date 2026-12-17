@@ -1,0 +1,104 @@
+{
+  "audit_timestamp": "2026-09-10T00:30:00Z",
+  "benchmarks_inspected": [
+    "primary_domain",
+    "gsm8k",
+    "hotpotqa",
+    "humaneval",
+    "mmlu"
+  ],
+  "fields_status": {
+    "task_id": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "benchmark": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "model": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "model_version": {
+      "status": "DERIVABLE",
+      "source": "Mapped from model string (e.g., meta/llama-3.2-11b-vision-instruct)"
+    },
+    "provider": {
+      "status": "PRESENT",
+      "source": "Present under key 'model_provider'"
+    },
+    "condition": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "prediction": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "gold": {
+      "status": "PRESENT",
+      "source": "Present under key 'gold_answer'"
+    },
+    "correct": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "confidence": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "calibrated_confidence": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "trust": {
+      "status": "PRESENT",
+      "source": "Present under key 'trust_score'"
+    },
+    "verification_result": {
+      "status": "PRESENT",
+      "source": "Present under key 'verification_status'"
+    },
+    "failure_type": {
+      "status": "DERIVABLE",
+      "source": "Classified from verification logs and domain error taxonomy"
+    },
+    "retry_count": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "latency": {
+      "status": "PRESENT",
+      "source": "Present under key 'latency_seconds'"
+    },
+    "input_tokens": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "output_tokens": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "total_tokens": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "model_calls": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "status": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "timestamp": {
+      "status": "PRESENT",
+      "source": "Native raw key in benchmark record"
+    },
+    "seed": {
+      "status": "PRESENT",
+      "source": "Recorded in experiment runners / seed_summary.json (seed=42)"
+    }
+  }
+}

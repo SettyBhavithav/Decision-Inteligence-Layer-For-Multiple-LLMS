@@ -1,0 +1,13 @@
+dataset: "GAIA"
+official_source: "https://huggingface.co/datasets/gaia-benchmark/GAIA"
+split: "validation"
+sample_size: 10
+seed: 42
+eval_metric: "assistant_factual_exact_match"
+prompt_template: |
+  You are an expert general AI assistant solving a complex task.
+  Task Level: {level}
+  Answer the following question precisely, providing verifiable reasoning and a concise final answer.
+
+  Question:
+  {question}

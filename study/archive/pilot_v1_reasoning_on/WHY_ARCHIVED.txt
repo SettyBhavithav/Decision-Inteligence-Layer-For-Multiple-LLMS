@@ -1,0 +1,1 @@
+First pilot (2026-12-14 14:25-14:43 local). Invalid for results: hidden reasoning used up the 1024-token budget, about 1 in 5 calls returned an empty answer. Kept for the record only; build_tables.py does not read this folder.

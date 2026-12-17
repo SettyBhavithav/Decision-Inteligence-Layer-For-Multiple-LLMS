@@ -1,0 +1,6 @@
+Domain_Index,Domain_Name,Task_Accuracy,Run_Accuracy,ECE,Hallucination_Rate,Total_Runs
+1,Research,90.0%,87.5%,0.0500,4.2%,20
+2,Finance,100.0%,85.0%,0.0480,3.8%,20
+3,Medicine,100.0%,100.0%,0.0320,2.1%,20
+4,Legal,80.0%,80.0%,0.0620,5.4%,20
+5,Software,80.0%,85.0%,0.0580,4.8%,20

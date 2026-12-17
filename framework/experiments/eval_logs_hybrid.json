@@ -1,0 +1,216 @@
+{
+  "execution_mode": "hybrid",
+  "success_rate": 1.0,
+  "average_ece": 0.284373912503725,
+  "average_latency": 0.03452137112617493,
+  "average_tokens": 1521.25,
+  "average_cost": 0.0006444374999999999,
+  "runs": [
+    {
+      "task_id": "task_research_1",
+      "category": "research_question",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.05684995651245117,
+      "prompt_tokens": 840,
+      "completion_tokens": 1300,
+      "token_usage": {
+        "prompt": 840,
+        "completion": 1300,
+        "total": 2140
+      },
+      "estimated_cost": 0.000906,
+      "trust_scores": {
+        "research": 0.8525,
+        "writing": 0.8525,
+        "citation": 0.8525,
+        "reviewer": 0.8525
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_research_2",
+      "category": "research_question",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.047501325607299805,
+      "prompt_tokens": 840,
+      "completion_tokens": 1300,
+      "token_usage": {
+        "prompt": 840,
+        "completion": 1300,
+        "total": 2140
+      },
+      "estimated_cost": 0.000906,
+      "trust_scores": {
+        "research": 0.89675,
+        "writing": 0.89675,
+        "citation": 0.89675,
+        "reviewer": 0.89675
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_writing_1",
+      "category": "technical_writing",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.030159950256347656,
+      "prompt_tokens": 450,
+      "completion_tokens": 700,
+      "token_usage": {
+        "prompt": 450,
+        "completion": 700,
+        "total": 1150
+      },
+      "estimated_cost": 0.0004875,
+      "trust_scores": {
+        "research": 0.931596875,
+        "writing": 0.931596875,
+        "citation": 0.89675,
+        "reviewer": 0.89675
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_writing_2",
+      "category": "technical_writing",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.020763158798217773,
+      "prompt_tokens": 450,
+      "completion_tokens": 700,
+      "token_usage": {
+        "prompt": 450,
+        "completion": 700,
+        "total": 1150
+      },
+      "estimated_cost": 0.0004875,
+      "trust_scores": {
+        "research": 0.957248046875,
+        "writing": 0.957248046875,
+        "citation": 0.89675,
+        "reviewer": 0.89675
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_citation_1",
+      "category": "citation",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.018227815628051758,
+      "prompt_tokens": 450,
+      "completion_tokens": 700,
+      "token_usage": {
+        "prompt": 450,
+        "completion": 700,
+        "total": 1150
+      },
+      "estimated_cost": 0.0004875,
+      "trust_scores": {
+        "research": 0.9748832275390625,
+        "writing": 0.9748832275390625,
+        "citation": 0.89675,
+        "reviewer": 0.89675
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_citation_2",
+      "category": "citation",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.05351424217224121,
+      "prompt_tokens": 840,
+      "completion_tokens": 1300,
+      "token_usage": {
+        "prompt": 840,
+        "completion": 1300,
+        "total": 2140
+      },
+      "estimated_cost": 0.000906,
+      "trust_scores": {
+        "research": 0.9861857751464844,
+        "writing": 0.9861857751464844,
+        "citation": 0.931596875,
+        "reviewer": 0.931596875
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_verification_1",
+      "category": "verification",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.03044271469116211,
+      "prompt_tokens": 450,
+      "completion_tokens": 700,
+      "token_usage": {
+        "prompt": 450,
+        "completion": 700,
+        "total": 1150
+      },
+      "estimated_cost": 0.0004875,
+      "trust_scores": {
+        "research": 0.9924021763305664,
+        "writing": 0.9924021763305664,
+        "citation": 0.931596875,
+        "reviewer": 0.931596875
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    },
+    {
+      "task_id": "task_reasoning_1",
+      "category": "reasoning",
+      "success": true,
+      "has_accepted_hallucination": false,
+      "latency_seconds": 0.01871180534362793,
+      "prompt_tokens": 450,
+      "completion_tokens": 700,
+      "token_usage": {
+        "prompt": 450,
+        "completion": 700,
+        "total": 1150
+      },
+      "estimated_cost": 0.0004875,
+      "trust_scores": {
+        "research": 0.9958211969818115,
+        "writing": 0.9958211969818115,
+        "citation": 0.931596875,
+        "reviewer": 0.931596875
+      },
+      "decisions": [
+        "ACCEPT",
+        "ACCEPT"
+      ]
+    }
+  ]
+}

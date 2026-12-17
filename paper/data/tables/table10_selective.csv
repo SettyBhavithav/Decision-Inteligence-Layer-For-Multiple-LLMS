@@ -1,0 +1,5 @@
+answer and score,n,acc. at 25% coverage,acc. at 50%,acc. at 75%,acc. at 100%,AURC
+"CoT answer, calibrated 5-sample confidence",2196,96.9,94.7,92.4,83.8,0.0601
+"CoT answer, calibrated 3-sample confidence",2196,96.7,94.8,92.2,83.8,0.0631
+"SC-5 answer, vote share",2196,89.9,89.9,89.9,84.1,0.107
+"DILS answer, calibrated 5-sample confidence",2196,96.6,94.5,92.3,84.0,0.0618

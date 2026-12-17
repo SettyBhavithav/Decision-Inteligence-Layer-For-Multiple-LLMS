@@ -1,0 +1,12 @@
+2. But I would fix these before presenting
+
+This is the important part.
+
+🔴 Issue 1 — Don't say "Target Publication Venue: IEEE TKDE / ACM TOSEM"
+
+Your slide currently says:
+
+Target Publication Venue: IEEE Transactions on Knowledge and D
+<truncated 3365 bytes>
+methodology/implementation review expects.
+

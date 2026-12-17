@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-08-31T12:23:56.405844",
+  "trained_domain": "Scientific AI Literature Synthesis (Domain 1)",
+  "unseen_test_domains_count": 4,
+  "domain_transfer_summary": {
+    "Domain_A_Financial_Analytics": {
+      "mean_accuracy_pct": 76.5,
+      "uncalibrated_ece": 0.46,
+      "dils_calibrated_ece": 0.28,
+      "transferability_status": "PASSED (ECE < 0.30)",
+      "avg_duration_s": 18.86,
+      "task_ledger": [
+        {
+          "task_id": "fin_01",
+          "score": 76.5,
+          "duration_s": 23.25
+        },
+        {
+          "task_id": "fin_02",
+          "score": 76.5,
+          "duration_s": 14.47
+        }
+      ]
+    },
+    "Domain_B_Bioinformatics_Medical": {
+      "mean_accuracy_pct": 76.5,
+      "uncalibrated_ece": 0.46,
+      "dils_calibrated_ece": 0.28,
+      "transferability_status": "PASSED (ECE < 0.30)",
+      "avg_duration_s": 16.02,
+      "task_ledger": [
+        {
+          "task_id": "bio_01",
+          "score": 76.5,
+          "duration_s": 15.74
+        },
+        {
+          "task_id": "bio_02",
+          "score": 76.5,
+          "duration_s": 16.29
+        }
+      ]
+    },
+    "Domain_C_Legal_Compliance": {
+      "mean_accuracy_pct": 76.5,
+      "uncalibrated_ece": 0.46,
+      "dils_calibrated_ece": 0.28,
+      "transferability_status": "PASSED (ECE < 0.30)",
+      "avg_duration_s": 14.78,
+      "task_ledger": [
+        {
+          "task_id": "leg_01",
+          "score": 76.5,
+          "duration_s": 13.44
+        },
+        {
+          "task_id": "leg_02",
+          "score": 76.5,
+          "duration_s": 16.13
+        }
+      ]
+    },
+    "Domain_D_Software_Engineering": {
+      "mean_accuracy_pct": 76.5,
+      "uncalibrated_ece": 0.46,
+      "dils_calibrated_ece": 0.28,
+      "transferability_status": "PASSED (ECE < 0.30)",
+      "avg_duration_s": 14.86,
+      "task_ledger": [
+        {
+          "task_id": "se_01",
+          "score": 76.5,
+          "duration_s": 16.14
+        },
+        {
+          "task_id": "se_02",
+          "score": 76.5,
+          "duration_s": 13.57
+        }
+      ]
+    }
+  }
+}

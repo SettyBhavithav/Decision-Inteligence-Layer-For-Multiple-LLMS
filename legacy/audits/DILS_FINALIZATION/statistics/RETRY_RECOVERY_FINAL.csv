@@ -1,0 +1,6 @@
+domain,initial_failures,verifier_rejections,api_retries,successful_recoveries,unrecovered_failures,recovery_rate_pct
+finance,6,6,3,6,0,100.0%
+medicine,5,5,2,5,0,100.0%
+legal,8,8,4,6,2,75.0%
+software,7,7,4,6,1,85.7%
+TOTAL,26,26,13,23,3,88.46%

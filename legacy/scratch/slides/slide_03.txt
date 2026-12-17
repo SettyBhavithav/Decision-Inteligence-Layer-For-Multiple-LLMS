@@ -1,0 +1,48 @@
+Slide 3: Proposed Solution: The DILS Shield Middleware
+
+Core Philosophy: Decouple generation from verification through dynamic trust scoring, continuous confidence calibration, and targeted feedback loops.
+
+Key Innovation Pillars:
+
+Heterogeneous Model Routing: Mitigates correlated blind spots by routing subtasks across structurally diverse model families (e.g., MiniMax MoE, Meta Llama, Nvidia Nemotron).
+
+Dynamic Trust Engine: Continuously tracks agent track records using exponential moving averages with quadratic hallucination penalties.
+
+Platt-Calibrated Confidence Engine: Maps multi-dimensional agent signals into true empirical correctness probabilities ($ECE \le 0.0500$).
+
+Autonomous Self-Recovery Loop: Intercepts flawed responses and delivers targeted diagnostic feedback for iterative redrafting, achieving an 88.46% self-recovery rate.
+
+[ User Query ] ──► [ Planner / Researcher / Writer ] (Cognitive Layer)
+
+                               │ (Initial Draft)
+
+                               ▼
+
+            [ DILS SHIELD MIDDLEWARE: Tier 2 & Tier 3 ]
+
+       ┌───────────────────────┴───────────────────────┐
+
+       ▼                                               ▼
+
+[ Dynamic Trust Engine ]                   [ LLM-as-a-Judge Verifier ]
+
+[ Platt Confidence Calibrator ]             [ Ground Truth Claim Match ]
+
+       └───────────────────────┬───────────────────────┘
+
+                               ▼
+
+                   { Decision Gate: Reliability }
+
+                    /                          \
+
+       PASS (Rel ≥ 0.65)              FAIL (Attempts < 3)
+
+              │                                  │
+
+              ▼                                  ▼
+
+    [ Final Verified Output ]        [ Autonomous Targeted Redraft ]
+
+                                        (Loops back to Writer)
+

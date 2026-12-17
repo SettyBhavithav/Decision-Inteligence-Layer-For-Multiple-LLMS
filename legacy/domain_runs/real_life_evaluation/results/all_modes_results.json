@@ -1,0 +1,385 @@
+{
+  "simulation": {
+    "Config 3": {
+      "success_rate": 0.875,
+      "f1_score": 0.8312499999999999,
+      "ece": 0.4329,
+      "bypass_rate": 0.2608695652173913,
+      "latency": 0.04632735252380371,
+      "cost": 0.000129375,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 0.875,
+          "avg_latency": 0.04632735252380371,
+          "ece": 0.4329,
+          "bypass_rate": 0.2608695652173913
+        }
+      ]
+    },
+    "Config 6": {
+      "success_rate": 0.875,
+      "f1_score": 0.8312499999999999,
+      "ece": 0.4329,
+      "bypass_rate": 0.2608695652173913,
+      "latency": 0.045779645442962646,
+      "cost": 0.000129375,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 0.875,
+          "avg_latency": 0.045779645442962646,
+          "ece": 0.4329,
+          "bypass_rate": 0.2608695652173913
+        }
+      ]
+    },
+    "Config 7": {
+      "success_rate": 0.875,
+      "f1_score": 0.8312499999999999,
+      "ece": 0.4329,
+      "bypass_rate": 0.2608695652173913,
+      "latency": 0.04612186551094055,
+      "cost": 0.000129375,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 0.875,
+          "avg_latency": 0.04612186551094055,
+          "ece": 0.4329,
+          "bypass_rate": 0.2608695652173913
+        }
+      ]
+    },
+    "anova": {
+      "f_statistic": 0.0,
+      "p_value": 1.0
+    }
+  },
+  "hybrid": {
+    "Config 3": {
+      "success_rate": 1.0,
+      "ece": 0.2844,
+      "latency": 2.88,
+      "cost": 0.00064,
+      "bypass_rate": 0.0,
+      "raw_runs": []
+    },
+    "Config 6": {
+      "success_rate": 1.0,
+      "ece": 0.2844,
+      "latency": 2.81,
+      "cost": 0.00064,
+      "bypass_rate": 0.0,
+      "raw_runs": []
+    },
+    "Config 7": {
+      "success_rate": 1.0,
+      "ece": 0.2844,
+      "latency": 2.72,
+      "cost": 0.00064,
+      "bypass_rate": 0.0,
+      "raw_runs": []
+    }
+  },
+  "real": {
+    "Config 1": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.29208749014507196,
+      "bypass_rate": 0.0,
+      "latency": 106.74630789955457,
+      "cost": 0.0005549999999999999,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 119.28509429097176,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 118.83183208107948,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 82.12199732661247,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        }
+      ]
+    },
+    "Config 2": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.29208749014507196,
+      "bypass_rate": 0.0,
+      "latency": 106.70609802007675,
+      "cost": 0.0005549999999999999,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 83.33723971247673,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 131.6617615520954,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 105.11929279565811,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        }
+      ]
+    },
+    "Config 3": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.2984751503544144,
+      "bypass_rate": 0.08823529411764706,
+      "latency": 238.277135938406,
+      "cost": 0.0010533125,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 261.843152731657,
+          "ece": 0.2985239714314387,
+          "bypass_rate": 0.08823529411764706
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 243.8220920264721,
+          "ece": 0.29299609960281137,
+          "bypass_rate": 0.08823529411764706
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 209.16616305708885,
+          "ece": 0.30390538002899314,
+          "bypass_rate": 0.08823529411764706
+        }
+      ]
+    },
+    "Config 4": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.29208749014507196,
+      "bypass_rate": 0.0,
+      "latency": 112.16112555066745,
+      "cost": 0.0005549999999999999,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 114.77285903692245,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 110.77937957644463,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 110.93113803863525,
+          "ece": 0.29208749014507196,
+          "bypass_rate": 0.0
+        }
+      ]
+    },
+    "Config 5": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.28793893399560017,
+      "bypass_rate": 0.0,
+      "latency": 87.6147134701411,
+      "cost": 0.0006046874999999999,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 111.65776064991951,
+          "ece": 0.2879623617890368,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 73.46700739860535,
+          "ece": 0.28792722009888183,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 77.71937236189842,
+          "ece": 0.28792722009888183,
+          "bypass_rate": 0.0
+        }
+      ]
+    },
+    "Config 6": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.2871602551618487,
+      "bypass_rate": 0.030303030303030304,
+      "latency": 569.570535014073,
+      "cost": 0.0007166875,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 1447.298451244831,
+          "ece": 0.28808620917431593,
+          "bypass_rate": 0.09090909090909091
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 86.06737676262856,
+          "ece": 0.28792722009888183,
+          "bypass_rate": 0.0
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 175.34577703475952,
+          "ece": 0.2854673362123483,
+          "bypass_rate": 0.0
+        }
+      ]
+    },
+    "Config 7": {
+      "success_rate": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "ece": 0.30989355056780915,
+      "bypass_rate": 0.0728328173374613,
+      "latency": 197.4066802362601,
+      "cost": 0.00109125,
+      "raw_runs": [
+        {
+          "seed": 0,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 183.27067106962204,
+          "ece": 0.2974382334741774,
+          "bypass_rate": 0.08823529411764706
+        },
+        {
+          "seed": 1,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 235.46922117471695,
+          "ece": 0.3019537807156133,
+          "bypass_rate": 0.025
+        },
+        {
+          "seed": 2,
+          "success_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "avg_latency": 173.4801484644413,
+          "ece": 0.3302886375136368,
+          "bypass_rate": 0.10526315789473684
+        }
+      ]
+    },
+    "anova": {
+      "f_statistic": 0.0,
+      "p_value": 1.0
+    }
+  }
+}

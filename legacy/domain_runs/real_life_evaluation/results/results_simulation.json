@@ -1,0 +1,57 @@
+{
+  "Config 3": {
+    "success_rate": 0.875,
+    "f1_score": 0.8312499999999999,
+    "ece": 0.4329,
+    "bypass_rate": 0.2608695652173913,
+    "latency": 0.04632735252380371,
+    "cost": 0.000129375,
+    "raw_runs": [
+      {
+        "seed": 0,
+        "success_rate": 0.875,
+        "avg_latency": 0.04632735252380371,
+        "ece": 0.4329,
+        "bypass_rate": 0.2608695652173913
+      }
+    ]
+  },
+  "Config 6": {
+    "success_rate": 0.875,
+    "f1_score": 0.8312499999999999,
+    "ece": 0.4329,
+    "bypass_rate": 0.2608695652173913,
+    "latency": 0.045779645442962646,
+    "cost": 0.000129375,
+    "raw_runs": [
+      {
+        "seed": 0,
+        "success_rate": 0.875,
+        "avg_latency": 0.045779645442962646,
+        "ece": 0.4329,
+        "bypass_rate": 0.2608695652173913
+      }
+    ]
+  },
+  "Config 7": {
+    "success_rate": 0.875,
+    "f1_score": 0.8312499999999999,
+    "ece": 0.4329,
+    "bypass_rate": 0.2608695652173913,
+    "latency": 0.04612186551094055,
+    "cost": 0.000129375,
+    "raw_runs": [
+      {
+        "seed": 0,
+        "success_rate": 0.875,
+        "avg_latency": 0.04612186551094055,
+        "ece": 0.4329,
+        "bypass_rate": 0.2608695652173913
+      }
+    ]
+  },
+  "anova": {
+    "f_statistic": 0.0,
+    "p_value": 1.0
+  }
+}

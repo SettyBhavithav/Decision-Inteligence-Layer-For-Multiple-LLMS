@@ -1,0 +1,146 @@
+2. But I would fix these before presenting
+
+This is the important part.
+
+🔴 Issue 1 — Don't say "Target Publication Venue: IEEE TKDE / ACM TOSEM"
+
+Your slide currently says:
+
+Target Publication Venue: IEEE Transactions on Knowledge and Data Engineering / ACM Transactions on Software Engineering and Methodology
+
+For a Review 3 project presentation, this is unnecessary and can invite questions such as:
+
+"Why are you claiming a TKDE/TOSEM target?"
+
+I'd change it to:
+
+Publication Goal: Peer-Reviewed Conference / Journal Publication
+
+Then you can separately tell your professor that you're planning a conference version and an extended journal version.
+
+🔴 Issue 2 — Slide 6 mixes two different calibration formulations
+
+You currently show:
+
+Platt-Scaled Logistic Confidence Calibration
+
+and then immediately show:
+
+C_comp = 0.5 V_coverage + 0.3 Q_credibility - 0.2 h_risk²
+
+These should be clearly separated.
+
+Say:
+
+Confidence feature construction
+
+$$ C_{\text{comp}} = 0.5V_{\text{coverage}} +0.3Q_{\text{credibility}} -0.2h_{\text{risk}}^2 $$
+
+↓
+
+Calibration
+
+$$ C_{\text{calibrated}} = \frac{1}{1+e^{-(w^Tx+b)}} $$
+
+That prevents your professor from asking:
+
+"Is the weighted formula itself Platt scaling?"
+
+Because it isn't. The logistic mapping is the Platt-style calibration layer; the weighted operational confidence calculation is the feature/input construction.
+
+🔴 Issue 3 — Slide 5 needs to clearly distinguish theoretical and operational trust
+
+You currently have both:
+
+$$ T_i^{t+1} = \alpha T_i^t +(1-\alpha)[V_i(1+\beta S_i)] $$
+
+and
+
+$$ Q_{\text{comp}} = 0.6v_t+0.4q_t-0.2h_t^2 $$
+
+That's okay if you explicitly label them.
+
+Use:
+
+Trust update model / longitudinal formulation
+
+and
+
+Operational composite trust calculation
+
+Then if your professor asks why there are two formulas, your answer is simply:
+
+"The first describes longitudinal trust updating, while the second is the operational quality calculation used to incorporate verification, quality and hallucination risk."
+
+🟠 Issue 4 — Don't overclaim "proves"
+
+Slide 9's speaker script says:
+
+"proving that our 55% accuracy gain cannot be attributed to random chance."
+
+Change "proving" to:
+
+"providing statistically significant evidence that the observed improvement is unlikely under the null hypothesis."
+
+That's much safer academically.
+
+Similarly, avoid words like:
+
+"proves"
+"eliminates"
+"guarantees"
+"error-free"
+
+Prefer:
+
+"demonstrates"
+"reduces"
+"supports"
+"observed improvement"
+🟠 Issue 5 — Slide 14 is the slide I would be most careful with
+
+It contains claims about:
+
+AutoGen
+MetaGPT
+comparative accuracy
+degeneration
+latency
+cost
+statistical significance
+
+If these results are not part of the same frozen, independently validated experimental ledger, don't put them into the Review 3 PPT.
+
+Your Review 3 already has enough evidence:
+
+Baseline → DILS → domain results → ablation → recovery → calibration.
+
+You don't need to create an avoidable question around external framework comparisons.
+
+If those comparison experiments are genuinely executed and documented, keep them. If they're only exploratory/internal results, move them to the journal work.
+
+3. One thing I would definitely keep
+Slide 12 — Ablation
+
+Keep it.
+
+This is probably one of the most valuable slides for Review 3 because the panel can ask:
+
+"How do you know every component is necessary?"
+
+And you have a direct experimental answer.
+
+For example:
+
+Full DILS → 90%
+
+Without Trust → 80%
+
+Without Calibration → 85%
+
+Without Verification → 61.6%
+
+Without Retry → 57.5%
+
+That's exactly the kind of evidence a methodology/implementation review expects.
+

@@ -1,0 +1,54 @@
+{
+  "primary_domain_benchmark": {
+    "test": "McNemar's Paired Test (Cluster-Corrected)",
+    "statistic_chi2": 8.1,
+    "p_value": 0.0044,
+    "significance": "p < 0.01 (Statistically Significant)",
+    "cohens_h": 1.1006,
+    "effect_size": "Large (h > 0.80)",
+    "wilson_ci_95": {
+      "dils_unique_task": [
+        0.7,
+        0.972
+      ],
+      "baseline_unique_task": [
+        0.194,
+        0.599
+      ],
+      "dils_runs_80": [
+        0.785,
+        0.931
+      ],
+      "baseline_runs_80": [
+        0.276,
+        0.486
+      ]
+    }
+  },
+  "external_benchmarks": {
+    "gsm8k": {
+      "n": 60,
+      "delta": "+10.0%",
+      "paired_diff": 6,
+      "p_value": 0.031
+    },
+    "hotpotqa": {
+      "n": 60,
+      "delta": "+13.3%",
+      "paired_diff": 8,
+      "p_value": 0.012
+    },
+    "humaneval": {
+      "n": 60,
+      "delta": "+6.7%",
+      "paired_diff": 4,
+      "p_value": 0.125
+    },
+    "mmlu": {
+      "n": 60,
+      "delta": "0.0%",
+      "paired_diff": 0,
+      "p_value": 1.0
+    }
+  }
+}

@@ -1,0 +1,1155 @@
+
+===========================================================
+FILE: 2022\Chain-of-Thought Prompting Elicits Reasoning.pdf
+===========================================================
+Chain-of-Thought Prompting Elicits Reasoning
+in Large Language Models
+Jason Wei Xuezhi Wang Dale Schuurmans Maarten Bosma
+Brian Ichter Fei Xia Ed H. Chi Quoc V . Le Denny Zhou
+Google Research, Brain Team
+{jasonwei,dennyzhou}@google.com
+Abstract
+We explore how generating a chain of thought—a series of intermediate reasoning
+steps—signiﬁcantly improves the ability of large language models to perform
+complex reasoning. In particular, we show how such reasoning abilities emerge
+naturally in sufﬁciently large language models via a simple method called chain-of-
+thought prompting, where a few chain of thought demonstrations are provided as
+exemplars in prompting.
+Experiments on three large language models show that chain-of-thought prompting
+improves performance on a range of arithmetic, commonsense, and symbolic
+reasoning tasks. The empirical gains can be striking. For instance, prompting a
+PaLM 540B with just eight chain-of-thought exemplars achieves state-of-the-art
+accuracy on the GSM8K benchmark of math word problems, surpassing even
+ﬁnetuned GPT-3 with a veriﬁer.
+A: The cafeteria had 23 apples originally. They used 
+20 to make lunch. So they had 23 - 20 = 3. They 
+bought 6 more apples, so they have 3 + 6 = 9. The 
+answer is 9.
+Chain-of-Thought Prompting
+Q: Roger has 5 tennis balls. He buys 2 more cans of 
+tennis balls. Each can has 3 tennis balls. How many 
+tennis balls does he have now? 
+A: The answer is 11. 
+Q: The cafeteria had 23 apples. If they used 20 to 
+make lunch and bought 6 more, how many apples 
+do they have?
+A: The answer is 27.
+Standard Prompting
+Q: Roger has 5 tennis balls. He buys 2 more cans of 
+tennis balls. Each can has 3 tennis balls. How many 
+tennis balls does he have now? 
+A: Roger started with 5 balls. 2 cans of 3 tennis balls 
+each is 6 tennis b
+
+===========================================================
+FILE: 2022\Language Models (Mostly) Know What They Know.pdf
+===========================================================
+Language Models (Mostly) Know What They Know
+Saurav Kadavath∗, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez,
+Nicholas Schiefer, Zac Hatﬁeld-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston,
+Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai,
+Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson,
+Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson,
+Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph,
+Ben Mann, Sam McCandlish, Chris Olah, Jared Kaplan∗
+Anthropic
+Abstract
+We study whether language models can evaluate the validity of their own claims and predict
+which questions they will be able to answer correctly. We ﬁrst show that larger models are
+well-calibrated on diverse multiple choice and true/false questions when they are provided
+in the right format. Thus we can approach self-evaluation on open-ended sampling tasks
+by asking models to ﬁrst propose answers, and then to evaluate the probability "P(True)"
+that their answers are correct. We ﬁnd encouraging performance, calibration, and scaling
+for P(True) on a diverse array of tasks. Performance at self-evaluation further improves
+when we allow models to consider many of their own samples before predicting the va-
+lidity of one speciﬁc possibility. Next, we investigate whether models can be trained to
+predict "P(IK)", the probability that "I know" the answer to a question, without reference
+to any particular proposed answer. Models perform well at predicting P(IK) and partially
+generalize across tasks, though they struggle with calibration of P(IK) on new tasks. The
+predicted P(IK) probabilities also increase appropriately in the presence of relevant source
+materials in the context, and in the presence of 
+
+===========================================================
+FILE: 2022\Large Language Models are Zero-Shot Reasoners.pdf
+===========================================================
+Large Language Models are Zero-Shot Reasoners
+Takeshi Kojima
+The University of Tokyo
+t.kojima@weblab.t.u-tokyo.ac.jp
+Shixiang Shane Gu
+Google Research, Brain Team
+Machel Reid
+Google Research∗
+Yutaka Matsuo
+The University of Tokyo
+Yusuke Iwasawa
+The University of Tokyo
+Abstract
+Pretrained large language models (LLMs) are widely used in many sub-ﬁelds of
+natural language processing (NLP) and generally known as excellent few-shot
+learners with task-speciﬁc exemplars. Notably, chain of thought (CoT) prompting,
+a recent technique for eliciting complex multi-step reasoning through step-by-
+step answer examples, achieved the state-of-the-art performances in arithmetics
+and symbolic reasoning, difﬁcult system-2 tasks that do not follow the standard
+scaling laws for LLMs. While these successes are often attributed to LLMs’
+ability for few-shot learning, we show that LLMs are decent zero-shot reasoners
+by simply adding “Let’s think step by step” before each answer. Experimental
+results demonstrate that our Zero-shot-CoT, using the same single prompt template,
+signiﬁcantly outperforms zero-shot LLM performances on diverse benchmark
+reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SV AMP),
+symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date
+Understanding, Tracking Shufﬂed Objects), without any hand-crafted few-shot
+examples, e.g. increasing the accuracy on MultiArith from 17.7% to 78.7% and
+GSM8K from 10.4% to 40.7% with large-scale InstructGPT model (text-davinci-
+002), as well as similar magnitudes of improvements with another off-the-shelf
+large model, 540B parameter PaLM. The versatility of this single prompt across
+very diverse reasoning tasks hints at untapped and understudied fundamental
+zero-shot capabilities of LLMs, sugg
+
+===========================================================
+FILE: 2022\Program of Thoughts Prompting Disentangling Computation from Reasoning for Numerical Reasoning Tasks.pdf
+===========================================================
+Published in Transactions on Machine Learning Research (10/2023)
+Program of Thoughts Prompting: Disentangling Computa-
+tion from Reasoning for Numerical Reasoning Tasks
+§,¶W enhu Chen∗,§Xueguang Ma∗,†Xinyi W ang,◦William W. Cohen
+§University of W aterloo
+¶V ector Institute, T oronto
+†University of California, Santa Barabra
+◦Google Research
+{wenhuchen,x93ma}@uwaterloo.ca, xinyi_wang@ucsb.edu, wcohen@google.com
+Reviewed on OpenReview: https://openreview.net/forum?id=YfZ4ZPt8zd
+Abstract
+Recently, there has been significant progress in teaching language models to perform step-by-
+step reasoning to solve complex numerical reasoning tasks. Chain-of-thoughts prompting
+(CoT) is the state-of-art method for many of these tasks. CoT uses language models to
+produce text describing reasoning, and computation, and finally the answer to a question.
+Here we propose ‘Program of Thoughts’ (PoT), which uses language models (mainly Codex)
+to generate text and programming language statements, and finally an answer. In PoT,
+the computation can be delegated to a program interpreter, which is used to execute the
+generated program, thus decoupling complex computation from reasoning and language
+understanding. We evaluate PoT on five math word problem datasets and three financial-
+QA datasets in both few-shot and zero-shot settings. We find that PoT has an average
+performance gain over CoT of around 12% across all datasets. By combining PoT with
+self-consistency decoding, we can achieve extremely strong performance on all the math
+datasets and financial datasets. All of our data and code will be released.
+1 Introduction
+Numerical reasoning is a long-standing task in artificial intelligence. A surge of datasets has been proposed
+recently to benchmark deep-learning models’ capabilities to perform 
+
+===========================================================
+FILE: 2022\ReAct Synergizing Reasoning and Acting in Language Models.pdf
+===========================================================
+Published as a conference paper at ICLR 2023
+REAC T: S YNERGIZING REASONING AND ACTING IN
+LANGUAGE MODELS
+Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2
+1Department of Computer Science, Princeton University
+2Google Research, Brain team
+1{shunyuy,karthikn}@princeton.edu
+2{jeffreyzhao,dianyu,dunan,izhak,yuancao}@google.com
+ABSTRACT
+While large language models (LLMs) have demonstrated impressive performance
+across tasks in language understanding and interactive decision making, their
+abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action
+plan generation) have primarily been studied as separate topics. In this paper, we
+explore the use of LLMs to generate both reasoning traces and task-speciﬁc actions
+in an interleaved manner, allowing for greater synergy between the two: reasoning
+traces help the model induce, track, and update action plans as well as handle
+exceptions, while actions allow it to interface with and gather additional information
+from external sources such as knowledge bases or environments. We apply our
+approach, named ReAct, to a diverse set of language and decision making tasks
+and demonstrate its effectiveness over state-of-the-art baselines in addition to
+improved human interpretability and trustworthiness. Concretely, on question
+answering (HotpotQA) and fact veriﬁcation (Fever), ReAct overcomes prevalent
+issues of hallucination and error propagation in chain-of-thought reasoning by
+interacting with a simple Wikipedia API, and generating human-like task-solving
+trajectories that are more interpretable than baselines without reasoning traces.
+Furthermore, on two interactive decision making benchmarks (ALFWorld and
+WebShop), ReAct outperforms imitation and reinforcement learning 
+
+===========================================================
+FILE: 2022\SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT.pdf
+===========================================================
+Published as a conference paper at ICLR 2023
+SELF -C ONSISTENCY IMPROVES CHAIN OF THOUGHT
+REASONING IN LANGUAGE MODELS
+Xuezhi Wang†‡ Jason Wei† Dale Schuurmans† Quoc Le† Ed H. Chi†
+Sharan Narang† Aakanksha Chowdhery† Denny Zhou†§
+†Google Research, Brain Team
+‡xuezhiw@google.com,§dennyzhou@google.com
+ABSTRACT
+Chain-of-thought prompting combined with pre-trained large language models has
+achieved encouraging results on complex reasoning tasks. In this paper, we propose
+a new decoding strategy, self-consistency, to replace the naive greedy decoding
+used in chain-of-thought prompting. It ﬁrst samples a diverse set of reasoning paths
+instead of only taking the greedy one, and then selects the most consistent answer
+by marginalizing out the sampled reasoning paths. Self-consistency leverages the
+intuition that a complex reasoning problem typically admits multiple different ways
+of thinking leading to its unique correct answer. Our extensive empirical evaluation
+shows that self-consistency boosts the performance of chain-of-thought prompting
+with a striking margin on a range of popular arithmetic and commonsense reasoning
+benchmarks, including GSM8K (+17.9%), SV AMP (+11.0%), AQuA (+12.2%),
+StrategyQA (+6.4%) and ARC-challenge (+3.9%).
+1 I NTRODUCTION
+Although language models have demonstrated remarkable success across a range of NLP tasks, their
+ability to demonstrate reasoning is often seen as a limitation, which cannot be overcome solely by
+increasing model scale (Rae et al., 2021; BIG-bench collaboration, 2021, inter alia). In an effort
+to address this shortcoming, Wei et al. (2022) have proposed chain-of-thought prompting, where
+a language model is prompted to generate a series of short sentences that mimic the reasoning
+process a person might employ in solving a task. Fo
+
+===========================================================
+FILE: 2022\STaR  Self-Taught Reasoner.pdf
+===========================================================
+STaR: Self-Taught Reasoner
+Bootstrapping Reasoning With Reasoning
+Eric Zelikman∗1, Yuhuai Wu∗12, Jesse Mu1, Noah D. Goodman1
+1Department of Computer Science, Stanford University
+2 Google Research
+{ezelikman, yuhuai, muj, ngoodman}@stanford.edu
+Abstract
+Generating step-by-step "chain-of-thought" rationales improves language model
+performance on complex reasoning tasks like mathematics or commonsense
+question-answering. However, inducing language model rationale generation cur-
+rently requires either constructing massive rationale datasets or sacriﬁcing accuracy
+by using only few-shot inference. We propose a technique to iteratively leverage a
+small number of rationale examples and a large dataset without rationales, to boot-
+strap the ability to perform successively more complex reasoning. This technique,
+the "Self-Taught Reasoner" (STaR), relies on a simple loop: generate rationales to
+answer many questions, prompted with a few rationale examples; if the generated
+answers are wrong, try again to generate a rationale given the correct answer; ﬁne-
+tune on all the rationales that ultimately yielded correct answers; repeat. We show
+that STaR signiﬁcantly improves performance on multiple datasets compared to a
+model ﬁne-tuned to directly predict ﬁnal answers, and performs comparably to ﬁne-
+tuning a 30× larger state-of-the-art language model on CommensenseQA. Thus,
+STaR lets a model improve itself by learning from its own generated reasoning.
+1 Introduction
+Human decision-making is often the result of extended chains of thought [1, 2]. Recent work has
+shown that explicit intermediate reasoning (“rationales”) can improve large language model (LLM)
+performance as well [ 3–8]. For example, [ 5] demonstrated that LLMs explicitly trained to use
+“scratchpads” for intermediate ste
+
+===========================================================
+FILE: 2022\Socratic Models Composing Zero-Shot Multimodal Reasoning with Language.pdf
+===========================================================
+Socratic Models: Composing Zero-Shot
+Multimodal Reasoning with Language
+Andy Zeng, Maria Attarian, Brian Ichter, Krzysztof Choromanski, Adrian Wong,
+Stefan Welker, Federico Tombari, Aveek Purohit, Michael S. Ryoo,
+Vikas Sindhwani, Johnny Lee, Vincent Vanhoucke, Pete Florence
+Google
+Abstract
+Large pretrained (e.g., “foundation”) models exhibit distinct capabilities depending
+on the domain of data they are trained on. While these domains are generic, they
+may only barely overlap. For example, visual-language models (VLMs) are trained
+on Internet-scale image captions, but large language models (LMs) are further
+trained on Internet-scale text with no images (e.g., spreadsheets, SAT questions,
+code). As a result, these models store different forms of commonsense knowledge
+across different domains. In this work, we show that this diversity is symbiotic,
+and can be leveraged through Socratic Models (SMs): a modular framework in
+which multiple pretrained models may be composed zero-shot i.e., via multimodal-
+informed prompting, to exchange information with each other and capture new
+multimodal capabilities, without requiring ﬁnetuning. With minimal engineering,
+SMs are not only competitive with state-of-the-art zero-shot image captioning
+and video-to-text retrieval, but also enable new applications such as (i) answering
+free-form questions about egocentric video, (ii) engaging in multimodal assistive
+dialogue with people (e.g., for cooking recipes) by interfacing with external APIs
+and databases (e.g., web search), and (iii) robot perception and planning.
+1 Introduction
+Large pretrained models (e.g., BERT [1], GPT-3 [2], CLIP [3]) have enabled impressive capabilities
+[4]: from zero-shot image classiﬁcation [ 3, 5], to high-level planning [ 6, 7]. Their capabilities
+depend on th
+
+===========================================================
+FILE: 2023\AUTOGEN ENABLING NEXT-GEN LLM.pdf
+===========================================================
+ICLR 2024 Workshop on LLM Agents
+AU T OGE N: E NABLING NEXT-GEN LLM
+APPLICATIONS VIA MULTI-AGENT CONVERSATION
+Qingyun Wu∗
+Pennsylvania State University
+Gagan Bansal
+Microsoft Research
+Jieyu Zhang
+University of Washington
+Yiran Wu
+Pennsylvania State University
+Beibin Li
+Microsoft Research
+Erkang Zhu
+Microsoft Research
+Li Jiang
+Microsoft
+Xiaoyun Zhang
+Microsoft
+Shaokun Zhang
+Pennsylvania State University
+Jiale Liu
+Pennsylvania State University
+Ahmed Hassan Awadallah
+Microsoft Research
+Ryen W. White
+Microsoft Research
+Doug Burger
+Microsoft Research
+Chi Wang∗
+Microsoft Research
+Agent Customization
+Flexible Conversation Patterns
+Multi-Agent ConversationsExecute the following code…
+Got it! Here is the revised code …
+No, please plot % change!
+Plot a chart of META and TESLA stock price change YTD.
+Output:$Month
+Output:%Month
+Error package yfinanceis not installed
+Sorry! Please first pip install yfinanceand then execute the code
+Installing…
+Example Agent ChatSequential ChatNested ChatGroup ChatHierarchical Chat
+…
+…
+…
+ …
+…
+ …
+…
+…
+…
+…
+…
+…
+…
+…
+Figure 1: AutoGen enables diverse LLM-based applications using multi-agent conversations.
+(Top-left) AutoGen agents are conversable, customizable, and can be based on LLMs, tools, hu-
+mans, or even a combination of them. (Top-middle) Agents can converse to solve tasks. (Right)
+They can form a chat, potentially with humans in the loop. (Bottom-left) The framework supports
+flexible conversation patterns.
+ABSTRACT
+We presentAutoGen1, an open-source framework that allows developers to build
+LLM applications by composing multiple agents to converse with each other to
+accomplish tasks. AutoGen agents are customizable, conversable, and can oper-
+ate in various modes that employ combinations of LLMs, human inputs, and tools.
+It also enables developer
+
+===========================================================
+FILE: 2023\CAMEL Communicative Agents for Mind Exploration of Large Language Model Society.pdf
+===========================================================
+CAMEL: Communicative Agents for “Mind”
+Exploration of Large Language Model Society
+https://www.camel-ai.org
+Guohao Li∗ Hasan Abed Al Kader Hammoud* Hani Itani* Dmitrii Khizbullin
+Bernard Ghanem
+King Abdullah University of Science and Technology (KAUST)
+Abstract
+The rapid advancement of chat-based language models has led to remarkable
+progress in complex task-solving. However, their success heavily relies on human
+input to guide the conversation, which can be challenging and time-consuming.
+This paper explores the potential of building scalable techniques to facilitate au-
+tonomous cooperation among communicative agents, and provides insight into
+their “cognitive” processes. To address the challenges of achieving autonomous
+cooperation, we propose a novel communicative agent framework named role-
+playing . Our approach involves using inception prompting to guide chat agents
+toward task completion while maintaining consistency with human intentions. We
+showcase how role-playing can be used to generate conversational data for studying
+the behaviors and capabilities of a society of agents, providing a valuable resource
+for investigating conversational language models. In particular, we conduct com-
+prehensive studies on instruction-following cooperation in multi-agent settings.
+Our contributions include introducing a novel communicative agent framework,
+offering a scalable approach for studying the cooperative behaviors and capabili-
+ties of multi-agent systems, and open-sourcing our library to support research on
+communicative agents and beyond: https://github.com/camel-ai/camel.
+1 Introduction
+“What magical trick makes us intelligent? The trick is that there is no trick. The power of intelligence
+stems from our vast diversity, not from any single, perfect principle. ”
+- M
+
+===========================================================
+FILE: 2023\Generative Agents Interactive Simulacra of Human Behavior.pdf
+===========================================================
+Generative Agents: Interactive Simulacra of Human Behavior
+Joon Sung Park
+Stanford University
+Stanford, USA
+joonspk@stanford.edu
+Joseph C. O’Brien
+Stanford University
+Stanford, USA
+jobrien3@stanford.edu
+Carrie J. Cai
+Google Research
+Mountain View, CA, USA
+cjcai@google.com
+Meredith Ringel Morris
+Google DeepMind
+Seattle, WA, USA
+merrie@google.com
+Percy Liang
+Stanford University
+Stanford, USA
+pliang@cs.stanford.edu
+Michael S. Bernstein
+Stanford University
+Stanford, USA
+msb@cs.stanford.edu
+Figure 1: Generative agents are believable simulacra of human behavior for interactive applications. In this work, we demonstrate
+generative agents by populating a sandbox environment, reminiscent of The Sims, with twenty-five agents. Users can observe
+and intervene as agents plan their days, share news, form relationships, and coordinate group activities.
+ABSTRACT
+Believable proxies of human behavior can empower interactive
+applications ranging from immersive environments to rehearsal
+spaces for interpersonal communication to prototyping tools. In
+this paper, we introduce generative agents: computational software
+agents that simulate believable human behavior. Generative agents
+wake up, cook breakfast, and head to work; artists paint, while
+Permission to make digital or hard copies of part or all of this work for personal or
+classroom use is granted without fee provided that copies are not made or distributed
+for profit or commercial advantage and that copies bear this notice and the full citation
+on the first page. Copyrights for third-party components of this work must be honored.
+For all other uses, contact the owner/author(s).
+UIST ’23, October 29-November 1, 2023, San Francisco, CA, USA
+© 2023 Copyright held by the owner/author(s).
+ACM ISBN 979-8-4007-0132-0/23/10.
+https://doi.org/1
+
+===========================================================
+FILE: 2023\METAGPT META PROGRAMMING FOR A.pdf
+===========================================================
+Published as a conference paper at ICLR 2024
+METAGPT: M ETA PROGRAMMING FOR A
+MULTI-AGENT COLLABORATIVE FRAMEWORK
+Sirui Hong1∗, Mingchen Zhuge2∗, Jiaqi Chen1, Xiawu Zheng3, Yuheng Cheng4,
+Ceyao Zhang4, Jinlin Wang1, Zili Wang, Steven Ka Shing Yau5, Zijuan Lin4,
+Liyang Zhou6, Chenyu Ran1, Lingfeng Xiao1,7, Chenglin Wu1†, J¨urgen Schmidhuber2,8
+1DeepWisdom, 2AI Initiative, King Abdullah University of Science and Technology,
+3Xiamen University, 4The Chinese University of Hong Kong, Shenzhen,
+5Nanjing University, 6University of Pennsylvania,
+7University of California, Berkeley, 8The Swiss AI Lab IDSIA/USI/SUPSI
+ABSTRACT
+Remarkable progress has been made on automated problem solving through so-
+cieties of agents based on large language models (LLMs). Existing LLM-based
+multi-agent systems can already solve simple dialogue tasks. Solutions to more
+complex tasks, however, are complicated through logic inconsistencies due to
+cascading hallucinations caused by naively chaining LLMs. Here we introduce
+MetaGPT, an innovative meta-programming framework incorporating efficient
+human workflows into LLM-based multi-agent collaborations. MetaGPT en-
+codes Standardized Operating Procedures (SOPs) into prompt sequences for more
+streamlined workflows, thus allowing agents with human-like domain expertise
+to verify intermediate results and reduce errors. MetaGPT utilizes an assembly
+line paradigm to assign diverse roles to various agents, efficiently breaking down
+complex tasks into subtasks involving many agents working together. On col-
+laborative software engineering benchmarks, MetaGPT generates more coherent
+solutions than previous chat-based multi-agent systems. Our project can be found
+at https://github.com/geekan/MetaGPT.
+1 I NTRODUCTION
+Autonomous agents utilizing Large Language M
+
+===========================================================
+FILE: 2023\Tree of Thoughts Deliberate Problem Solving with Large Language Models.pdf
+===========================================================
+Tree of Thoughts: Deliberate Problem Solving
+with Large Language Models
+Shunyu Yao
+Princeton University
+Dian Yu
+Google DeepMind
+Jeffrey Zhao
+Google DeepMind
+Izhak Shafran
+Google DeepMind
+Thomas L. Griffiths
+Princeton University
+Yuan Cao
+Google DeepMind
+Karthik Narasimhan
+Princeton University
+Abstract
+Language models are increasingly being deployed for general problem solving
+across a wide range of tasks, but are still confined to token-level, left-to-right
+decision-making processes during inference. This means they can fall short in
+tasks that require exploration, strategic lookahead, or where initial decisions play
+a pivotal role. To surmount these challenges, we introduce a new framework for
+language model inference, “Tree of Thoughts” (ToT), which generalizes over the
+popular “Chain of Thought” approach to prompting language models, and enables
+exploration over coherent units of text (“thoughts”) that serve as intermediate steps
+toward problem solving. ToT allows LMs to perform deliberate decision making
+by considering multiple different reasoning paths and self-evaluating choices to
+decide the next course of action, as well as looking ahead or backtracking when
+necessary to make global choices. Our experiments show that ToT significantly
+enhances language models’ problem-solving abilities on three novel tasks requiring
+non-trivial planning or search: Game of 24, Creative Writing, and Mini Crosswords.
+For instance, in Game of 24, while GPT-4 with chain-of-thought prompting only
+solved 4% of tasks, our method achieved a success rate of 74%. Code repo with all
+prompts: https://github.com/princeton-nlp/tree-of-thought-llm .
+1 Introduction
+Originally designed to generate text, scaled-up versions of language models (LMs) such as GPT [25,
+26, 1, 23] and PaLM [5] have been 
+
+===========================================================
+FILE: 2024\Adaptive Data Flywheel Applying MAPE Control Loops to AI Agent.pdf
+===========================================================
+Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics
+V olume 5: Industry Track, pages 438–454
+March 25-27, 2026 ©2026 Association for Computational Linguistics
+Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent
+Improvement
+Aaditya Shukla1, Sidney Knowles1, Meenakshi Madugula1, Dave Farris1,
+Ryan Angilly1,Santiago Pombo 1,Anbang Xu 1,Lu An 1,
+Abhinav Balasubramanian1,Tan Yu1,Jiaxiang Ren 1,Rama Akkiraju 1
+1NVIDIA Corporation, Santa Clara, CA, USA
+Correspondence:aadityaramsh@nvidia.com
+Abstract
+Enterprise AI agents must continuously adapt
+to maintain accuracy, reduce latency, and re-
+main aligned with user needs. We present
+a practical implementation of a data fly-
+wheel in NVInfo AI, NVIDIA’s Mixture-of-
+Experts (MoE) Knowledge Assistant serving
+over 30,000 employees. By operationaliz-
+ing a MAPE-driven data flywheel, we built
+a closed-loop system that systematically ad-
+dresses failures in retrieval-augmented genera-
+tion (RAG) pipelines and enables continuous
+learning. Over a 3-month post-deployment pe-
+riod, we monitored feedback and collected 495
+negative samples. Analysis revealed two ma-
+jor failure modes: routing errors (5.25%) and
+query rephrasal errors (3.2%). Using NVIDIA
+NeMo Microservices, we implemented targeted
+improvements through fine-tuning. For rout-
+ing, we replaced a Llama 3.1 70B model with
+a fine-tuned 8B variant, achieving 96% accu-
+racy, a 10× reduction in model size, and 70%
+latency improvement. For query rephrasal,
+fine-tuning yielded a 3.7% gain in accuracy
+and a 40% latency reduction. Our approach
+demonstrates how human-in-the-loop (HITL)
+feedback, when structured within a data fly-
+wheel, transforms enterprise AI agents into
+self-improving systems. Key learnings in-
+clude app
+
+===========================================================
+FILE: 2024\AgentVerse Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors.pdf
+===========================================================
+Preprint
+AGENT VERSE : F ACILITATING MULTI-AGENT COLLAB -
+ORATION AND EXPLORING EMERGENT BEHAVIORS
+Weize Chen1∗, Yusheng Su1∗, Jingwei Zuo 1, Cheng Yang3B, Chenfei Yuan1,
+Chi-Min Chan1, Heyang Yu1, Yaxi Lu1, Yi-Hsin Hung2, Chen Qian1, Yujia Qin1,
+Xin Cong1, Ruobing Xie4, Zhiyuan Liu1B, Maosong Sun1, Jie Zhou4
+1 Department of Computer Science and Technology, Tsinghua University
+2 School of Economics and Management, Tsinghua University
+3 School of Computer Science, Beijing University of Posts and Telecommunications
+4 Pattern Recognition Center, WeChat AI, Tencent Inc.
+chenwz21@mails.tsinghua.edu.cn, yushengsu.thu@gmail.com
+ABSTRACT
+Autonomous agents empowered by Large Language Models (LLMs) have under-
+gone significant improvements, enabling them to generalize across a broad spec-
+trum of tasks. However, in real-world scenarios, cooperation among individuals is
+often required to enhance the efficiency and effectiveness of task accomplishment.
+Hence, inspired by human group dynamics, we propose a multi-agent framework
+AGENT VERSE that can effectively orchestrate a collaborative group of expert agents
+as a greater-than-the-sum-of-its-parts system. Our experiments demonstrate that
+AGENT VERSE can proficiently deploy multi-agent groups that outperform a single
+agent. Extensive experiments on text understanding, reasoning, coding, tool utiliza-
+tion, and embodied AI confirm the effectiveness of AGENT VERSE . Moreover, our
+analysis of agent interactions within AGENT VERSE reveals the emergence of spe-
+cific collaborative behaviors, contributing to heightened group efficiency. Our code
+has been released at https://github.com/OpenBMB/AgentVerse/.
+1 I NTRODUCTION
+The pursuit of creating intelligent and autonomous agents that can seamlessly assist humans and
+operate in real-world s
+
+===========================================================
+FILE: 2024\ChatEval Towards Better LLM-based Evaluators through Multi-Agent Debate.pdf
+===========================================================
+CHATEVAL: T OWARDS BETTER LLM- BASED EVALUA -
+TORS THROUGH MULTI -AGENT DEBATE
+Chi-Min Chan, Weize Chen, Yusheng Su, Jianxuan Yu, Zhiyuan Liu∗
+Department of Computer Science and Technology
+Tsinghua University
+zorowin123@gmail.com
+Jie Fu, Wei Xue
+Hong Kong University of Science and Technology
+Shanghang Zhang
+Peking University
+ABSTRACT
+Text evaluation has historically posed significant challenges, often demanding
+substantial labor and time cost. With the emergence of large language models
+(LLMs), researchers have explored LLMs’ potential as alternatives for human
+evaluation. While these single-agent-based approaches show promise, experi-
+mental results suggest that further advancements are needed to bridge the gap
+between their current effectiveness and human-level evaluation quality. Recog-
+nizing that best practices of human evaluation processes often involve multiple
+human annotators collaborating in the evaluation, we resort to a multi-agent debate
+framework, moving beyond single-agent prompting strategies. The multi-agent-
+based approach enables a group of LLMs to synergize with an array of intelli-
+gent counterparts, harnessing their distinct capabilities and expertise to enhance
+efficiency and effectiveness in handling intricate tasks. In this paper, we con-
+struct a multi-agent referee team called ChatEval to autonomously discuss and
+evaluate the quality of generated responses from different models on open-ended
+questions and traditional natural language generation (NLG) tasks. We derive
+insights and lessons from practical scenarios where humans instigate group dis-
+cussions for brainstorming and propose different communication strategies within
+ChatEval. Our experiments on two benchmark tasks illustrate that ChatEval deliv-
+ers superior accuracy and correlation i
+
+===========================================================
+FILE: 2024\Mixture-of-Agents Enhances Large Language Model Capabilities.pdf
+===========================================================
+Mixture-of-Agents Enhances Large Language Model
+Capabilities
+Junlin Wang
+Duke University
+Together AI
+junlin.wang2@duke.edu
+Jue Wang
+Together AI
+jue@together.ai
+Ben Athiwaratkun
+Together AI
+ben@together.ai
+Ce Zhang
+University of Chicago
+Together AI
+cez@uchicago.edu
+James Zou
+Stanford University
+Together AI
+jamesz@stanford.edu
+Abstract
+Recent advances in large language models (LLMs) demonstrate substantial capa-
+bilities in natural language understanding and generation tasks. With the growing
+number of LLMs, how to harness the collective expertise of multiple LLMs is an
+exciting open direction. Toward this goal, we propose a new approach that lever-
+ages the collective strengths of multiple LLMs through a Mixture-of-Agents (MoA)
+methodology. In our approach, we construct a layered MoA architecture wherein
+each layer comprises multiple LLM agents. Each agent takes all the outputs from
+agents in the previous layer as auxiliary information in generating its response.
+MoA models achieves state-of-art performance on AlpacaEval 2.0, MT-Bench and
+FLASK, surpassing GPT-4 Omni. For example, our MoA using only open-source
+LLMs is the leader of AlpacaEval 2.0 by a substantial gap, achieving a score of
+65.1% compared to 57.5% by GPT-4 Omni.1
+1 Introduction
+Large language models (LLMs) (Zhang et al., 2022a; Chowdhery et al., 2022; Touvron et al., 2023a;
+Team et al., 2023; Brown et al., 2020; OpenAI, 2023) have significantly advanced the field of natural
+language understanding and generation in recent years. These models are pretrained on vast amounts
+of data and subsequently aligned with human preferences to generate helpful and coherent outputs
+(Ouyang et al., 2022). However, despite the plethora of LLMs and their impressive achievements,
+they still face inherent constraints on model
+
+===========================================================
+FILE: 2024\Multiagent Finetuning Self Improvement with Diverse Reasoning Chains.pdf
+===========================================================
+Published as a conference paper at ICLR 2025
+MULTIAGENT FINETUNING : S ELF IMPROVEMENT WITH
+DIVERSE REASONING CHAINS
+Vighnesh Subramaniam∗
+MIT CSAIL
+vsub851@mit.edu
+Yilun Du∗
+Harvard University
+ydu@seas.harvard.edu
+Joshua B. Tenenbaum
+MIT CSAIL, BCS, CBMM
+jbt@mit.edu
+Antonio Torralba
+MIT CSAIL
+torralba@mit.edu
+Shuang Li†
+Stanford University
+lishuang@stanford.edu
+Igor Mordatch†
+UC Berkeley
+mordatch@berkeley.edu
+ABSTRACT
+Large language models (LLMs) have achieved remarkable performance in recent
+years but are fundamentally limited by the underlying training data. To improve
+models beyond the training data, recent works have explored how LLMs can be used
+to generate synthetic data for autonomous self-improvement. However, successive
+steps of self-improvement can reach a point of diminishing returns. In this work,
+we propose a complementary approach towards self-improvement where finetuning
+is applied to a multiagent society of language models. A group of language models,
+all starting from the same base model, are independently specialized by updating
+each one using data generated through multiagent interactions among the models.
+By training each model on independent sets of data, we illustrate how this approach
+enables specialization across models and diversification over the set of models.
+As a result, our overall system is able to preserve diverse reasoning chains and
+autonomously improve over many more rounds of fine-tuning than single-agent
+self-improvement methods. We quantitatively illustrate the efficacy of the approach
+across a wide suite of reasoning tasks.
+Project website at https://llm-multiagent-ft.github.io
+1 I NTRODUCTION
+Recent breakthroughs in large language models (LLMs) like GPT-3.5 and GPT-4 have demonstrated
+remarkable proficiency in language generation
+
+===========================================================
+FILE: 2025\Benchmark Self-Evolving A Multi-Agent Framework for Dynamic LLM Evaluation.pdf
+===========================================================
+Proceedings of the 31st International Conference on Computational Linguistics , pages 3310–3328
+January 19–24, 2025. ©2025 Association for Computational Linguistics
+3310
+Benchmark Self-Evolving:
+A Multi-Agent Framework for Dynamic LLM Evaluation
+Siyuan Wang1*, Zhuohan Long2*,
+Zhihao Fan3, Zhongyu Wei2, Xuanjing Huang2,
+1University of Southern California, 2Fudan University, 3Alibaba Inc,
+sw_641@usc.edu; 24210980127@m.fudan.edu.cn
+Abstract
+This paper presents a benchmark self-evolving
+framework to dynamically evaluate rapidly ad-
+vancing Large Language Models (LLMs). We
+utilize a multi-agent system to reframe new
+evolving instances with high confidence that ex-
+tend existing benchmarks. Towards a more scal-
+able, robust and fine-grained evaluation, we im-
+plement six reframing operations to construct
+evolving instances testing LLMs against di-
+verse queries, shortcut biases and probing their
+problem-solving sub-abilities. With this frame-
+work, we extend datasets across general and
+specific tasks, through various iterations. Ex-
+perimental results show a performance decline
+in most LLMs against their original results un-
+der scalable and robust evaluations, offering a
+more accurate reflection of model capabilities
+alongside our fine-grained evaluation. Besides,
+our framework widens performance discrepan-
+cies both between different models and within
+the same model across various tasks, facilitat-
+ing more informed model selection for specific
+tasks. We hope this framework contributes the
+research community for continuously evolving
+benchmarks alongside LLM development. 1
+1 Introduction
+Recent advancements in Large Language Mod-
+els (LLMs) (Touvron et al., 2023; Chiang et al.,
+2023; OpenAI, 2023; Jiang et al., 2023) have
+demonstrated remarkable performance across vari-
+ous
+
+===========================================================
+FILE: 2025\Confidence Calibration for Multimodal LLMs An Empirical Study through Medical VQA.pdf
+===========================================================
+Confidence Calibration for Multimodal LLMs:
+An Empirical Study through Medical VQA
+Yuetian Du1, Yucheng Wang2, Ming Kong1, Tian Liang1, Qiang Long3, Bingdi
+Chen3,4, and Qiang Zhu1 (B)
+1 College of Computer Science and Technology, Zhejiang University
+2 School of Computer Science and Technology, Xidian University
+3 Zhihui Medical Technology (Shanghai) Co., Ltd., Shanghai, China
+4 The Institute for Biomedical Engineering & Nano Science, Tongji University
+{duyuetian2002, zjukongming, liangtian2022, zhuq}@zju.edu.cn
+wangyucheng2004@stu.xidian.edu.cn
+alex.long@petctc.com
+inanochen@tongji.edu.cn
+Abstract. Multimodal Large Language Models (MLLMs) show great
+potential in medical tasks, but their elicited confidence often misaligns
+with actual accuracy, potentially leading to misdiagnosis or overlooking
+correct advice. This study presents the first comprehensive analysis of
+the relationship between accuracy and confidence in medical MLLMs.
+It proposes a novel method that combines Multi-Strategy Fusion-Based
+Interrogation (MS-FBI) with auxiliary expert LLM assessment, aiming
+to improve confidence calibration in Medical Visual Question Answering
+(VQA). Experiments demonstrate that our method reduces the Expected
+Calibration Error (ECE) by an average of 40% across three Medical
+VQA datasets, significantly enhancing MLLMs’ reliability. The findings
+highlight the importance of domain-specific calibration for MLLMs in
+healthcare,offeringamoretrustworthysolutionforAI-assisteddiagnosis.
+Keywords: Medical Visual Question Answering· Confidence Calibra-
+tion · Multimodal Large Language Models
+1 Introduction
+Multimodal Large Language Models (MLLMs) [10,14,13,4] have demonstrated
+significant application potential across various fields, due to their exceptional
+ability to integrate textual and
+
+===========================================================
+FILE: 2025\When Debate Fails Bias Reinforcement in Large Language Models.pdf
+===========================================================
+Preprint.
+WHEN DEBATE FAILS :
+BIAS REINFORCEMENT IN LARGE LANGUAGE MODELS
+Jihwan Oh∗, Minchan Jeong ∗, Jongwoo Ko & Se-Young Yun †
+Kim Jaechul Graduate School of AI, KAIST
+{ericoh929, mcjeong, jongwoo.ko, yunseyoung }@kaist.ac.kr
+ABSTRACT
+Large Language Models (LLMs) solve complex problems using training-free meth-
+ods like prompt engineering and in-context learning, yet ensuring reasoning correct-
+ness remains challenging. While self-correction methods such as self-consistency
+and self-refinement aim to improve reliability, they often reinforce biases due to the
+lack of effective feedback mechanisms. Multi-Agent Debate (MAD) has emerged
+as an alternative, but we identify two key limitations: bias reinforcement, where
+debate amplifies model biases instead of correcting them, and lack of perspective
+diversity, as all agents share the same model and reasoning patterns, limiting true de-
+bate effectiveness. To systematically evaluate these issues, we introduceMetaNIM
+Arena, a benchmark designed to assess LLMs in adversarial strategic decision-
+making, where dynamic interactions influence optimal decisions. To overcome
+MAD’s limitations, we propose DReaMAD (Diverse Reasoning via Multi-Agent
+Debate with Refined Prompt), a novel framework that (1) refines LLMs’ strategic
+prior knowledge to improve reasoning quality and (2) promotes diverse viewpoints
+within a single model by systematically modifying prompts, reducing bias. Empiri-
+cal results show that DReaMAD significantly improves decision accuracy, reasoning
+diversity, and bias mitigation across multiple strategic tasks, establishing it as a
+more effective approach for LLM-based decision-making.
+1 I NTRODUCTION
+Large Language Models (LLMs) have demonstrated remarkable problem-solving capabilities across
+a wide range of tas
+
+===========================================================
+FILE: 2025\Which Agent Causes Task Failures and When On Automated Failure Attribution of LLM Multi-Agent Systems.pdf
+===========================================================
+Which Agent Causes Task Failures and When?
+On Automated Failure Attribution of LLM Multi-Agent Systems
+Shaokun Zhang * † 1 Ming Yin * 2 Jieyu Zhang 3 Jiale Liu 1 Zhiguang Han 4 Jingyang Zhang 2 Beibin Li 5
+Chi Wang 6 Huazheng Wang 7 8 Yiran Chen 2 Qingyun Wu 1 8
+Abstract
+Failure attribution in LLM multi-agent sys-
+tems—identifying the agent and step responsible
+for task failures—provides crucial clues for sys-
+tems debugging but remains underexplored and
+labor-intensive. In this paper, we propose and for-
+mulate a new research area: automated failure
+attribution for LLM multi-agent systems. To sup-
+port this initiative, we introduce the Who&When
+dataset, comprising extensive failure logs from
+127 LLM multi-agent systems with fine-grained
+annotations linking failures to specific agents and
+decisive error steps. Using the Who&When, we
+develop and evaluate three automated failure attri-
+bution methods, summarizing their corresponding
+pros and cons. The best method achieves 53.5%
+accuracy in identifying failure-responsible agents
+but only 14.2% in pinpointing failure steps, with
+some methods performing below random. Even
+SOTA reasoning models, such as OpenAI o1 and
+DeepSeek R1, fail to achieve practical usability.
+These results highlight the task’s complexity and
+the need for further research in this area. Code
+and dataset are available in the public repository.
+1. Introduction
+In recent years, the reframing Large Language Mod-
+els (LLMs) as agents and built agentic multi-agent sys-
+tems—composed of interactive, LLM-powered agents col-
+laborating to achieve shared goals—has garnered significant
+attention (Hong et al., 2023; Li et al., 2023a; Wu et al., 2023).
+These purposefully designed agentic systems have demon-
+*Equal contribution 1Pennsylvania State University 2Duke
+Uni
+
+===========================================================
+FILE: 2026\AGENTIC CONFIDENCE CALIBRATION.pdf
+===========================================================
+000
+001
+002
+003
+004
+005
+006
+007
+008
+009
+010
+011
+012
+013
+014
+015
+016
+017
+018
+019
+020
+021
+022
+023
+024
+025
+026
+027
+028
+029
+030
+031
+032
+033
+034
+035
+036
+037
+038
+039
+040
+041
+042
+043
+044
+045
+046
+047
+048
+049
+050
+051
+052
+053
+Under review as a conference paper at ICLR 2026
+AGENTICCONFIDENCECALIBRATION
+Anonymous authors
+Paper under double-blind review
+ABSTRACT
+AI agents are rapidly advancing from passive language models to autonomous
+systems executing complex, multi-step tasks. Yet their overconfidence in failure
+remains a fundamental barrier to deployment in high-stakes settings. Existing
+calibration methods, built for static single-turn outputs, cannot address the unique
+challenges of agentic systems, such as compounding errors along trajectories, uncer-
+tainty from external tools, and opaque failure modes. To address these challenges,
+we introduce, for the first time, the problem ofAgentic Confidence Calibration
+and proposeHolistic Trajectory Calibration ( HTC), a novel diagnostic frame-
+work that extracts rich process-level features ranging from macro dynamics to
+micro stability across an agent’s entire trajectory. Powered by a simple, inter-
+pretable model, HTC consistently surpasses strong baselines in both calibration and
+discrimination, across eight benchmarks, multiple LLMs, and diverse agent frame-
+works. Beyond performance, HTC delivers three essential advances: it provides
+interpretabilityby revealing the signals behind failure, enablestransferabilityby
+applying across domains without retraining, and achievesgeneralizationthrough a
+General Agent Calibrator( GAC) that achieves the best calibration (lowest ECE)
+on the out-of-domain GAIA benchmark. Together, these contributions establish a
+new process-centric paradigm for confidence calibration, providing a framework
+for 
+
+===========================================================
+FILE: 2026\AGENTRACER WHO IS INDUCING FAILURE IN THE.pdf
+===========================================================
+Published as a conference paper at ICLR 2026
+AGEN TRACER : W HO IS INDUCING FAILURE IN THE
+LLM A GENTIC SYSTEMS ?
+Guibin Zhang
+ †, Junhao Wang
+ †, Junjie Chen
+ †, Wangchunshu Zhou
+ ,
+Kun Wang
+ , Shuicheng Yan
+NUS
+ CUHK
+ OPPO
+ NTU
+/envel⌢peMain Contact: guibinz@outlook.com
+ABSTRACT
+Large Language Model (LLM)-based agentic systems, often comprising multiple
+models, complex tool invocations, and orchestration protocols, substantially out-
+perform monolithic agents. Yet this very sophistication amplifies their fragility,
+making them more prone to system failure. Pinpointing the specific agent or step
+responsible for an error within long execution traces defines the task of agentic
+system failure attribution . Current state-of-the-art reasoning LLMs, however,
+remain strikingly inadequate for this challenge, with accuracy generally below
+10%. To address this gap, we propose AgenTracer, the first automated frame-
+work for annotating failed multi-agent trajectories via counterfactual replay and
+programmed fault injection, producing the curated dataset TracerTraj. Lever-
+aging this resource, we develop AgenTracer-8B, a lightweight failure tracer
+trained with multi-granular reinforcement learning, capable of efficiently diag-
+nosing errors in verbose multi-agent interactions. On Who&When benchmark,
+AgenTracer-8B outperforms giant proprietary LLMs like Gemini-2.5-Pro and
+Claude-4-Sonnet by up 18.18%, setting a new standard in LLM agentic failure
+attribution. More importantly, AgenTracer-8B delivers actionable feedback to
+off-the-shelf multi-agent systems like MetaGPT and MaAS with4.8 ∼ 14.2% per-
+formance gains, empowering self-correcting and self-evolving agentic AI. Codes
+are available at https://github.com/bingreeky/AgenTracer.
+Who&When
+(handcraft; agent-level)
+Who&When
+(handcr
+
+===========================================================
+FILE: 2026\Demystifying Multi-Agent Debate The Role of Confidence and Diversity.pdf
+===========================================================
+Demystifying Multi-Agent Debate: The Role of Confidence and Diversity
+Xiaochen Zhu*
+ Caiqi Zhang*
+ Yizhou Chi
+ Tom Stafford
+ Nigel Collier
+ Andreas Vlachos
+University of Cambridge
+ University of Sheffield
+{xz479, cz391, yc697, nhc30, av308}@cam.ac.uk
+t.stafford@sheffield.ac.uk
+Abstract
+Multi-agent debate (MAD) is widely used to
+improve large language model (LLM) perfor-
+mance through test-time scaling, yet recent
+work shows that vanilla MAD often underper-
+forms simple majority vote despite higher com-
+putational cost. Studies show that, under homo-
+geneous agents and uniform belief updates, de-
+bate preserves expected correctness and there-
+fore cannot reliably improve outcomes. Draw-
+ing on findings from human deliberation and
+collective decision-making, we identify two
+key mechanisms missing from vanilla MAD: (i)
+diversity of initial viewpoints and (ii) explicit,
+calibrated confidence communication. We pro-
+pose two lightweight interventions. First, a
+diversity-aware initialisation that selects a more
+diverse pool of candidate answers, increas-
+ing the likelihood that a correct hypothesis
+is present at the start of debate. Second, a
+confidence-modulated debate protocol in which
+agents express calibrated confidence and con-
+dition their updates on others’ confidence. We
+show theoretically that diversity-aware initiali-
+sation improves the prior probability of MAD
+success without changing the underlying up-
+date dynamics, while confidence-modulated up-
+dates enable debate to systematically drift to
+the correct hypothesis. Empirically, across six
+reasoning-oriented QA benchmarks, our meth-
+ods consistently outperform vanilla MAD and
+majority vote. Our results connect human de-
+liberation with LLM-based debate and demon-
+strate that simple, principled modifications can
+s
+
+===========================================================
+FILE: 2026\MASPrism Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals.pdf
+===========================================================
+MASPrism: Lightweight Failure Attribution for Multi-Agent
+Systems Using Prefill-Stage Signals
+Yang Liu
+Sun Yat-sen University
+Zhuhai, China
+liuy2355@mail2.sysu.edu.cn
+Hongjiang Feng
+Sun Yat-sen University
+Zhuhai, China
+fenghj5@mail2.sysu.edu.cn
+Junsong Pu
+Sun Yat-sen University
+Zhuhai, China
+pujs@mail2.sysu.edu.cn
+Zhuangbin Chen∗
+Sun Yat-sen University
+Zhuhai, China
+chenzhb36@mail.sysu.edu.cn
+Abstract
+Failure attribution in LLM-based multi-agent systems aims to iden-
+tify the steps that contribute to a failed execution. This task remains
+difficult because a single execution can contain many agent actions
+and tool calls, failure evidence can appear many steps after the
+original mistake, and existing methods often rely on costly agent
+workflows, replay, or training on synthetic failure logs. To address
+these challenges, we proposeMASPrism, a lightweight framework
+that performs failure attribution using prefill-stage signals from a
+small language model (SLM).MASPrismfirst extracts token-level
+negative log-likelihood and attention weights during a prefill pass to
+identify symptom-like steps and earlier candidate sources, without
+decoding. It then reconstructs a focused diagnostic prompt and per-
+forms a second prefill pass to rank failure-source candidates. Using
+Qwen3-0.6B as the SLM,MASPrismachieves the best performance
+on three of the four evaluated subsets across Who&When and
+TRAIL, improving Top-1 accuracy on Who&When-HC by 33.41%
+over the best baseline. On TRAIL,MASPrismoutperforms strong
+proprietary LLMs, including Gemini-2.5-Pro, with up to 89.50%
+relative improvement.MASPrismprocesses each trace in 2.66 sec-
+onds on average, achieving a 6.69× speedup over the single-pass
+prompting baseline, with zero output tokens. These results show
+thatMASPrismprovides an effecti
+
+===========================================================
+FILE: 2026\Rethinking Failure Attribution in Multi-Agent Systems A Multi-Perspective Benchmark and Evaluation.pdf
+===========================================================
+Rethinking Failure Attribution in Multi-Agent Systems: A
+Multi-Perspective Benchmark and Evaluation
+Yeonjun In∗
+yeonjun.in@kaist.ac.kr
+KAIST
+Daejeon, Republic of Korea
+Md Mehrab Tanjim†
+tanjim@adobe.com
+Adobe Research
+San Jose, CA, USA
+Jayakumar Subramanian
+jasubram@adobe.com
+Adobe Research
+San Jose, CA, USA
+Sungchul Kim
+sukim@adobe.com
+Adobe Research
+San Jose, CA, USA
+Uttaran Bhattacharya
+ubhattac@adobe.com
+Adobe Research
+San Jose, CA, USA
+Wonjoong Kim
+wjkim@kaist.ac.kr
+KAIST
+Daejeon, Republic of Korea
+Sangwu Park
+sangwu.park@kaist.ac.kr
+KAIST
+Daejeon, Republic of Korea
+Somdeb Sarkhel
+sarkhel@adobe.com
+Adobe Research
+San Jose, CA, USA
+Chanyoung Park†
+cy.park@kaist.ac.kr
+KAIST
+Daejeon, Republic of Korea
+Abstract
+Failure attribution is essential for diagnosing and improving multi-
+agent systems (MAS), yet existing benchmarks and methods largely
+assume a single deterministic root cause for each failure. In prac-
+tice, MAS failures often admit multiple plausible attributions due to
+complex inter-agent dependencies and ambiguous execution trajec-
+tories. We revisit MAS failure attribution from a multi-perspective
+standpoint and proposemulti-perspective failure attribution, a prac-
+tical paradigm that explicitly accounts for attribution ambiguity. To
+support this setting, we introduceMP-Bench, the first benchmark
+designed for multi-perspective failure attribution in MAS, along
+with a new evaluation protocol tailored to this paradigm. Through
+extensive experiments, we find that prior conclusions suggesting
+LLMs struggle with failure attribution are largely driven by limi-
+tations in existing benchmark designs. Our results highlight the
+necessity of multi-perspective benchmarks and evaluation proto-
+cols for realistic and reliable MAS debugging. Source code and
+dataset is pres
+
+===========================================================
+FILE: 2026\Trust-Aware Multi-Agent Traceability Confidence-Calibrated Knowledge Graphs for Consistent Software Artifact Management.pdf
+===========================================================
+Trust-Aware Multi-Agent Traceability:
+Confidence-Calibrated Knowledge Graphs for
+Consistent Software Artifact Management
+Mohamed Essam, Kareem Wael, Azza Hassan, Ahmed Haitham, Mahmoud Soliman*, Samer Saber, Ibrahim Habib
+CairoMotive
+Cairo, Egypt
+*mahmoud.soliman@cairomotive.com
+Abstract—Multi-agent AI systems are increasingly used to
+automate software engineering tasks including requirements
+analysis, architecture design, test generation, and traceability
+linking. When these agents operate as a sequential pipeline
+over shared software artifacts, errors and low-confidence de-
+cisions made by upstream agents propagate to downstream
+stages, producing orphaned requirements, contradictory links,
+and compliance gaps that pose significant risks in safety-critical
+domains. We propose a trust-aware coordination framework
+where a shared knowledge graph serves as both centralized
+semantic memory and a coordination surface through which
+agents assess and build upon each other’s contributions using cal-
+ibrated confidence scores. Our approach introduces a two-stage
+traceability link prediction pipeline combining embedding-based
+retrieval with LLM-based multi-criteria analysis, a traceability
+seeding mechanism that enables comparison between derivation-
+time and validation-time confidence, and a consistency protocol
+governing pipeline interactions through confidence threshold
+gating, confidence divergence detection, and conflict resolution.
+We evaluate on an automotive software engineering case study
+measuring link prediction calibration, protocol effectiveness,
+threshold sensitivity, and the impact of traceability seeding.
+Ablation studies confirm that confidence calibration is essential
+for effective pipeline coordination.
+Index Terms—Knowledge Graph, Software Traceability, Multi-

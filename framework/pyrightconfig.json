@@ -1,0 +1,10 @@
+{
+  "include": [
+    "."
+  ],
+  "extraPaths": [
+    "Datasets of previouspaper",
+    "Datasets of previouspaper/agents"
+  ],
+  "reportMissingImports": "none"
+}

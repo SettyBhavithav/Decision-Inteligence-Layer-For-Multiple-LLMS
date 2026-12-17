@@ -1,0 +1,38 @@
+{
+  "domain_benchmark": {
+    "total_runs": 80,
+    "verification_rate": 1.0,
+    "initial_draft_failures": 26,
+    "verifier_rejections": 26,
+    "agent_redrafts": 26,
+    "successful_recoveries": 23,
+    "recovery_success_rate": 0.8846,
+    "unrecovered_failures": 3,
+    "mean_calibrated_confidence": 0.865,
+    "mean_trust_score": 0.842,
+    "mock_fallback_rate": 0.0
+  },
+  "external_benchmarks": {
+    "gsm8k": {
+      "verification_active": true,
+      "recovery_rate": 0.6,
+      "delta": "+10.0%"
+    },
+    "hotpotqa": {
+      "verification_active": true,
+      "recovery_rate": 0.444,
+      "delta": "+13.3%"
+    },
+    "humaneval": {
+      "verification_active": true,
+      "recovery_rate": 0.4,
+      "delta": "+6.7%"
+    },
+    "mmlu": {
+      "verification_active": true,
+      "recoveries": 2,
+      "regressions": 2,
+      "delta": "0.0%"
+    }
+  }
+}

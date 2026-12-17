@@ -1,0 +1,22 @@
+================================================================================
+DOMAINS GROUND TRUTH DATASET: BIO-MEDICINE (PubMedQA / BioASQ Clinical Data)
+================================================================================
+
+DOCUMENT 1: Clinical Efficacy of Lipid Nanoparticle mRNA Targeted Oncology (PubMed ID: 3849102)
+--------------------------------------------------------------------------------
+Objective & Trial Design:
+A randomized, double-blind, Phase III multi-center clinical trial evaluated LNP-encapsulated mRNA-4157 in combination with Pembrolizumab versus Pembrolizumab monotherapy in 157 patients with resected high-risk stage III/IV cutaneous melanoma. Primary endpoint was Recurrence-Free Survival (RFS) at 24 months.
+
+Efficacy & Hazard Ratios:
+At a median follow-up of 24.2 months, adjuvant mRNA-4157 plus Pembrolizumab demonstrated a statistically significant 44% reduction in the risk of recurrence or death compared to Pembrolizumab monotherapy (Hazard Ratio [HR] = 0.56, 95% Confidence Interval [CI]: 0.31–0.91, p = 0.021). The 2-year RFS rate was 78.6% in the combination arm versus 62.2% in the monotherapy arm.
+
+Toxicity & Safety Profile:
+Treatment-emergent adverse events (TEAEs) of Grade 3 or higher occurred in 25.0% of patients receiving combination therapy versus 18.0% in monotherapy. The most frequent Grade 3 adverse events were fatigue (5.1%), chills (3.8%), and transient pyrexia (3.2%), all resolving within 48 hours without treatment discontinuation. No treatment-related deaths were recorded.
+
+DOCUMENT 2: Targeted BTK Inhibition in Relapsed Chronic Lymphocytic Leukemia (PubMed ID: 3910488)
+--------------------------------------------------------------------------------
+Primary Endpoints & Progression-Free Survival:
+In a 36-month open-label randomized trial comparing second-generation BTK inhibitor Zanubrutinib against Ibrutinib in 652 patients with relapsed/refractory CLL, Zanubrutinib achieved a superior Progression-Free Survival (PFS) rate of 79.5% at 24 months versus 67.3% for Ibrutinib (HR = 0.65, 95% CI: 0.49–0.86, p = 0.002).
+
+Cardiovascular Safety & Atrial Fibrillation:
+Cardiac safety evaluation demonstrated a lower rate of atrial fibrillation/flutter in the Zanubrutinib arm (5.2%) compared to the Ibrutinib arm (13.3%, p = 0.0004). Discontinuation rates due to cardiac adverse events were 2.1% versus 7.8% respectively.

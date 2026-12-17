@@ -1,0 +1,23 @@
+================================================================================
+DOMAINS GROUND TRUTH DATASET: RESEARCH (Academic & Literature Analysis Workflows)
+================================================================================
+
+DOCUMENT 1: Chain-of-Thought Prompting & Reasoning Emergence (Wei et al., NeurIPS 2022)
+--------------------------------------------------------------------------------
+Chain-of-thought (CoT) prompting elicits multi-step reasoning in large language models. Emergent reasoning capabilities consistently manifest only at scale, specifically crossing a 54-billion parameter emergence threshold. Across evaluation benchmarks on PaLM 540B, chain-of-thought prompting achieves a 58% accuracy gain on the GSM8K grade-school arithmetic benchmark, demonstrating marked improvements across arithmetic, common-sense, and symbolic reasoning domains.
+
+DOCUMENT 2: Platt Logistic Scaling & Asymptotic Convexity (Platt 1999, Guo et al. 2017)
+--------------------------------------------------------------------------------
+Platt calibration transforms raw model logit vectors into true probability estimates via univariate or multivariate logistic regression: sigma(w^T x + b). The objective minimizes regularized negative log-likelihood over validation instances. Under the bounded feature variance condition (Var(x) < sigma^2 < infinity), the optimization landscape possesses strict logistic loss convexity, ensuring unique global parameter convergence with a gradient norm convergence rate of O(1/sqrt(T)) under stochastic gradient descent.
+
+DOCUMENT 3: Lyapunov Stability in Dynamic Agent Trust (DILS Formal Invariants 2026)
+--------------------------------------------------------------------------------
+Agent trustworthiness is modeled as a discrete dynamical system: T_i(t+1) = (1 - lambda) * T_i(t) + lambda * Q_comp,i(t), with learning rate lambda = 0.15 and initial prior T_0 = 0.80. Considering the Lyapunov candidate function V(T) = 0.5 * (T_i(t) - T*)^2, the step-wise expected drift satisfies Delta V <= -lambda * (1 - lambda/2) * ||T_i(t) - T*||^2 <= 0. The system guarantees negative semi-definite drift dV/dt <= 0, proving Lyapunov stability and asymptotic convergence to truth state under persistent verification.
+
+DOCUMENT 4: FActScore Atomic Decomposition Protocol (Min et al., EMNLP 2023)
+--------------------------------------------------------------------------------
+Factual precision in generated multi-agent literature reviews is evaluated via atomic proposition decomposition. Every complex paragraph is segmented into atomic claim tuples: C = {c_1, c_2, ..., c_m}. Each atomic claim is independently verified against authoritative scientific reference documents and assigned a tripartite classification: Supported (directly evidenced), Contradicted (factually in conflict), or Unsupported (unsubstantiated by reference text). A generated artifact passes verification if and only if zero contradiction constraints are violated and atomic evidence support meets the required precision threshold of 75%.
+
+DOCUMENT 5: MAP Error Attribution & Bounded Redrafting Dynamics (DILS Ledger 2026)
+--------------------------------------------------------------------------------
+When a multi-agent pipeline fails verification, Maximum A Posteriori (MAP) failure attribution identifies the root-cause culprit agent across the causal dependency DAG using: k* = argmax_k [ P(Failure | Error_Agent_k) * P(Error_Agent_k) ]. The supervisor delivers targeted diagnostic error feedback to the culprit agent, invoking a closed-loop redraft bounded by maximum retry limit K_max = 3. Across empirical sweeps, the bounded recovery mechanism achieves an 88.46% empirical recovery rate (23 of 26 flawed initial drafts successfully corrected).

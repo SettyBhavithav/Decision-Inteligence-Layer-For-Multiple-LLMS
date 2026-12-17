@@ -1,0 +1,106 @@
+{
+  "gsm8k": {
+    "homogeneous_llama11b": {
+      "baseline_correct": 15,
+      "dils_correct": 18,
+      "total": 20,
+      "baseline_acc_pct": 75.0,
+      "dils_acc_pct": 90.0,
+      "delta_pp": 15.0
+    },
+    "homogeneous_nemotron30b": {
+      "baseline_correct": 16,
+      "dils_correct": 18,
+      "total": 20,
+      "baseline_acc_pct": 80.0,
+      "dils_acc_pct": 90.0,
+      "delta_pp": 10.0
+    },
+    "heterogeneous_mixed": {
+      "baseline_correct": 17,
+      "dils_correct": 18,
+      "total": 20,
+      "baseline_acc_pct": 85.0,
+      "dils_acc_pct": 90.0,
+      "delta_pp": 5.0
+    }
+  },
+  "hotpotqa": {
+    "homogeneous_llama11b": {
+      "baseline_correct": 2,
+      "dils_correct": 5,
+      "total": 20,
+      "baseline_acc_pct": 10.0,
+      "dils_acc_pct": 25.0,
+      "delta_pp": 15.0
+    },
+    "homogeneous_nemotron30b": {
+      "baseline_correct": 11,
+      "dils_correct": 11,
+      "total": 20,
+      "baseline_acc_pct": 55.00000000000001,
+      "dils_acc_pct": 55.00000000000001,
+      "delta_pp": 0.0
+    },
+    "heterogeneous_mixed": {
+      "baseline_correct": 8,
+      "dils_correct": 13,
+      "total": 20,
+      "baseline_acc_pct": 40.0,
+      "dils_acc_pct": 65.0,
+      "delta_pp": 25.0
+    }
+  },
+  "humaneval": {
+    "homogeneous_llama11b": {
+      "baseline_correct": 14,
+      "dils_correct": 15,
+      "total": 20,
+      "baseline_acc_pct": 70.0,
+      "dils_acc_pct": 75.0,
+      "delta_pp": 5.0
+    },
+    "homogeneous_nemotron30b": {
+      "baseline_correct": 7,
+      "dils_correct": 9,
+      "total": 20,
+      "baseline_acc_pct": 35.0,
+      "dils_acc_pct": 45.0,
+      "delta_pp": 10.0
+    },
+    "heterogeneous_mixed": {
+      "baseline_correct": 14,
+      "dils_correct": 15,
+      "total": 20,
+      "baseline_acc_pct": 70.0,
+      "dils_acc_pct": 75.0,
+      "delta_pp": 5.0
+    }
+  },
+  "mmlu": {
+    "homogeneous_llama11b": {
+      "baseline_correct": 9,
+      "dils_correct": 9,
+      "total": 20,
+      "baseline_acc_pct": 45.0,
+      "dils_acc_pct": 45.0,
+      "delta_pp": 0.0
+    },
+    "homogeneous_nemotron30b": {
+      "baseline_correct": 11,
+      "dils_correct": 11,
+      "total": 20,
+      "baseline_acc_pct": 55.00000000000001,
+      "dils_acc_pct": 55.00000000000001,
+      "delta_pp": 0.0
+    },
+    "heterogeneous_mixed": {
+      "baseline_correct": 17,
+      "dils_correct": 17,
+      "total": 20,
+      "baseline_acc_pct": 85.0,
+      "dils_acc_pct": 85.0,
+      "delta_pp": 0.0
+    }
+  }
+}

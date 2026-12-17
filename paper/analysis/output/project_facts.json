@@ -1,0 +1,85 @@
+{
+  "framework_params_confirmed": {
+    "trust_initial_0.80": true,
+    "trust_eta_success_0.15": true,
+    "trust_eta_failure_0.25": true,
+    "trust_eta_decay_0.02": true,
+    "trust_boost_multiplier": true,
+    "trust_failure_scaler": true,
+    "trust_idle_reversion_0.05": true,
+    "conf_default_weights": true,
+    "conf_default_bias_0.1": true,
+    "conf_min_samples_5": true,
+    "conf_hedge_penalty_0.1": true,
+    "decision_theta_accept_0.65": true,
+    "decision_theta_verify_0.35": true,
+    "decision_high_scale_1.15": true,
+    "decision_low_scale_0.90": true,
+    "routing_thresholds": true,
+    "routing_bypass_roles": true,
+    "orchestrator_max_retries_2": true,
+    "orchestrator_retry_bonus": true,
+    "orchestrator_real_mode_label": true,
+    "attribution_llm_temperature_0.1": true
+  },
+  "agent_python_files": 83,
+  "decision_layer_python_files": 65,
+  "decision_layer_modules": [
+    "communication_manager",
+    "confidence_engine",
+    "decision_engine",
+    "failure_attribution",
+    "trust_engine"
+  ],
+  "agent_roles": [
+    "citation",
+    "planner",
+    "research",
+    "reviewer",
+    "scheduler",
+    "verification",
+    "writing"
+  ],
+  "test_files": 19,
+  "test_functions": 99,
+  "database_tables": [
+    "conversations",
+    "subtasks",
+    "trust_history",
+    "failures"
+  ],
+  "api_endpoints": [
+    "/api/health",
+    "/api/query",
+    "/api/trust",
+    "/api/evaluation",
+    "/api/evaluate"
+  ],
+  "dev_benchmark_tasks_per_seed": 8,
+  "dev_benchmark_real_configs": 7,
+  "dev_benchmark_all_success_1.0": true,
+  "dev_api_calls_total": 7895,
+  "dev_api_http200": 5086,
+  "dev_api_http429": 1742,
+  "dev_api_network_failures": 1036,
+  "dev_runner_success_is_status": true,
+  "dev_fallback_events_in_run": 1706,
+  "dev_fallback_reasons": {
+    "timeout": 130,
+    "503": 7,
+    "429": 1160,
+    "400": 52,
+    "500": 3,
+    "422": 354
+  },
+  "dev_fallback_422_models": {
+    "google/gemma-2-2b-it": 354
+  },
+  "dev_cache_entries": 663,
+  "dev_cache_placeholder_entries": 247,
+  "fallback_placeholder_text_present": true,
+  "harness_failure_returns_empty": true,
+  "harness_executions": 440,
+  "harness_api_errors": 1,
+  "stored_ablation_max_latency_s": 0.097
+}

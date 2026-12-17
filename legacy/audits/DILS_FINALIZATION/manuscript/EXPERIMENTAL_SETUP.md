@@ -1,0 +1,1 @@
+20 tasks across 4 domains, 4 model suites, Capability Mode (0% fallbacks).

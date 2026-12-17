@@ -1,0 +1,258 @@
+<USER_REQUEST>
+PHASE 4
+TECHNOLOGY STACK SPECIFICATION (TSS)
+Project Title
+
+Confidence-Calibrated Trust-Aware Dynamic Collaboration Framework for Autonomous Multi-Agent LLM Systems
+
+1. Technology Stack Overview
+
+The framework will use a modular architecture where each component has a clearly defined responsibility. The technology stack has been selected based on scalability, research suitability, developer productivity, and compatibility with modern Multi-Agent AI systems.
+
+2. Overall Technology Stack
+Layer	Technology	Purpose
+Frontend	Next.js + TypeScript + Tailwind CSS	Modern research dashboard
+Backend	FastAPI (Python)	REST APIs and orchestration
+Workflow	LangGraph	Multi-agent orchestration
+LLM Provider	Configurable API (OpenAI, Anthropic, Gemini, DeepSeek, etc.)	Agent intelligence
+Embeddings	Sentence Transformers (configurable)	Semantic embeddings
+Vector Database	ChromaDB	Semantic memory and retrieval
+Relational Database	PostgreSQL	Structured data storage
+ORM	SQLAlchemy	Database abstraction
+Cache	Redis	Fast session/cache management
+Authentication	JWT (future)	User security
+Logging	Loguru + Python Logging	Audit and debugging
+Configuration	Pydantic Settings + .env	Environment management
+Testing	Pytest	Unit and integration testing
+Documentation	OpenAPI (Swagger)	API documentation
+Deployment	Docker	Reproducible deployment
+Version Control	Git + GitHub	Source control
+3. Frontend
+Technology
+Next.js
+TypeScript
+Tailwind CSS
+Responsibilities
+User login (future)
+Query input
+Display collaboration graph
+Display reasoning trace
+Show trust scores
+Show confidence scores
+Show agent interactions
+Display experiment results
+4. Backend
+Technology
+
+FastAPI
+
+Responsibilities
+API routing
+Session management
+Agent orchestration interface
+Database communication
+Logging
+Configuration
+Error handling
+5. Multi-Agent Framework
+Technology
+
+LangGraph
+
+Responsibilities
+Workflow execution
+Agent state management
+Message passing
+Branching logic
+Retry handling
+Why LangGraph?
+Graph-based workflows
+Stateful execution
+Good support for complex agent interactions
+Extensible architecture
+6. LLM Layer
+
+The framework should not depend on a single provider.
+
+Supported providers should be configurable.
+
+Examples:
+
+OpenAI
+Anthropic
+Google Gemini
+DeepSeek
+Groq
+Ollama (local)
+Azure OpenAI
+
+Each agent can use the same or different models depending on the experiment.
+
+7. Embedding Layer
+
+Purpose:
+
+Convert text into vector representations for retrieval and memory.
+
+Requirements:
+
+Configurable model
+Efficient inference
+Good semantic quality
+8. Memory Layer
+Vector Database
+
+ChromaDB
+
+Responsibilities:
+
+Long-term memory
+Semantic retrieval
+Knowledge storage
+Conversation retrieval
+Relational Database
+
+PostgreSQL
+
+Stores:
+
+Users
+Sessions
+Agent metadata
+Trust history
+Confidence history
+Failure logs
+Experiment records
+Cache
+
+Redis
+
+Stores:
+
+Active sessions
+Temporary workflow state
+Frequently accessed data
+9. APIs
+
+The backend will expose REST APIs such as:
+
+Submit query
+Retrieve workflow
+Get trust scores
+Get confidence scores
+View reasoning trace
+Retrieve experiment history
+Get evaluation metrics
+
+(API definitions will be specified in a later phase.)
+
+10. Configuration Management
+
+All configuration values will be externalized.
+
+Examples:
+
+API keys
+Database URLs
+Model selection
+Threshold values
+Logging level
+Experiment settings
+
+This allows experiments to be repeated without changing code.
+
+11. Logging
+
+Every important event should be logged:
+
+User requests
+Agent execution
+Trust updates
+Confidence updates
+Verification events
+Errors
+Final responses
+12. Monitoring
+
+The framework should record:
+
+Response time
+API usage
+Token usage
+Latency
+Memory usage
+Agent execution time
+
+These metrics support both debugging and research evaluation.
+
+13. Security
+
+The framework will support:
+
+Secure API key storage
+Environment-based configuration
+Input validation
+Secure database connections
+Future authentication with JWT
+14. Deployment
+
+The system should be containerized using Docker.
+
+Deployment targets:
+
+Local machine
+Linux server
+Cloud VM
+Future Kubernetes deployment (optional)
+15. Development Standards
+
+Code should follow:
+
+Modular architecture
+Type hints
+Docstrings
+Logging
+Unit tests
+Configuration through environment variables
+Clean folder organization
+16. Technology Selection Justification
+
+Each technology was chosen because it aligns with the project's goals:
+
+FastAPI for a high-performance Python backend.
+LangGraph for flexible, stateful multi-agent orchestration.
+Next.js for a modern interactive interface.
+PostgreSQL for reliable structured storage.
+ChromaDB for semantic memory.
+Redis for caching and workflow performance.
+Docker for reproducibility.
+Pytest for reliable testing.
+17. Expected Benefits
+
+This technology stack provides:
+
+Scalability
+Modularity
+Reproducibility
+Maintainability
+Research flexibility
+Ease of experimentation
+Production-readiness
+Phase 4 Deliverables
+
+By the end of this phase, we have defined:
+
+✅ Frontend technologies
+✅ Backend technologies
+✅ Multi-agent orchestration
+✅ LLM integration strategy
+✅ Memory technologies
+✅ Databases
+✅ Logging
+✅ Monitoring
+✅ Deployment approach
+✅ Development standards
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-30T17:14:32+05:30.
+</ADDITIONAL_METADATA>

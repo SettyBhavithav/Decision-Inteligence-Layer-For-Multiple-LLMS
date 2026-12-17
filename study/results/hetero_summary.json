@@ -1,0 +1,74 @@
+{
+ "minimax-m3.1-flash<-nemotron-3-ultra|DILS": {
+  "n": 549,
+  "homogeneous": 80.9,
+  "heterogeneous": 81.1,
+  "diff_pp": 0.2,
+  "p": 1.0
+ },
+ "minimax-m3.1-flash<-nemotron-3-ultra|worker_reviewer": {
+  "n": 549,
+  "homogeneous": 82.1,
+  "heterogeneous": 84.5,
+  "diff_pp": 2.4,
+  "p": 0.0241
+ },
+ "minimax-m3.1-flash<-nemotron-3-ultra|reviewer_flag_rate": {
+  "homogeneous": 5.5,
+  "heterogeneous": 11.3
+ },
+ "nemotron-3-ultra<-step-5-preview|DILS": {
+  "n": 549,
+  "homogeneous": 87.1,
+  "heterogeneous": 86.9,
+  "diff_pp": -0.2,
+  "p": 1.0
+ },
+ "nemotron-3-ultra<-step-5-preview|worker_reviewer": {
+  "n": 549,
+  "homogeneous": 86.0,
+  "heterogeneous": 86.3,
+  "diff_pp": 0.4,
+  "p": 0.8318
+ },
+ "nemotron-3-ultra<-step-5-preview|reviewer_flag_rate": {
+  "homogeneous": 4.0,
+  "heterogeneous": 4.2
+ },
+ "nemotron-3.5-lightning-30b<-minimax-m3.1-flash|DILS": {
+  "n": 549,
+  "homogeneous": 82.0,
+  "heterogeneous": 82.0,
+  "diff_pp": 0.0,
+  "p": 1.0
+ },
+ "nemotron-3.5-lightning-30b<-minimax-m3.1-flash|worker_reviewer": {
+  "n": 549,
+  "homogeneous": 81.4,
+  "heterogeneous": 82.3,
+  "diff_pp": 0.9,
+  "p": 0.5515
+ },
+ "nemotron-3.5-lightning-30b<-minimax-m3.1-flash|reviewer_flag_rate": {
+  "homogeneous": 20.4,
+  "heterogeneous": 7.5
+ },
+ "step-5-preview<-nemotron-3.5-lightning-30b|DILS": {
+  "n": 548,
+  "homogeneous": 85.9,
+  "heterogeneous": 86.1,
+  "diff_pp": 0.2,
+  "p": 1.0
+ },
+ "step-5-preview<-nemotron-3.5-lightning-30b|worker_reviewer": {
+  "n": 548,
+  "homogeneous": 86.1,
+  "heterogeneous": 78.5,
+  "diff_pp": -7.7,
+  "p": 0.0
+ },
+ "step-5-preview<-nemotron-3.5-lightning-30b|reviewer_flag_rate": {
+  "homogeneous": 2.0,
+  "heterogeneous": 24.3
+ }
+}

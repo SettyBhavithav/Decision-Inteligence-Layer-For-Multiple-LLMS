@@ -1,0 +1,675 @@
+[
+ {
+  "key": "wei2022cot",
+  "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "authors": [
+   "Wei, Jason",
+   "Wang, Xuezhi",
+   "Schuurmans, Dale",
+   "Bosma, Maarten",
+   "Ichter, Brian",
+   "Xia, Fei",
+   "Chi, Ed H.",
+   "Le, Quoc Viet",
+   "Zhou, Denny"
+  ],
+  "year": "2022",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "doi": "https://doi.org/10.52202/068431-1800",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "wang2023selfconsistency",
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "authors": [
+   "Wang, Xuezhi",
+   "Wei, Jason",
+   "Schuurmans, Dale",
+   "Le, Quoc Viet",
+   "H., Ed",
+   "Narang, Sharan",
+   "Chowdhery, Aakanksha",
+   "Zhou, Denny"
+  ],
+  "year": "2023",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2203.11171",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "du2024debate",
+  "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+  "authors": [
+   "Du, Yilun",
+   "Li, Shuang",
+   "Torralba, Antonio B.",
+   "Tenenbaum, Joshua B.",
+   "Mordatch, Igor"
+  ],
+  "year": "2024",
+  "venue": "Proceedings of the 41st International Conference on Machine Learning (ICML)",
+  "doi": "https://doi.org/10.48550/arxiv.2305.14325",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "liang2024divergent",
+  "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+  "authors": [
+   "Liang, Tian",
+   "He, Zhiwei",
+   "Jiao, Wenxiang",
+   "Wang, Xing",
+   "Wang, Yan",
+   "Wang, Rui",
+   "Yang, Yujiu",
+   "Shi, Shuming",
+   "Tu, Zhaopeng"
+  ],
+  "year": "2024",
+  "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.992",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "wu2023autogen",
+  "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "authors": [
+   "Wu, Qingyun",
+   "Bansal, Gagan",
+   "Zhang, Jieyu",
+   "Wu, Yiran",
+   "Li, Beibin",
+   "Zhu, Erkang",
+   "Jiang, Li",
+   "Zhang, Xiaoyun",
+   "Zhang, Shaokun",
+   "Liu, Jiale",
+   "Awadallah, Ahmed Hassan",
+   "White, Ryen W.",
+   "Burger, Doug",
+   "Wang, Chi"
+  ],
+  "year": "2023",
+  "venue": "arXiv preprint arXiv:2308.08155",
+  "doi": "https://doi.org/10.48550/arxiv.2308.08155",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "hong2024metagpt",
+  "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+  "authors": [
+   "Hong, Sirui",
+   "Zhuge, Mingchen",
+   "Chen, Jiaqi",
+   "Zheng, Xiawu",
+   "Cheng, Yuheng",
+   "Zhang, Ceyao",
+   "Wang, Jinlin",
+   "Wang, Zili",
+   "Yau, Steven Ka Shing",
+   "Lin, Zijuan",
+   "Zhou, Liyang",
+   "Ran, Chenyu",
+   "Xiao, Lingfeng",
+   "Wu, Chenglin",
+   "Schmidhuber, Jürgen"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2308.00352",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "li2023camel",
+  "title": "CAMEL: Communicative Agents for ``Mind'' Exploration of Large Language Model Society",
+  "authors": [
+   "Li, Guohao",
+   "Hammoud, Hasan Abed Al Kader",
+   "Itani, Hani",
+   "Khizbullin, Dmitrii",
+   "Ghanem, Bernard"
+  ],
+  "year": "2023",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "doi": "https://doi.org/10.52202/075280-2264",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "madaan2023selfrefine",
+  "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+  "authors": [
+   "Madaan, Aman",
+   "Tandon, Niket",
+   "Gupta, Prakhar",
+   "Hallinan, Skyler",
+   "Gao, Luyu",
+   "Wiegreffe, Sarah",
+   "Alon, Uri",
+   "Dziri, Nouha",
+   "Prabhumoye, Shrimai",
+   "Yang, Yiming",
+   "Gupta, Shashank",
+   "Majumder, Bodhisattwa Prasad",
+   "Hermann, Katherine L.",
+   "Welleck, Sean",
+   "Yazdanbakhsh, Amir",
+   "Clark, Peter"
+  ],
+  "year": "2023",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "doi": "https://doi.org/10.52202/075280-2019",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "shinn2023reflexion",
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "authors": [
+   "Shinn, Noah",
+   "Cassano, Federico",
+   "Gopinath, Ashwin",
+   "Narasimhan, Karthik",
+   "Yao, Shunyu"
+  ],
+  "year": "2023",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+  "doi": "https://doi.org/10.52202/075280-0377",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "huang2024cannot",
+  "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+  "authors": [
+   "Huang, Jie",
+   "Chen, Xinyun",
+   "Mishra, Swaroop Ranjan",
+   "Zheng, Huaixiu",
+   "Yu, Adams Wei",
+   "Song, Xinying",
+   "Zhou, Denny"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2310.01798",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "kadavath2022know",
+  "title": "Language Models (Mostly) Know What They Know",
+  "authors": [
+   "Kadavath, Saurav",
+   "Conerly, Tom",
+   "Askell, Amanda",
+   "Henighan, Tom",
+   "Drain, Dawn",
+   "Perez, Ethan",
+   "Schiefer, Nicholas",
+   "Hatfield-Dodds, Zac",
+   "DasSarma, Nova",
+   "Tran-Johnson, Eli",
+   "Johnston, Scott R.",
+   "El-Showk, Sheer",
+   "Jones, Andy",
+   "Elhage, Nelson",
+   "Hume, Tristan",
+   "Chen, Anna",
+   "Bai, Yuntao",
+   "Bowman, Sam",
+   "Fort, Stanislav",
+   "Ganguli, Deep",
+   "Hernandez, Danny",
+   "Jacobson, Josh",
+   "Kernion, Jackson",
+   "Kravec, Shauna",
+   "Lovitt, Liane",
+   "Ndousse, Kamal",
+   "Olsson, Catherine",
+   "Ringer, Sam",
+   "Amodei, Dario",
+   "Brown, Tom P",
+   "Clark, Jack",
+   "Joseph, Nicholas C.",
+   "Mann, Ben",
+   "McCandlish, Sam",
+   "Olah, Chris",
+   "Kaplan, Jared"
+  ],
+  "year": "2022",
+  "venue": "arXiv preprint arXiv:2207.05221",
+  "doi": "https://doi.org/10.48550/arxiv.2207.05221",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "xiong2024uncertainty",
+  "title": "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs",
+  "authors": [
+   "Xiong, Miao",
+   "Hu, Zhiyuan",
+   "Lu, Xinyang",
+   "Li, Yifei",
+   "Fu, Jie",
+   "He, Junxian",
+   "Hooi, Bryan"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2306.13063",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "cemri2025fail",
+  "title": "Why Do Multi-Agent LLM Systems Fail?",
+  "authors": [
+   "Cemri, Mert",
+   "Pan, Melissa",
+   "Yang, Shuyi",
+   "Agrawal, Lakshya A",
+   "Chopra, Bhavya",
+   "Tiwari, Rishabh",
+   "Keutzer, Kurt",
+   "Parameswaran, Aditya",
+   "Klein, Dan",
+   "Ramchandran, Kannan",
+   "Zaharia, Matei",
+   "Gonzalez, Joseph",
+   "Stoica, Ion Gabriel"
+  ],
+  "year": "2025",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
+  "doi": "https://doi.org/10.52202/085713-4082",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "zhang2025whichagent",
+  "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+  "authors": [
+   "Zhang, Shaokun",
+   "Yin, Ming",
+   "Zhang, Jieyu",
+   "Liu, Jiale",
+   "Han, Zhiguang",
+   "Zhang, Jingyang",
+   "Li, Beibin",
+   "Wang, Chi",
+   "Wang, Huazheng",
+   "Chen, Yiran",
+   "Wu, Qingyun"
+  ],
+  "year": "2025",
+  "venue": "Proceedings of the 42nd International Conference on Machine Learning (ICML)",
+  "doi": "https://doi.org/10.48550/arxiv.2505.00212",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "cobbe2021gsm8k",
+  "title": "Training Verifiers to Solve Math Word Problems",
+  "authors": [
+   "Cobbe, Karl",
+   "Kosaraju, Vineet",
+   "Bavarian, Mohammad",
+   "Chen, Mark",
+   "Jun, Heewoo",
+   "Kaiser, Łukasz",
+   "Plappert, Matthias",
+   "Tworek, Jerry",
+   "Hilton, Jacob",
+   "Nakano, Reiichiro",
+   "Hesse, Christopher",
+   "Schulman, John"
+  ],
+  "year": "2021",
+  "venue": "arXiv preprint arXiv:2110.14168",
+  "doi": "https://doi.org/10.48550/arxiv.2110.14168",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "yang2018hotpotqa",
+  "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+  "authors": [
+   "Yang, Zhilin",
+   "Qi, Peng",
+   "Zhang, Saizheng",
+   "Bengio, Yoshua",
+   "Cohen, William W.",
+   "Salakhutdinov, Ruslan",
+   "Manning, Christopher D."
+  ],
+  "year": "2018",
+  "venue": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/d18-1259",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "chen2021codex",
+  "title": "Evaluating Large Language Models Trained on Code",
+  "authors": [
+   "Chen, Mark I-Cheng",
+   "Tworek, Jerry",
+   "Jun, Heewoo",
+   "Yuan, Qiming",
+   "Pinto, Henrique Pondé de Oliveira",
+   "Kaplan, Jared",
+   "Edwards, Harrison S.",
+   "Burda, Yuri",
+   "Joseph, Nicholas",
+   "Brockman, Greg",
+   "Ray, Alex",
+   "Puri, Raul",
+   "Krueger, Gretchen Marie",
+   "Petrov, Michael",
+   "Khlaaf, Heidy",
+   "Sastry, Girish",
+   "Mishkin, Pamela",
+   "Chan, Brooke",
+   "Gray, Scott",
+   "Ryder, Nick",
+   "Pavlov, Mikhail",
+   "Power, Alethea",
+   "Kaiser, Łukasz",
+   "Bavarian, Mohammad",
+   "Winter, Clemens",
+   "Tillet, Philippe",
+   "Such, Felipe Petroski",
+   "Cummings, Dave",
+   "Plappert, Matthias",
+   "Chantzis, Fotios",
+   "Barnes, Elizabeth A.",
+   "Herbert-Voss, Ariel",
+   "Guss, William H.",
+   "Nichol, Alex",
+   "Paino, Alex",
+   "Tezak, Nikolas",
+   "Tang, Jie",
+   "Babuschkin, I.",
+   "Balaji, Suchir",
+   "Jain, Shantanu",
+   "Saunders, William",
+   "Hesse, Christopher",
+   "Carr, Andrew N.",
+   "Leike, Jan",
+   "Achiam, Joshua",
+   "Misra, Vedant",
+   "Morikawa, Evan",
+   "Radford, Alec",
+   "Knight, Matthew",
+   "Brundage, Miles",
+   "Murati, Mira",
+   "Mayer, Katie",
+   "Welinder, Peter",
+   "McGrew, Bob",
+   "Amodei, Dario",
+   "McCandlish, Sam",
+   "Sutskever, Ilya",
+   "Zaremba, Wojciech"
+  ],
+  "year": "2021",
+  "venue": "arXiv preprint arXiv:2107.03374",
+  "doi": "https://doi.org/10.48550/arxiv.2107.03374",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "hendrycks2021mmlu",
+  "title": "Measuring Massive Multitask Language Understanding",
+  "authors": [
+   "Hendrycks, Dan",
+   "Burns, Collin",
+   "Basart, Steven",
+   "Zou, Andy",
+   "Mazeika, Mantas",
+   "Song, Dawn Xiaodong",
+   "Steinhardt, Jacob"
+  ],
+  "year": "2021",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2009.03300",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "lightman2024verify",
+  "title": "Let's Verify Step by Step",
+  "authors": [
+   "Lightman, Hunter",
+   "Kosaraju, Vineet",
+   "Burda, Yura",
+   "Edwards, Harri",
+   "Baker, Bowen",
+   "Lee, Teddy Tai Loy",
+   "Leike, Jan",
+   "Schulman, John",
+   "Sutskever, Ilya",
+   "Cobbe, Karl"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2305.20050",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "zheng2023judge",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "authors": [
+   "Zheng, Lianmin",
+   "Chiang, Wei-Lin",
+   "Sheng, Ying",
+   "Zhuang, Siyuan",
+   "Wu, Zhanghao",
+   "Zhuang, Yonghao",
+   "Lin, Zi",
+   "Li, Zhuohan",
+   "Li, Dacheng",
+   "Xing, Eric",
+   "Zhang, Hao",
+   "Gonzalez, Joseph",
+   "Stoica, Ion"
+  ],
+  "year": "2023",
+  "venue": "Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
+  "doi": "https://doi.org/10.52202/075280-2020",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "tian2023justask",
+  "title": "Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback",
+  "authors": [
+   "Tian, Katherine",
+   "Mitchell, Eric",
+   "Zhou, Allan",
+   "Sharma, Archit",
+   "Rafailov, Rafael",
+   "Yao, Huaxiu",
+   "Finn, Chelsea",
+   "Manning, Christopher D."
+  ],
+  "year": "2023",
+  "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.330",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "gou2024critic",
+  "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+  "authors": [
+   "Gou, Zhibin",
+   "Shao, Zhihong",
+   "Gong, Yeyun",
+   "Shen, Yelong",
+   "Yang, Yujiu",
+   "Duan, Nan",
+   "Chen, Weizhu"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2305.11738",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "chen2024selfdebug",
+  "title": "Teaching Large Language Models to Self-Debug",
+  "authors": [
+   "Chen, Xinyun",
+   "Lin, Maxwell",
+   "Schärli, Nathanael",
+   "Zhou, Denny"
+  ],
+  "year": "2024",
+  "venue": "International Conference on Learning Representations (ICLR)",
+  "doi": "https://doi.org/10.48550/arxiv.2304.05128",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "kamoi2024selfcorrection",
+  "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+  "authors": [
+   "Kamoi, Ryo",
+   "Zhang, Yusen",
+   "Zhang, Nan",
+   "Han, Jiawei",
+   "Zhang, Rui"
+  ],
+  "year": "2024",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "doi": "https://doi.org/10.1162/tacl_a_00713",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "guo2024masurvey",
+  "title": "Large Language Model Based Multi-agents: A Survey of Progress and Challenges",
+  "authors": [
+   "Guo, Taicheng",
+   "Chen, Xiuying",
+   "Wang, Yaqi",
+   "Chang, Ruidi",
+   "Pei, Shichao",
+   "Chawla, Nitesh V.",
+   "Wiest, Olaf",
+   "Zhang, Xiangliang"
+  ],
+  "year": "2024",
+  "venue": "Proceedings of the Thirty-Third International Joint Conference on Artificial Intelligence (IJCAI)",
+  "doi": "https://doi.org/10.24963/ijcai.2024/890",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "wang2024agentsurvey",
+  "title": "A survey on large language model based autonomous agents",
+  "authors": [
+   "Wang, Lei",
+   "Ma, Chen",
+   "Feng, Xueyang",
+   "Zhang, Zeyu",
+   "Yang, Hao",
+   "Zhang, Jingsen",
+   "Chen, Zhiyuan",
+   "Tang, Jiakai",
+   "Chen, Xu",
+   "Lin, Yankai",
+   "Zhao, Wayne Xin",
+   "Wei, Zhewei",
+   "Wen, Ji-Rong"
+  ],
+  "year": "2024",
+  "venue": "Frontiers of Computer Science",
+  "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "guo2017calibration",
+  "title": "On Calibration of Modern Neural Networks",
+  "authors": [
+   "Guo, Chuan",
+   "Pleiss, Geoff",
+   "Sun, Yu",
+   "Weinberger, Kilian Q."
+  ],
+  "year": "2017",
+  "venue": "Proceedings of the 34th International Conference on Machine Learning (ICML)",
+  "doi": "https://doi.org/10.48550/arxiv.1706.04599",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "ji2023hallucination",
+  "title": "Survey of Hallucination in Natural Language Generation",
+  "authors": [
+   "Ji, Ziwei",
+   "Lee, Nayeon",
+   "Frieske, Rita",
+   "Yu, Tiezheng",
+   "Su, Dan",
+   "Xu, Yan",
+   "Ishii, Etsuko",
+   "Bang, Ye Jin",
+   "Madotto, Andrea",
+   "Fung, Pascale"
+  ],
+  "year": "2023",
+  "venue": "ACM Computing Surveys",
+  "doi": "https://doi.org/10.1145/3571730",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "mcnemar1947",
+  "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+  "authors": [
+   "McNemar, Quinn"
+  ],
+  "year": "1947",
+  "venue": "Psychometrika",
+  "doi": "https://doi.org/10.1007/bf02295996",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "brier1950",
+  "title": "Verification of Forecasts Expressed in Terms of Probability",
+  "authors": [
+   "Brier, Glenn W."
+  ],
+  "year": "1950",
+  "venue": "Monthly Weather Review",
+  "doi": "https://doi.org/10.1175/1520-0493(1950)078<0001:vofeit>2.0.co;2",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "naeini2015ece",
+  "title": "Obtaining Well Calibrated Probabilities Using Bayesian Binning",
+  "authors": [
+   "Naeini, Mahdi Pakdaman",
+   "Cooper, Gregory F.",
+   "Hauskrecht, Miloš"
+  ],
+  "year": "2015",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "doi": "https://doi.org/10.1609/aaai.v29i1.9602",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "wilson1927",
+  "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "authors": [
+   "Wilson, Edwin Bidwell"
+  ],
+  "year": "1927",
+  "venue": "Journal of the American Statistical Association",
+  "doi": "https://doi.org/10.1080/01621459.1927.10502953",
+  "verified_via": "OpenAlex DOI lookup, 2026-12-14"
+ },
+ {
+  "key": "platt1999",
+  "title": "Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods",
+  "authors": [
+   "Platt, John C."
+  ],
+  "year": "1999",
+  "venue": "Advances in Large Margin Classifiers, MIT Press",
+  "verified_via": "OpenAlex title search (no DOI), 2026-12-14"
+ },
+ {
+  "key": "josang2002beta",
+  "title": "The Beta Reputation System",
+  "authors": [
+   "Josang, Audun",
+   "Ismail, Roslan"
+  ],
+  "year": "2002",
+  "venue": "15th Bled eConference (AIS eLibrary)",
+  "verified_via": "OpenAlex title search (no DOI), 2026-12-14"
+ }
+]

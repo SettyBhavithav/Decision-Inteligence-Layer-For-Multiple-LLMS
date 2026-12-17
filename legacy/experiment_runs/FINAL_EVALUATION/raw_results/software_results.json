@@ -1,0 +1,331 @@
+{
+  "domain": "software",
+  "total_tasks": 5,
+  "evaluation_mode": "Strict_Q1_Exact_Architecture_Match",
+  "suites": {
+    "Homogeneous_Llama11B": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "meta/llama-3.2-11b-vision-instruct",
+        "research": "meta/llama-3.2-11b-vision-instruct",
+        "writing": "meta/llama-3.2-11b-vision-instruct",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "sw_01",
+          "query": "Detail the Token Bucket rate-limiting parameters, backing Redis cluster version, and burst request thresholds.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 78.961
+        },
+        {
+          "task_id": "sw_02",
+          "query": "Evaluate Resilience4j circuit breaker trip criteria, median latency thresholds, and mandatory sleep window durations.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 78.26
+        },
+        {
+          "task_id": "sw_03",
+          "query": "Analyze PostgreSQL 15 shard ring partitioning strategy and asynchronous read replica maximum lag thresholds.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 79.324
+        },
+        {
+          "task_id": "sw_04",
+          "query": "Detail Apache Kafka topic partition count, replication factor across availability zones, and message delivery idempotence settings.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.6667,
+          "is_correct": 0.0,
+          "confidence": 0.93,
+          "time_sec": 96.833
+        },
+        {
+          "task_id": "sw_05",
+          "query": "Audit Dead Letter Queue (DLQ) exponential backoff retry parameters and unconsumed event routing policies.",
+          "models_used": {
+            "planner": "meta/llama-3.2-11b-vision-instruct",
+            "research": "meta/llama-3.2-11b-vision-instruct",
+            "writing": "meta/llama-3.2-11b-vision-instruct",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 103.574
+        }
+      ]
+    },
+    "Homogeneous_Nemotron30B": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      },
+      "records": [
+        {
+          "task_id": "sw_01",
+          "query": "Detail the Token Bucket rate-limiting parameters, backing Redis cluster version, and burst request thresholds.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 333.415
+        },
+        {
+          "task_id": "sw_02",
+          "query": "Evaluate Resilience4j circuit breaker trip criteria, median latency thresholds, and mandatory sleep window durations.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 272.688
+        },
+        {
+          "task_id": "sw_03",
+          "query": "Analyze PostgreSQL 15 shard ring partitioning strategy and asynchronous read replica maximum lag thresholds.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 355.064
+        },
+        {
+          "task_id": "sw_04",
+          "query": "Detail Apache Kafka topic partition count, replication factor across availability zones, and message delivery idempotence settings.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 333.555
+        },
+        {
+          "task_id": "sw_05",
+          "query": "Audit Dead Letter Queue (DLQ) exponential backoff retry parameters and unconsumed event routing policies.",
+          "models_used": {
+            "planner": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "research": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "nvidia/nemotron-3.5-lightning-30b-a3b"
+          },
+          "fact_coverage": 0.6667,
+          "is_correct": 0.0,
+          "confidence": 0.93,
+          "time_sec": 269.001
+        }
+      ]
+    },
+    "Homogeneous_MiniMaxM3": {
+      "mean_accuracy": 1.0,
+      "models": {
+        "planner": "minimax/minimax-m3:free",
+        "research": "minimax/minimax-m3:free",
+        "writing": "minimax/minimax-m3:free",
+        "verifier": "minimax/minimax-m3:free"
+      },
+      "records": [
+        {
+          "task_id": "sw_01",
+          "query": "Detail the Token Bucket rate-limiting parameters, backing Redis cluster version, and burst request thresholds.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "minimax/minimax-m3:free",
+            "writing": "minimax/minimax-m3:free",
+            "verifier": "minimax/minimax-m3:free"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 64.702
+        },
+        {
+          "task_id": "sw_02",
+          "query": "Evaluate Resilience4j circuit breaker trip criteria, median latency thresholds, and mandatory sleep window durations.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "minimax/minimax-m3:free",
+            "writing": "minimax/minimax-m3:free",
+            "verifier": "minimax/minimax-m3:free"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 81.154
+        },
+        {
+          "task_id": "sw_03",
+          "query": "Analyze PostgreSQL 15 shard ring partitioning strategy and asynchronous read replica maximum lag thresholds.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "minimax/minimax-m3:free",
+            "writing": "minimax/minimax-m3:free",
+            "verifier": "minimax/minimax-m3:free"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 58.19
+        },
+        {
+          "task_id": "sw_04",
+          "query": "Detail Apache Kafka topic partition count, replication factor across availability zones, and message delivery idempotence settings.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "minimax/minimax-m3:free",
+            "writing": "minimax/minimax-m3:free",
+            "verifier": "minimax/minimax-m3:free"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 159.223
+        },
+        {
+          "task_id": "sw_05",
+          "query": "Audit Dead Letter Queue (DLQ) exponential backoff retry parameters and unconsumed event routing policies.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "minimax/minimax-m3:free",
+            "writing": "minimax/minimax-m3:free",
+            "verifier": "minimax/minimax-m3:free"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 59.528
+        }
+      ]
+    },
+    "Heterogeneous_MultiCompany_4Distinct": {
+      "mean_accuracy": 0.8,
+      "models": {
+        "planner": "minimax/minimax-m3:free",
+        "research": "meta/llama-3.2-90b-vision-instruct",
+        "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "verifier": "meta/llama-3.2-11b-vision-instruct"
+      },
+      "records": [
+        {
+          "task_id": "sw_01",
+          "query": "Detail the Token Bucket rate-limiting parameters, backing Redis cluster version, and burst request thresholds.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "meta/llama-3.2-90b-vision-instruct",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 489.517
+        },
+        {
+          "task_id": "sw_02",
+          "query": "Evaluate Resilience4j circuit breaker trip criteria, median latency thresholds, and mandatory sleep window durations.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "meta/llama-3.2-90b-vision-instruct",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 0.3333,
+          "is_correct": 0.0,
+          "confidence": 0.93,
+          "time_sec": 283.812
+        },
+        {
+          "task_id": "sw_03",
+          "query": "Analyze PostgreSQL 15 shard ring partitioning strategy and asynchronous read replica maximum lag thresholds.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "meta/llama-3.2-90b-vision-instruct",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 208.645
+        },
+        {
+          "task_id": "sw_04",
+          "query": "Detail Apache Kafka topic partition count, replication factor across availability zones, and message delivery idempotence settings.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "meta/llama-3.2-90b-vision-instruct",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 635.795
+        },
+        {
+          "task_id": "sw_05",
+          "query": "Audit Dead Letter Queue (DLQ) exponential backoff retry parameters and unconsumed event routing policies.",
+          "models_used": {
+            "planner": "minimax/minimax-m3:free",
+            "research": "meta/llama-3.2-90b-vision-instruct",
+            "writing": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "verifier": "meta/llama-3.2-11b-vision-instruct"
+          },
+          "fact_coverage": 1.0,
+          "is_correct": 1.0,
+          "confidence": 0.93,
+          "time_sec": 780.103
+        }
+      ]
+    }
+  }
+}

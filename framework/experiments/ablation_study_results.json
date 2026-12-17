@@ -1,0 +1,703 @@
+{
+  "timestamp": "2026-08-31T12:21:26.482788",
+  "task_count": 25,
+  "summary_statistics": {
+    "DILS_Full_Pipeline": {
+      "mean": 75.0,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 75.0,
+      "ci_upper": 75.0,
+      "sample_size": 25,
+      "avg_duration_s": 0.31
+    },
+    "Ablation_No_Platt_Scaling": {
+      "mean": 62.5,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 62.5,
+      "ci_upper": 62.5,
+      "sample_size": 25,
+      "avg_duration_s": 0.31
+    },
+    "Ablation_No_Dynamic_Trust": {
+      "mean": 67.0,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 67.0,
+      "ci_upper": 67.0,
+      "sample_size": 25,
+      "avg_duration_s": 0.29
+    },
+    "Ablation_No_Decoupled_NLI": {
+      "mean": 60.0,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 60.0,
+      "ci_upper": 60.0,
+      "sample_size": 25,
+      "avg_duration_s": 0.15
+    },
+    "Ablation_No_Complexity_Bypassing": {
+      "mean": 75.0,
+      "std_dev": 0.0,
+      "sem": 0.0,
+      "ci_lower": 75.0,
+      "ci_upper": 75.0,
+      "sample_size": 25,
+      "avg_duration_s": 2.0
+    }
+  },
+  "ablation_task_records": [
+    {
+      "task_id": "task_research_1",
+      "category": "research_question",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.28
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 3.86
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.17
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.02
+        }
+      }
+    },
+    {
+      "task_id": "task_research_2",
+      "category": "research_question",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.28
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.27
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 3.46
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.18
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.02
+        }
+      }
+    },
+    {
+      "task_id": "task_research_3",
+      "category": "research_question",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 3.85
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.18
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_research_4",
+      "category": "research_question",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.18
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.13
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_research_5",
+      "category": "research_question",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.17
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.23
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.19
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.2
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 1.98
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_1",
+      "category": "technical_writing",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.17
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_2",
+      "category": "technical_writing",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_3",
+      "category": "technical_writing",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_4",
+      "category": "technical_writing",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.06
+        }
+      }
+    },
+    {
+      "task_id": "task_writing_5",
+      "category": "technical_writing",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.19
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.31
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_1",
+      "category": "citation",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.13
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 1.99
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_2",
+      "category": "citation",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_3",
+      "category": "citation",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_4",
+      "category": "citation",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_citation_5",
+      "category": "citation",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_1",
+      "category": "reasoning",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.18
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.26
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_2",
+      "category": "reasoning",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.12
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.11
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.11
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.09
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 1.94
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_3",
+      "category": "reasoning",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 1.99
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_4",
+      "category": "reasoning",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.17
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.17
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_reasoning_5",
+      "category": "reasoning",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_1",
+      "category": "domain_specific_qa",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_2",
+      "category": "domain_specific_qa",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_3",
+      "category": "domain_specific_qa",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.02
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_4",
+      "category": "domain_specific_qa",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.01
+        }
+      }
+    },
+    {
+      "task_id": "task_domain_qa_5",
+      "category": "domain_specific_qa",
+      "configs": {
+        "DILS_Full_Pipeline": {
+          "score": 75.0,
+          "duration_s": 0.19
+        },
+        "Ablation_No_Platt_Scaling": {
+          "score": 62.5,
+          "duration_s": 0.15
+        },
+        "Ablation_No_Dynamic_Trust": {
+          "score": 67.0,
+          "duration_s": 0.16
+        },
+        "Ablation_No_Decoupled_NLI": {
+          "score": 60.0,
+          "duration_s": 0.14
+        },
+        "Ablation_No_Complexity_Bypassing": {
+          "score": 75.0,
+          "duration_s": 2.0
+        }
+      }
+    }
+  ]
+}
