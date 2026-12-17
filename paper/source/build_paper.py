@@ -317,7 +317,7 @@ def tex_escape(s):
     return "".join(rep.get(ch, ch) for ch in s)
 
 
-TOKEN = re.compile(r"(\[@[^\]]+\]|\[(?:fig|tab|sec|eq):[\w]+\]|\$[^$]+\$|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\"[^\"]*\")")
+TOKEN = re.compile(r"(https?://[^\s)]*[^\s).,;]|\[@[^\]]+\]|\[(?:fig|tab|sec|eq):[\w]+\]|\$[^$]+\$|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\"[^\"]*\")")
 
 
 def to_tex(s):
@@ -325,7 +325,9 @@ def to_tex(s):
     for part in TOKEN.split(s):
         if not part:
             continue
-        if part.startswith("[@"):
+        if part.startswith("http"):
+            out.append("\\url{" + part + "}")
+        elif part.startswith("[@"):
             out.append("~\\cite{" + ",".join(x.strip() for x in part[2:-1].split(";")) + "}")
             if out[-2:-1] and out[-2].endswith(" "): out[-2] = out[-2].rstrip()
         elif re.match(r"\[(fig|tab|sec|eq):", part):
@@ -353,7 +355,9 @@ def to_runs(s):
     for part in TOKEN.split(s):
         if not part:
             continue
-        if part.startswith("[@"):
+        if part.startswith("http"):
+            runs.append({"text": part, "url": part})
+        elif part.startswith("[@"):
             nums = sorted(cnum[x.strip()] for x in part[2:-1].split(";"))
             runs.append({"text": "[" + ", ".join(map(str, nums)) + "]"})
         elif re.match(r"\[(fig|tab|sec|eq):", part):

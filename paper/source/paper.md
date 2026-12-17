@@ -361,9 +361,9 @@ We presented DILS, a decision intelligence layer that supervises the outputs of 
 
 @section-unnumbered Declarations
 
-**Supplementary material.** A detailed flowchart of the complete project, covering the user interfaces, orchestration, every decision-layer module, memory, model access and the evaluation pipeline, is provided as Online Resource 1 and in the repository.
+**Supplementary material.** A detailed flowchart of the complete project, covering the user interfaces, orchestration, every decision-layer module, memory, model access and the evaluation pipeline, is provided as Online Resource 1 and in the repository (folder paper/architecture).
 
-**Data and code availability.** The benchmark samples and splits, every logged model call (prompt, response, token counts, latency and served model), the per-item records, the analysis scripts that produce every table and figure in this paper, and the byte-identical copies of the trust and decision engines with their hash manifest are included with the project materials. [Add a public repository link before submission.]
+**Data and code availability.** The benchmark samples and splits, every logged model call (prompt, response, token counts, latency and served model), the per-item records, the analysis scripts that produce every table and figure in this paper, and the byte-identical copies of the trust and decision engines with their hash manifest are publicly available at https://github.com/SettyBhavithav/Decision-Inteligence-Layer-For-Multiple-LLMS, together with the complete framework source code.
 
 **Author contributions.** Setty Bhavithav led the project. He conceived the DILS framework and its architecture, designed and implemented the trust and decision mechanisms, integrated the system, designed the evaluation, performed the statistical analysis and wrote the manuscript. Pole Umesh Reddy developed the domain agents, the verification and debate workflows and the communication between agents. Kudupudi Sriharshini prepared the benchmark scenarios and ground-truth protocols and ran the comparative trials. Mamillapalli Srujana developed the calibration methods, analysed the failure modes and produced the figures. Chaitanya Bathina supervised the work and reviewed the manuscript. All authors read and approved the final manuscript.
 

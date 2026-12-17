@@ -1,8 +1,8 @@
 # Check before submitting
 
 ## You must fill in
-1. **Declarations** at the end of the paper: public repository link, use of AI tools (most journals require this), author contributions, conflicts of interest and funding.
-2. **Corresponding author.** The paper marks the four students as equal contributors (*). Most journals also need one corresponding author.
+1. **Declarations** are filled in (repository link, author contributions, conflicts of interest, funding). The "Use of AI tools" statement was removed at the authors' request; check the target journal's policy on disclosing AI assistance before submitting.
+2. **Corresponding author.** The equal-contribution note was removed. Most journals need one corresponding author; Setty Bhavithav is the natural choice as first author.
 3. **Journal template.** The LaTeX uses the IEEE journal class. For Springer (Applied Intelligence, Neural Computing and Applications) or Elsevier journals, move the text into their template. The content stays the same.
 
 ## Before you share the code

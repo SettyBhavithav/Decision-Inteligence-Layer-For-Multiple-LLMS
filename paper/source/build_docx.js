@@ -26,6 +26,7 @@ function runs(rs, base = {}) {
       text, bold: r.b || base.bold, italics: r.i || base.italics,
       font: r.code ? "Consolas" : FONT, size: base.size || BODY, ...extra,
     });
+    if (r.url) { out.push(new ExternalHyperlink({ link: r.url, children: [mk(r.text, { color: LINK, underline: {} })] })); continue; }
     // In body text, every citation number [n] or [n, m] links to its entry in the reference list.
     if (!base.cite || r.code || !/\[\d+(?:, ?\d+)*\]/.test(r.text)) { out.push(mk(r.text)); continue; }
     const parts = r.text.split(/(\[\d+(?:, ?\d+)*\])/);
